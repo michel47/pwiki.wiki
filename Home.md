@@ -1,5 +1,5 @@
 # Personal Wiki
 
-* [[index|vimwiki index page]]
+* [[vimwiki index page|index]]
 * [[second-page]]
 * CamelCase
