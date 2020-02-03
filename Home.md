@@ -1,1 +1,3 @@
-Welcome to the pwiki wiki!
+# Personal Wiki
+
+* [[index|vimwiki index page]]
