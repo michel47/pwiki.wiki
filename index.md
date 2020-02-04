@@ -2,7 +2,10 @@
 
 # main items
 
- - [[AItems|action list]] & [agenda](agenda)
+ - [[AItems|action list]] & [[agenda]]
+   - ( [[AItems|action list]] (mediawiki (shortlink) reversed=true !) )
+   - ( [[action list|AItems]] (github link not vimwiki reversed=false !) )
+   - ( [action list][AItems] (mdwikilink )
  - [[notes]], [[ideas]], [[pmjournal]]
  - [[holowiki]]
  - [[knowledge]] db & [[workflowy]]

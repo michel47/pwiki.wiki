@@ -8,5 +8,7 @@ Gollum::Markup.formats.clear
 Gollum::Markup.formats[:md] = {
   :name => "Markdown",
   :regexp => /md/,
-  :reverse_links => false
+  :reverse_links => true
 }
+
+Gollum::Markup.formats[:markdown] = { :name => "Markdown", :regexp => /mkdn?|mdown|markdown/, :reverse_links => false }
