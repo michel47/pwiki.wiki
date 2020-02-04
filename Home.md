@@ -1,7 +1,9 @@
 # Personal Wiki
 
-* [vimwiki index page][index] markdown-wikilink
-* [[vimwiki index page|index]] reverse_wikilink (gollum/github style)
-* [[index|vimwiki index page]] mediawiki style link
-* [[second-page]]
-* CamelCase
+## wiki link format :
+* ``[linktext][WikiPage]`` [vimwiki index page][index] markdown-wikilink
+* ``[Link text|WikiPage]`` [[vimwiki index page|index]] reverse_wikilink (gollum/github style)
+* ``[WikiPage|Link text]`` [[index|vimwiki index page]] mediawiki style link
+* [CamelCase] not supported
+
+* [[second page]]
