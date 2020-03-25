@@ -1,5 +1,8 @@
 # Personal Wiki
 
+
+my journey : [myjourney|here]
+
 ## wiki link format :
 * ``[WikiPage|Link text]`` [[index|vimwiki index page]] mediawiki style link
 * ``[linktext][WikiPage]`` [vimwiki index page][index] markdown-wikilink
