@@ -1,24 +1,49 @@
-# my encounter w/ covid-19
+# my journey with Lovid20
 
-### Sat Mar 21 14:00 CET 2020:
-- feeling [out of breath][1] when riding in the forest
-- oozing noise [^1] while breathing...
- 
-### Sun Mar 22 18:51:55 CET 2020
-- soar throat in the morning
-- headache and musles pain (myalgia)
-- not hungry
-- weakness
-- sleep arround 2pm
-- chills fever at 5pm
-- light [pneumonia][4] symptoms (??)
+### Wed Mar 25 08:54:21 CET 2020
+- horrible night until 5am;
+  - Pain in chess from 12 to 1
+  - @amber said don't give any more conciousness to the virus
+  - Freezing at 4 piled up layers
+  - No breath &  chiver from 4 to 5
+  - 
+   My breathing capacity is indeed reduced : ashma style, it is stressful
+   The wierd thing is I don't cough at all, Not sure if good or bad :
+   I don't get anything out of my lungs
+- I believe the entry point was the eyes as they still itch/hurt
+ and I have dry goop oozing out of them
+- when I do OM I am totally out of breath
 
-- vit C
-- tisane de sureau dans la journee
-- et [buis][5] le soir
+- cutting all the ties with covid-19 to be full present in my higher journey
 
-- bed at 9pm
-.
+#### morning: 
+
+- lucky morning was good I slept from 5:30 to 6:30am
+  feel well but dry mouth and fast heart rate
+
+ @colleen: I gargled with coconut oil the last couple of nights
+           and I felt it helped the dryness
+
+ - First time I have dry month
+
+ - now full consciousness of who we are
+ - Now room for LOVE
+ - Music therapy will help, OMs and all, Drinking tons too
+ - I will sleep today for sure max Gap between naps 2 :tomato:
+
+ - boiling water plus 2 drops plus towel over the head over the pan
+
+### Tue Mar 24 07:58:12 CET 2020
+- morning a little chest pain
+- no running nose
+- constipation now!
+- temp: 36.6d
+- thyme+clay gargle
+- vit C, beepolen,pro-biotic
+- per Colleen's collegue : ACE pathways might not be god for covid so ginge+curcuma might not be a good idea
+- get out of breath at effort w/ long recovery time
+- itchy eyes at 17:58 (! dryness)
+
 
 ### Mon Mar 23 07:24:11 CET 2020
 
@@ -56,16 +81,27 @@ afternoon:
 - no temp in the evening
 - bed at 10pm
 
-### Tue Mar 24 07:58:12 CET 2020
-- morning a little chest pain
-- no running nose
-- constipation now!
-- temp: 36.6d
-- thyme+clay gargle
-- vit C, beepolen,pro-biotic
-- per Colleen's collegue : ACE pathways might not be god for covid so ginge+curcuma might not be a good idea
-- get out of breath at effort w/ long recovery time
-- itchy eyes at 17:58 (! dryness)
+
+### Sun Mar 22 18:51:55 CET 2020
+- soar throat in the morning
+- headache and musles pain (myalgia)
+- not hungry
+- weakness
+- sleep arround 2pm
+- chills fever at 5pm
+- light [pneumonia][4] symptoms (??)
+
+- vit C
+- tisane de sureau dans la journee
+- et [buis][5] le soir
+
+- bed at 9pm
+.
+
+### Sat Mar 21 14:00 CET 2020:
+- feeling [out of breath][1] when riding in the forest
+- oozing noise [^1] while breathing...
+ 
 
 [^1]: [stridor][2] not a [wheeze][3]
 
