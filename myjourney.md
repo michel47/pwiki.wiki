@@ -13,14 +13,20 @@ so in reverse chronology :
 
 ### Thu Mar 26 10:55:59 CET 2020
 
-- Super nice night
+#### morning:
+- Super nice night, wake up arround 5:20-ish
+  (was it the [healing meditation](https://ytube.netlify.com/ytnoad.htm#8HKI_7AZ3kU))
+- Few minor things are still off but hey that's part of the process
+- (soar throat, dry eyes, lungs pain, elevated heart rate at wake up time)
+
+#### afternoon: 
 - troat a little restricted
 - pain w/ pressure on amydals 
 - fill when swallowing 
 - warm clay on chest in morning
 - sun bath in afternoon
 - use onion as "fidgeting" ball
-
+- other alternative med : http://cloudflare-ipfs.com/ipfs/QmVascFGSbDJ2dB8SNwhVCGvYsY3kEuB6148DnPVH9c3Df/
 
 ### Wed Mar 25 08:54:21 CET 2020
 - horrible night until 5am;
