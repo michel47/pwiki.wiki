@@ -33,7 +33,7 @@ so in reverse chronology :
   - Pain in chess from 12 to 1
   - @amber said don't give any more conciousness to the virus
   - Freezing at 4 piled up layers
-  - No breath &  chiver from 4 to 5
+  - No breath &  chiver from 4 to 5 (fever)
   - 
    My breathing capacity is indeed reduced : ashma style, it is stressful
    The wierd thing is I don't cough at all, Not sure if good or bad :
@@ -72,6 +72,7 @@ so in reverse chronology :
   
 ### evening
 
+ - no fever : T = 36.5d
  - meditation before bed
    <https://ytube.netlify.com/ytnoad.htm#8HKI_7AZ3kU>
 
