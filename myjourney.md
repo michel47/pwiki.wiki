@@ -1,5 +1,27 @@
 # my journey with Lovid20
 
+First thank you all for your love and tons of warmth messages
+I receive straight to my heart.
+
+~Peace Love and Care
+<br>+Michel ([+41 7676 0 9400][tel])
+
+Here is a little summary of what's going on with me,
+no worry to have, I will pull the alarm if needing.
+<br>
+so in reverse chronology :
+
+### Thu Mar 26 10:55:59 CET 2020
+
+- Super nice night
+- troat a little restricted
+- pain w/ pressure on amydals 
+- fill when swallowing 
+- warm clay on chest in morning
+- sun bath in afternoon
+- use onion as "fidgeting" ball
+
+
 ### Wed Mar 25 08:54:21 CET 2020
 - horrible night until 5am;
   - Pain in chess from 12 to 1
@@ -24,14 +46,29 @@
  @colleen: I gargled with coconut oil the last couple of nights
            and I felt it helped the dryness
 
- - First time I have dry month
+- First time I have dry month
 
- - now full consciousness of who we are
- - Now room for LOVE
- - Music therapy will help, OMs and all, Drinking tons too
- - I will sleep today for sure max Gap between naps 2 :tomato:
+- now full consciousness of who we are
+- Now room for LOVE
+- Music therapy will help, OMs and all, Drinking tons too
+- I will sleep today for sure max Gap between naps 2 :tomato:
 
- - boiling water plus 2 drops plus towel over the head over the pan
+- boiling water plus 2 e-oils drops plus towel over the head over the pan
+
+### afternoon
+
+- feel weight on the chest, still no cough
+- runny noze at lunchtime
+- light headache
+ 
+- inalation with a pine tree branch in boiling water,
+  (helps clear up the noze : i.e. make it runs !)
+  
+### evening
+
+ - meditation before bed
+   <https://ytube.netlify.com/ytnoad.htm#8HKI_7AZ3kU>
+
 
 ### Tue Mar 24 07:58:12 CET 2020
 - morning a little chest pain
@@ -111,3 +148,5 @@ afternoon:
 [4]: https://www.webmd.com/lung/understanding-pneumonia-basics#1
 [5]: https://www.webmd.com/vitamins/ai/ingredientmono-319/boxwood#
 [6]: https://www.healthline.com/human-body-maps/chest#1
+
+[tel]: callto:+41767609400
