@@ -11,6 +11,24 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Fri Mar 27 04:45:38 CET 2020
+
+- thyme + lemon tea
+- clove essential oil
+- light pain in lungs and sternum, as well as left colar bone
+- dry eyes
+- headache at lunch
+- all day good w/o any breathing issue
+- can stil do 10 pushup w/ gasping for air
+- be able to get a little out from the lungs ...
+- pine neddle boiling water inhalation is still draining noze!
+- pain in lungs seems like a "point de coté"
+
+#### night: 
+- slept well, woke up ar 4:45a
+- a student of [@Roland] wrote me : [this](kena.md)
+
+
 ### Thu Mar 26 10:55:59 CET 2020
 
 #### morning:
