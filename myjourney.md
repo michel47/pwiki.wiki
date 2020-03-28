@@ -1,7 +1,7 @@
 # my journey with Lovid20
 
-First thank you all for your love and tons of warmth messages
-I receive straight to my heart.
+First thank you all for your love and tons of warm messages
+I have received, it goes straight to my heart.
 
 ~Peace Love and Care
 <br>+Michel ([+41 7676 0 9400][tel])
@@ -11,7 +11,13 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
-### Fri Mar 27 04:45:38 CET 2020
+### Sat Mar 28 06:30:04 CET 2020 (day 7)
+
+- nice night, woke up 6am with a little nausea
+- medit (shamanic drums): <https://ytube.netlify.com/ytnoad.htm#ZDRdhPgVeEY>
+- origano drop + clay
+
+### Fri Mar 27 04:45:38 CET 2020 (day 6)
 
 - thyme + lemon tea
 - clove essential oil
@@ -21,15 +27,19 @@ so in reverse chronology :
 - all day good w/o any breathing issue
 - can stil do 10 pushup w/ gasping for air
 - be able to get a little out from the lungs ...
+- ichy eyes use VitaFons' water
 - pine neddle boiling water inhalation is still draining noze!
 - pain in lungs seems like a "point de coté"
+- the covid19 to [#lovid20][li20] upgrade has been successfully completed
+
+[li20]: https://qwant.com/?q=%23lovid20
 
 #### night: 
 - slept well, woke up ar 4:45a
 - a student of [@Roland] wrote me : [this](kena.md)
 
 
-### Thu Mar 26 10:55:59 CET 2020
+### Thu Mar 26 10:55:59 CET 2020 (day 5)
 
 #### morning:
 - Super nice night, wake up arround 5:20-ish
@@ -46,7 +56,7 @@ so in reverse chronology :
 - use onion as "fidgeting" ball
 - other alternative med : http://cloudflare-ipfs.com/ipfs/QmVascFGSbDJ2dB8SNwhVCGvYsY3kEuB6148DnPVH9c3Df/
 
-### Wed Mar 25 08:54:21 CET 2020
+### Wed Mar 25 08:54:21 CET 2020 (day 4)
 - horrible night until 5am;
   - Pain in chess from 12 to 1
   - @amber said don't give any more conciousness to the virus
@@ -70,7 +80,7 @@ so in reverse chronology :
  @colleen: I gargled with coconut oil the last couple of nights
            and I felt it helped the dryness
 
-- First time I have dry month
+- First time I have dry mouth
 
 - now full consciousness of who we are
 - Now room for LOVE
@@ -95,7 +105,7 @@ so in reverse chronology :
    <https://ytube.netlify.com/ytnoad.htm#8HKI_7AZ3kU>
 
 
-### Tue Mar 24 07:58:12 CET 2020
+### Tue Mar 24 07:58:12 CET 2020 (day 3)
 - morning a little chest pain
 - no running nose
 - constipation now!
@@ -107,7 +117,7 @@ so in reverse chronology :
 - itchy eyes at 17:58 (! dryness)
 
 
-### Mon Mar 23 07:24:11 CET 2020
+### Mon Mar 23 07:24:11 CET 2020 (day 2)
 
 night:
 
@@ -144,7 +154,7 @@ afternoon:
 - bed at 10pm
 
 
-### Sun Mar 22 18:51:55 CET 2020
+### Sun Mar 22 18:51:55 CET 2020 (day 1)
 - soar throat in the morning
 - headache and musles pain (myalgia)
 - not hungry
@@ -160,7 +170,7 @@ afternoon:
 - bed at 9pm
 .
 
-### Sat Mar 21 14:00 CET 2020:
+### Sat Mar 21 14:00 CET 2020 (day 0)
 - feeling [out of breath][1] when riding in the forest
 - oozing noise [^1] while breathing...
  
