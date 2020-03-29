@@ -1,5 +1,1202 @@
 ## The Electro Therapy Device Frequency List
 
+Coronaviridae Infections: 0.04, 0.24, 9.68, 42.85, 172.5, 203, 412.5, 592.5, 775.29, 819.34
+Coronavirus (Human 1) 229E (HCoV-229E, OC43): 0.04, 0.24, 33.4, 72.54, 305.37, 443.22, 507, 621.73, 775, 900.4
+Coronavirus (Human 2) NL63 (HCoV-NL63, HKU1): 0.05, 0.2, 33.4, 72.54, 305.37, 443.22, 512.5, 621.73, 739, 900.4
+Coronavirus (Middle East RS) (MERS-CoV): 0.05, 0.2, 33.4, 75.5, 308.5, 441.5, 507, 621.73, 735, 900.4
+Coronavirus (Novel) (2019-nCoV): 0.05, 0.2, 33.4, 72.54, 305.37, 452.55, 509.75, 621.73, 738.5, 900.4
+Coronavirus (SARS) NL63 (HCoV-NL63, HKU1): 0.05, 0.2, 33.4, 72.54, 305.37, 443.22, 507, 621.73, 735, 900.4
+Coronavirus (Wuhan) (2019-nCoV): 0.05, 0.2, 33.4, 72.54, 305.37, 452.55, 509.75, 621.73, 738.5, 900.4
+CoronaVirus - 291.7, 331.4, 437.6, 497.1, 583.5, 662.7, 1167, 1312.8, 1491.2, 2333.9, 2650, 4667.8, 145.9, 165.7
+Corona Virus Sars: 152.19,155,304.39,309.89,456.5,464.89,608.7,619.89,760.89,774.79,1217.5,1239.7,1369.59,1394.7,2435,2479.5,4870,4959,9740,9918
+Corona Virus: 145.9,165.69,291.69,331.39,437.6,497.1,583.5,662.7,1167,1312.79,1325.5,1491.2,2333.9,2651,4667.8,5301.89,9335.6
+
+Coronavirus 2020 (Hz): 164, 165, 166, 292, 293, 294, 302, 303, 304, 305, 328, 464, 605, 606, 607, 608, 725, 1178, 1209, 1314, 2355
+Abdominal inflammation - 1.2, 2720, 2489, 2170, 1800, 1600, 1550, 776, 727, 465, 444, 1865, 146, 125, 95, 72, 20, 450, 440, 428, 660
+Abdominal pain - 10000, 3, 3000, 95
+Abdominal pain - 10000, 3, 3000, 95 rife therapy
+Abscesses (also use Staphylococcus aureus and see Listeriose) - 2720, 2170, 880, 787, 727, 190, 500
+Abscesses secondary - 1550, 802, 760, 465, 444, 450, 428, 660
+Acidosis (hyper acidity) - 10000, 880, 802, 787, 776, 727, 20, 146
+Acne - 2720, 2170, 1800, 1600, 1550, 1552, 1500, 802, 880, 787, 727, 564, 778
+Acne secondary - 760, 465, 444, 450, 428, 660
+Acne vulgaris - 564
+Aconite (used to stimulate lymphocyte production) - 3347, 5611, 2791
+Actinobacillus (a potentially pathogenic bacteria normally found in mammals) - 773 , 776, 778, 822
+Actinomyces israelii (a bacterium normally found in the bowel and throat that can cause deep, pus-filled holes in tissue) - 222, 262, 2154, 465, 488, 567, 7880, 10000, 787, 747, 727, 20
+Acupuncture disturbance field (scar focus) - 5.9
+Acute pain - 3000, 95, 10000, 1550, 802, 880, 787, 727, 690, 666
+Adenoids - 1550, 802, 880, 787, 776, 727, 444, 20, 428, 660, 2720, 2170
+Adenoma, cervical (epithelial tumor of the cervix that can be either benign or malignant. Also see Cancer.) - 433
+Adenovirus (a virus that can cause colds/flu and infections in the lungs, stomach, and intestines) - 333, 523, 786, 768, 959, 962
+Adhesions - 2720, 2170, 1550, 802, 880, 787, 776, 760, 727, 190 (each rife frequency can be entered into the frequency generator )
+Adnamia, geriatric (fatigue of age) - 60, 27.5
+Adnexitis (swelling of the ovaries or Fallopian tubes) - 440, 441, 522, 572, 3343, 3833, 5312
+Adrenal stimulant - 10, 20, 2250
+Aflatoxin (a liver-damaging toxin produced by certain food molds) - 344, 510, 943, 474, 476, 568
+African trypanosomuasis - 656, 988, 780
+AIDS (not for use in U.S. see HIV) - 2489, 465, 727, 787, 880, 1550, 1500, 1.2, 31000, 31750, 34750
+AIDS secondary - 1113 for 12 min, 2128 for 16 min, 6121 for 21 min, 33 for 1 min
+AIDS (1) - 1.44, 1550, 1500, 249, 418, 727, 787, 880, 2489, 3100, 3175, 3475
+AIDS, Kaposi's sarcoma - 249, 418
+Alcoholism - 10000
+Allergy - 10000, 880, 787, 727, 3, 330, 5000
+Alopecia (loss of hair) - 20, 10000, 880, 787, 727, 465, 146, 800, 1552
+ALS (Amyotropic lateral sclerosis, possibly caused by mycolplasma fermentans. Also use MS and see Lyme freqs) - 2900, 864, 790, 690, 610, 484, 986, 644, 254
+Alternaria tenuis (a fungus associated with lung ailments) - 853, 304
+Amenorrhea (absence of menstruation) - 10000, 880, 1550, 802, 787, 760, 727, 465, 20
+Amoeba (a single-celled, sometimes-infectious microorganism) - 310, 333, 532, 732, 769, 827, 1522
+Amoeba hepar abcess (liver abcess caused by amoebic infection) - 344, 605
+Amoebic dysentery (see Entamoeba histolyica)
+Amyotropic lateral sclerosis (see ALS)
+Anal itching (also use Parasites enterobiasis and see Parasites general set) - 10000, 880, 787, 760, 727, 465, 125, 120, 95, 72, 444, 1865, 20, 773, 826, 827, 835, 4152
+Anaphiaxis (anaphylactic shock)- 10000
+Aneurysm - 880, 787, 760, 727, 465, 125, 95, 72, 444, 1865, 20, 727
+Angina (quinsy in swat) - 787, 776, 727, 465, 428, 660
+Angina pectoris - 3, 230, 2720, 2170, 1800, 1600, 1500, 880, 832, 787, 776, 727, 465, 444, 1865, 125, 95, 72, 20, 660, 7.83
+Ankylosing spondylitis - 3000, 95, 1550, 802, 880, 787, 776, 727, 650, 625, 600, 28, 10, 35, 28, 7.69, 1.2, 110, 100, 60, 428, 680
+Anosmia (loss of smell) - 20, 10000
+Anthrax - 500, 633, 1365, 1370, 768, 414, 900
+Antiseptic (see General antiseptic)
+Apoplexy, stroke paralysis - 40, 1800, 880, 787, 727, 650, 625, 600, 125, 95, 72, 20, 1865, 522, 428
+Appendicitis (If micro perforation has occurred, infection must be eliminated before drinking any water. Even a few drops of water may be fatal) - 1550, 802, 880, 787, 727, 444, 380, 190, 10, 650, 444, 522, 125, 95, 72, 20, 522, 146, 440, 450
+Appetite, lack of - 465, 444, 1865, 125, 95, 72, 20, 10000, 880, 787, 727 (each rife frequency can be entered into the frequency generator )
+Arenas tennus - 667
+Arnica (a topical healing herb) - 1042, 1032
+Arsenic alb. (homeopathic cell salt) - 562
+Arteriosclerosis (hardening of the arteries; regeneration takes time. Also try chlamydia pneumonia and CMV freqs) - 10000, 2720, 2170, 1800, 1600, 1500, 880, 787, 776, 727, 20
+Arthritis - 120 for 20 min, 727, 787, 880, 1550, 802, 1664, 80, 60, 40, 30, 25, 26, 20, 10, 5000, 10000, 7.69, 3, 1.2, 28 for 3 min, 1.5 for 10 min.
+Arthritis, arthralgia due to gout - 9.39
+Arthritis, arthrosis, and parathyroid disturbances affecting calcium metabolism - 9.6 rife frequency list on this page are from Rife machine users
+Arthritis, focal origin gastrogenic, tonsiltogenic, and paresis - 9.39
+Arthritis, rheumatoid (Cause could be bacteria like chlamydia pneumonia or dental bacteria which must be addressed too. Also try General antiseptic and Parasites roundworms general if no response.) - 250, 1.2, 650, 625, 600, 787, 727, 262, 776
+Arthritis, secondary - 2720, 1000, 1500, 770
+Asian grippe A - 516, 656, 434
+Aspergillus flavus (mold found on corn, peanuts, and grain that produces aflatoxin) - 1823, 247, 1972
+Aspergillus glaucus (blue mold occurring in some human infectious processes) - 524, 758
+Aspergillus niger (common mold that may produce severe and persistent infection) - 374, 697
+Aspergillus terreus (mold occasionally associated with infection of the bronchi and lungs) - 743, 339
+Asthma (also see Breathing, deep and Liver support, and use Parasites roundworms, ascaris, and toxocara to determine which sets work best) - 2720, 2170, 1800, 1600, 1500, 1283, 1233, 880, 787, 727, 0.5, 522, 146, 125, 95, 72, 444, 20
+Asthma (1) - 1283, 1233, 4.7
+Asthma (2) - 1234, 3672, 7346, 727, 787, 880, 10000, 47, 120 for 5 min (each rife frequency can be entered into the frequency generator )
+Astrocytoma (see Cancer, astrocytoma)
+Ataxia (incoordination of muscles. Slow results in some cases) - 2720, 2170, 1800, 1600, 1500, 880, 787, 776, 727, 650, 625, 600, 444, 1865, 125, 95, 72, 20
+Ataxia, spastic - 9.19, 8.25, 7.69
+Athlete's foot (also see Epidermophyton floccinum and Tinea freqs) - 20, 727, 787, 880, 5000, 644, 766, 464, 802, 1552, 9999, 3176, 304 for 5 minutes ( rife frequency list on this page are from Rife machine users )
+Atmenic Aib. - 562
+Attention Deficit Disorder (Probably important to avoid preservatives, aspartame, dyes, and other potential toxins. Try Shigella, Chlamydia pneum., and General antiseptic)
+Autointoxication - 522, 146, 1550, 10000, 800, 880, 787, 727, 20
+Babesiosis - 76, 570, 1583, 1584
+Bacillinum (homeopathic nosode) - 132, 423, 432, 785, 853, 854, 921, 1027, 1042, 1932
+Bacillus Coli Rod Form - 800
+Bacillus Coli Virus - 1552, 2872
+Bacillus infections (B. coli, B. coli rod) - 787, 880, 802, 727, 1552, 800
+Bacillus subtilis (can cause conjunctivitis) - 432, 722, 822, 1246
+Bacillus thuriniensis - 520, 2551, 902, 1405 ( rife frequency list on this page are from Rife machine users )
+Backache (if no relief from these, use kidney stimulation freqs and drink plenty of water) - 760, 1550, 802, 880, 787, 727, l0000, 41.2 for 3 min, 212, 305 for 6min, 33 for 5min.
+Backache and spasms (1) - 120, 212, 240, 424, 465, 528, 760, 727, 787, 880, 1550, 2112, 5K, 10K
+Back pain (1) - 9.3, 9.4, 9.6, 7.6, 7.7, 3, 0.5, 432, 465, 727, 728, 776, 784, 787
+Bacteria Lactis Nosode - 512, 526, 5412
+Bacterial infections (if bacterial infection is chronic and the type is accurately diagnosed and neither frequencies nor antibiotics are effective long term, also use Parasites general and roundworms sets. Also see General antiseptic and specific types.) - 20, 465, 866, 664, 690, 727, 787, 832, 800, 880, 1550, 784
+Bacterium coli (a type of E. coli normally found in the intestines, water, milk, and soil that is the most frequent cause of urinary-tract infections and a common cause of wound infection) rife therapy- 642, 358, 539
+Bacterium lactis nosode - 512, 526, 798, 951, 5412
+Bacteroides fragilis (use with Parasites ascaris set) - 633 to 637
+Bad breath (see Halitosis)
+Baker's Yeast allergy (homeopathy preparation) - 775, 843
+Banti's syndrome (Ailment in which blood vessels between the intestines and the liver become blocked, leading to congestion of the veins, an enlarged spleen, bleeding of the stomach and intestines, cirrhosis of the liver, and blood cell destruction.) - 1778
+Barley smut (homeopathic preparation for an allergen) - 377, 224, 1447
+Basidiomycetes - 751
+BC G Vaccine - 277, 768, 832, 725
+Bed wetting (enuresis. See also Parasite general, pinworm, and ascaris freqs) - 880, 1550, 802, 787, 727, 465
+Bedsores - 880, 1550, 802, 787, 727, 465, 20, 1.2, 73
+Bell's Palsy (1) - 2.4, 3, 3.9, 7.83, 20, 27.57, 33, 35, 40, 47.5, 57.5, 72, 90.88, 110, 125, 194, 222, 304, 393.5, 464, 565.5, 600, 625, 650, 727, 776, 787, 833, 880, 932.5, 1250
+Bermuda smut (homeopathic preparation for an allergen) - 422, 767, 847, 971, 644, 780
+Biliary cirrhosis (an inflammatory condition in which bile flow through the liver is obstructed) - 381, 514, 677, 2271, 1250, 170, 715, 774, 776
+Biliary headache - 8.5, 3.5
+Biliousness - 1550, 802, 10000, 880, 832, 787, 727, 465
+Bilirubin (a bile pigment that may result in jaundice in high concentrations. See also Liver support) - 717, 726, 731, 863, 9305, 649, 734
+Biting of insects - 880, 727
+Black widow - 376, 728
+Bladder and prostate complaints - 880, 1550, 802, 787, 727, 465, 20, 9.39
+Bladder TBC - 642, 771, 360, 726, 724
+Blastocystis hominus - 365, 595*, 844, 848, 1201, 1243, 5777, 11425, 11841, 11967, 13145, 13469*, 21776
+Blepharisma - 3120
+Blood diseases - 880, 787, 727
+Blood pressure, high (see Hypertension)
+Blood pressure, low (see Hypotension)
+Blue cohosh (a healing herb) - 364
+Boils (see Furunkulosis)
+Bone disease, periodontal disease (see osteo) - 47.5, 1800, 1600, 650, 625, 600, 880, 787, 776, for 3 min, 727/728 for 15 min
+Bone regeneration - 2720, 10000
+Bone spurs - 1.2, 250
+Bone trauma (cuts, fractures) - 380, 1550, 802, 10000, 880, 787, 727, 2720
+Borrelia/borreliosis (see Lyme disease)
+Botrytis - 1545
+Botrytis cinereas - 1132, 212
+Botulinum rife therapy(a bacillus that causes an often fatal form of food poisoning) -518, 533, 639, 172, 1372, 691, 683
+Brachial neuralgia - 0.5
+Brain tumor (see Cancer, droglioma, astrocytoma, glioma)
+Branhamella (Moraxella) catarrhalis - 2013, 579, 581, 687, 770, 772, 775, 778, 2013
+Breast, fibroid cysts - 880, 1550, 802, 787, 776, 727, 690, 666, 267, 1384
+Breathing, deep - 1234, 3672, 7344
+Bright's syndrome (see Nephritis)
+Bronchial asthma (see Asthma)
+Bronchial pneumonia (see Pneumonia, bronchial)
+Bronchiectasis (chronic dilatation of the bronchi) - 342, 510, 778
+Bronchitis - 880, 727, 9.39, 9.35, 1234, 3672, 7344, 743, 20, 72, 333, 452, 464, 683
+Bronchitis secondary - 776, 766
+Bronchopneumonia borinum (see Pneumonia, bronchial)
+Brown recluse - 724
+Brucella abortus (undulant fever or Bang's bacillus, found in cattle) - 1423
+Brucella melitensis (form of Brucella found in goats and sheep) - 748, 643, 695
+Bruises - 9.1, 110, 10000
+Bubonic plague (Versenia pestis; spread primarily by rats) - 500, 333, 210, 216
+Bubonic plague secondary infections - 880, 787, 727, 20
+Bunion pain - 20
+Burns - 190, 10000, 880, 787, 727, 465, 200
+Bursitis (May be caused by any number of organisms and viruses; experiment with arthritis frequencies as well.) - 880, 787, 727 ]
+BX Virus - 2128, 3713
+Caeliacia - 674
+Calming - 6000
+Campylobacter (bacteria causing sudden infectious diarrhea in newborns) - 732, 733, 1633, 1834, 2222, 333, 378
+Cancer (BASIC SET. Also see rotation of General sets 1, 2, and 3 as Basic sets. All others below are SECONDARY but may provide useful additional frequencies depending on type. Also add ones determined from scans. See Electroherbalism Cancer Regimen for more information.) - 2128, 2008, 2184, 2084, 2048, 2720, 2452, 6064, 120, 524, 854, 800, 728, 784, 880, 666, 464, 5000, 3176, 10000, 3040
+Cancer (experimental additional frequencies to basic sets) - 55.56, 6.8, 440, 778, 1050, 1550, 2180, 663, 3672
+Cancer cells, conidium head - 728
+Cancer maintenance secondary - 120, 250, 428, 465, 600, 626, 650, 661, 664, 667, 690, 728, 776, 784, 800, 802, 832, 880, 1489, 1550, 1600, 1865, 2000, 2012, 2100, 2170, 2490, 2730 for 1 min.
+Cancer not killed by 2008/2128 - 2180, 2182, 2184
+Cancer, adenocarcinoma, esophageal - 47, 2182, 2219, 832, 2084, 2127, 2160, 2452, 2876
+Cancer, adenoma - 433
+Cancer, astrocytoma (common tumor of brain and central nervous system) -857, 9.19, 8.25, 7.69, 2170, 543, 641, 2127, 880, 690, 666
+Cancer, bladder secondary (see Parasites, schistosoma)
+Cancer, breast (1) - 2100, 2104, 2116, 2120, 866, 2128, 676, 2152, 166, 2182, 732, 3072, 2150, 1550, 2189, 2112, 3072, 2008, 120
+Cancer, breast (1) secondary - 422, 942, 4412, 1862, 808, 1552, 728, 2720, 1234, 690, 2160, 2136, 477, 28, 317, 96, 3176, 3040, 2145, 2048, 1830, 2112
+Cancer, breast (2) - 3672, 2008, 2063, 2103, 2128, 2146, 2133, 2162, 2173, 2180, 2189, 2208, 2263, 2289, 2333, 1865, 444, 125, 95, 72, 48
+Cancer, breast (3) - 656, 127, 1582, 478, 982, 2134, 2120, 9000, 9999, 304
+Cancer, breast (4) - 2128 for 56 mins, 33, 1131 for 1 min
+Cancer, BX virus - 2128, 3713, 2876
+Cancer, BY virus - 2008, 3524
+Cancer, carcinoma, basal cell skin - 2116 for 30 min, 760, 2280 for 5 min
+Cancer, carcinoma, bronchial - 462, 776, 852, 1582, 2104, 2144, 2184, 3672
+Cancer, carcinoma, colon - 656
+Cancer, carcinoma, general - 2128, 1820
+Cancer, carcinoma, larynx - 327, 524, 731, 1133
+Cancer, carcinoma, liver (1) - 393, 479, 520, 734, 3130
+Cancer, carcinoma, liver secondary (see Hepatitis B and Parasites, fluke, liver)
+Cancer, carcinoma, liver, fermentative - 214
+Cancer, carcinoma, scan - 728, 690, 2008, 2104, 2112, 2120, 2128, 2136, 2144, 2152, 2160, 2168, 2176, 2184, 2192, 2200, 2217, 5000, 9999, 304
+Cancer, carcinoma, uterine, fermentative - 127
+Cancer, cervical secondary (see Papilloma virus)
+Cancer, droglioma (see also Cancer, glioma, astrocytoma) - 853
+Cancer, fibrosarcoma (malignancy containing connective tissue and developing rapidly from small bumps on the skin) - 1744
+Cancer, fibrous tumor secondary - 1340
+Cancer, gastric, adenocarcinoma - 676
+Cancer, general, set 1 - 728, 784, 880, 464, 666, 2720, 800, 120, 2084, 2184, 2050, 524, 2489, 2720, 854, 2008, 2128, 5000, 10000, 3176, 304
+Cancer, general, set 2 - 727, 786, 880, 465, 1552, 802, 1862, 2182, 20, 64, 72, 96, 125, 664, 2489, 2720, 2048, 2008, 2127, 3176, 665, 3040, 10000, 3176, 304
+Cancer, general, set 3 - 728, 943, 414, 866, 886, 732, 676, 690, 776, 240, 650, 442, 2180, 2489, 1865, 523, 128, 2128, 2008, 2049, 2720, 10000, 3176, 304
+Cancer, glioblastoma - 720, 2008, 2128, 2180, 2182, 728, 832, 800, 664, 20, 855, 543, 641, 857
+Cancer, glioblastoma tremor - 463, 466
+Cancer, gliomas (largest group of brain cancers) - 543, 641, 857
+Cancer, Hodgkin's disease (a form of malignancy characterized by enlargement of the lymph nodes, spleen, and lymph tissue and often includes weight loss, fever, night sweats, and anemia. Also called lymphogranuloma. Also see Chlamydia pneumoniae.) - 552, 1522
+Cancer, Kaposi's sarcoma - 249, 418, 647
+Cancer, leukemia - 2127, 2008, 880, 787, 727, 690, 666, 2217
+Cancer, leukemia "hairy cell" (typified by abnormal blood cells & shortage of others) - 122, 622, 932, 5122, 488, 781
+Cancer, leukemia myeloid (characterized by rapid growth of incompletely-formed white blood cells) - 422, 822
+Cancer, leukemia, feline (cat) - 424, 830, 901, 918
+Cancer, leukemia, lymphatic - 478, 833
+Cancer, leukemia, T-cell - 222, 262, 822, 3042, 3734
+Cancer, liver (see Cancer, carcinoma, liver)
+Cancer, liver secondary (see Hepatitis B and Parasites, fluke, liver)
+Cancer, lung (see Cancer, carcinoma, bronchial)
+Cancer, lymphogranuloma, lymphoma (see Hodgkin's disease)
+Cancer, lymphogranuloma venereum secondary (see Chlamydia trachomatis)
+Cancer, lymphosarcoma - 482
+Cancer, melanoma metastasis - 979
+Cancer, multiple myeloma secondary (see Cancer, Kaposi's sarcoma)
+Cancer, mycosis fungoides (a form of skin cancer resembling eczema) - 852
+Cancer, nasopharyngeal secondary (see EBV)
+Cancer, pain - 3000, 95, 2127, 2008, 727, 690, 666
+Cancer, plasmacytoma (plasma-cell tumor) - 475
+Cancer, prostate (also see Prostate adenominum and Prostate hyperplasia) - 20, 60, 72, 95, 125, 666, 727, 787, 790, 766, 800, 920, 1998, 1875, 442, 2008, 2127, 2128, 2217, 2720, 2050, 2250, 5000, 2130, 2120, 690, 304
+Cancer, prostate (1) - 2128, 2125, 2131, 2140 for 3 to 6 min, 2145, 666, 3672 for 3 to 4 min
+Cancer, prostate (Vega result 1) - 854, 1840, 2145, 2288
+Cancer, rhabdomyosarcoma (1) - 2000, 2005, 2008, 2016, 2048, 2084, 2093, 6024, 2100, 2128, 2127, 2184, 2217, 6384, 728, 784, 880, 464
+Cancer, rhabdomyosarcoma, embryonal (Vega result 1) - 2586, 5476, 4445
+Cancer, rhabdomyosarcoma, embryonal - 2004, 2008, 2016, 2032, 2040, 2060, 2586, 6024
+Cancer, sarcoma general - 1755, 2008, 3524
+Cancer, skin (see Cancer, carcinoma, basal cell skin and specific forms)
+Cancer, stomach secondary (see Heliobacter pylori)
+Cancer, tertiary - 20, 421, 965, 50, 383
+Cancrum oris (rapidly growing oral or nasal ulcer) - 20, 727, 787, 802, 880
+Candida (use Parasite general, roundworm, and ascaris if these don't work long term) - 414, 464, 877, 866, 886, 254.2, 381, 661, 762, 742, 1151, 450
+Candida carcinomas - 2167, 2182, 465
+Candida secondary (also use other parasite sets (esp roundworm freqs) if necessary) - 72, 422, 582, 727, 787, 802, 1016, 1134, 1153, 1550, 2222, 412, 543
+Candida tertiary (some causal factors) - 880, 95, 125, 20, 60, 225, 427, 240, 650, 688, 152, 442, 8146, 751, 1146
+Candida tropicalis - 1403, 675, 709
+Canine parvovirus - 185, 188, 323, 428, 433, 562, 613, 622, 1000, 4027
+Canine parvovirus, mutant strain - 323, 514
+Canine parvovirus, type B - 323, 535, 613, 755, 761, 764, 766, 768
+Canker sore (see Stomatitis aphthous)
+Carbo animalis (homeopathic remedy from animal-bone charcoal) - 444
+Carbuncles (see Staphylococcus aureus)
+Cardiacedema - 9.19
+Carpal tunnel secondary - 2008, 666
+Carvularia spiratera - 879
+Cat virus (1) - 364, 379, 645, 654, 786, 840-849, 857, 967, 6878
+Cataract (also use eye formula antioxidant supplement for all macular degeneration) - 1830, 728, 784, 787, 800, 880, 10000
+Cataract, brunescent (brown opacity in later life) - 2010, 1335, 1830
+Cataract, complicated (secondary type caused by disease, degeneration, or surgery) - 1830, 496, 325, 774
+Cataract (1) - 1830, 1600, 9999, 1552, 2110, 1335, 1654, 2187, 2195, 2211
+Catarrh - 1550, 802, 800, 880, 787, 727, 444, 20
+Causticum - 540, 1013
+Cells of Leudig (colon) tonic - 2500
+Cephaloshorium (fungi that are the source of some broad-spectrum antibiotics) - 481, 3966, 544
+Cephalothecium - 371, 574, 6933
+Cerebral palsy - 880, 787, 727, 522, 146
+Cerebrospinal troubles - 10000
+Cerumen (ear wax) - 311, 320, 750, 984, 720
+Cervical polyp - 277, 288, 867, 687, 744
+Cervicitis, womb neck inflammations - 20, 727, 787, 880
+Cervix adenoma (epithelial tumor of the cervix) - 433
+Chaetomiumglobosum - 221, 867, 102
+Chakra base root - 20, pulsed at 4Hz.
+Chancre (see Syphilis)
+Chelidonium - 162
+Chemical sensitivity (see also Liver support) - 727
+Chemtrail detox - 664, 7344, 2842, 1147, 686.6, 684.1, 1113, 779.9, 829.3, 679.2, 865, 969.9, 1067, 783.6, 800.4, 1045, 1062, 673.9, 690.7 for 5 min.
+Chest infection secondary - 72, 333, 452, 683
+Chicken pox (see herpes zoster)
+Chilblains (see Perniosis)
+Chlamydia trachomatis (a usually sexually-transmitted bacterial infection causing trachoma, inclusion conjunctivitis, lymphogranuloma venereum, urethritis, and proctitis.) - 430, 620, 624, 840, 2213, 866
+Chlamydia pneumoniae (exp) - 471.5, 942.9, 1885.9, 3771.7*, 7543.4
+Chlamydia pneumoniae (exp, secondary) - 470, 940.1, 1880.1, 3760.3, 7520.5
+Cholecystitis, acute (excruciating gallstone attack) - 481, 743, 865, 928
+Cholecystitis, chronic (long-term inflammation of the gallbladder) - 432, 1551, 801
+Cholera (an extremely contagious and serious bacterial infection of the small intestines) - 330, 843, 844, 556, 1035, 968, 591, 691
+Cholera secondary - 880, 802, 450, 880, 787, 727
+Cholesteatoma (benign tumor usually found in middle ear & mastoid region) - 453, 618, 793, 5058
+Cholesterinum - 1386, 173, 620, 635, 780
+Chronic fatigue syndrome (use with General parasite, roundworm, and fluke sets if necessary. Also see EBV and Fatigue general sets. If no response to these, try Cancer leukemia "hairy cell" set) - 10000, 660, 2127, 787, 465, 424, 664, 120, 880, 1550
+Cimicifuga (plant family including black snakeroot and black cohosh) - 334, 594
+Circulation disturbances - 40, 9.39
+Circulatory stasis (stimulates blood circulation. See also Circulation disturbances) - 40, 2112, 2145, 2720, 2489
+Cirrhosis, biliary (an inflammatory condition in which bile flow through the liver is obstructed) - 381, 514, 677, 2271
+Cirrhosis hepatitis - 291 ( rife frequency list on this page are from Rife machine users )
+Cladosporium fulvum (a pathogenic fungus) - 438, 233, 776, 510
+Clostridium difficile (can cause diarrhea following treatment with antibiotics) - 387, 635, 673
+CMV (cytomegalovirus known as salivary gland virus or human herpes type 5) -126, 597, 629, 682, 1045, 2145, 8848, 8856
+Coelicia - 154, 594, 656, 586, 668, 787, 7958, 665, 674
+Cold in head, chest (Mutates constantly; too many strains to include complete list of frequencies. See also Strep Pneumonia, Adenovirus, Rhinitis, Sinusitis, Pneumonia, Chest infection, and Rhino pneumonitis sets. Use lots of echinacea at onset to prevent cell damage that prolongs healing, even if correct freqs are found.) - 10000, 7344, 333, 4412, 1550, 880, 802, 787, 776, 766, 727, 444, 20
+Cold and Flu (fall, 98) - 250, 465, 8210 for 5min, 8700, 7760 for 15min
+Cold (1) - 5500, 4400, 802, 787, 727, 720, 552, 440, 400, 125, 72 for 5 min, 800, 880 for 10 min
+Cold (2) - 652, 725, 746, 751, 768, 1110, 333, 666, 542, 522
+Cold (3) (fall, 99) - 20, 120, 146, 440, 444, 465, 727, 776, 787, 880, 1500, 1550, 5000, 1000 for 5 min.
+Cold (and flu) (4) - 3176, 2489 for 3 min, 880, 800 for 10 min, 728 for 5 min.
+Cold (5) - 7728, 4888 for 10 min, 8238, 2413, 880, 787, 776, 727, 440, 746, 567, 7880, 787 for 3 min, 300, 310, 1234, 9999 for 200 sec
+Cold/Flu (winter 2001)(1) - 959, 962
+Cold sores (see Herpes Simplex I)
+Colic - 1550, 832, 802, 787, 727, 20
+Colitis (inflammation of colon) - 10000, 1550, 880, 832, 802, 440
+Collectotrichum - 1482
+Colon problems, general - 20, 440, 880, 1552, 802, 832
+Comedones (blackhead) - 778
+Condylomata (usually venereal warts, caused by papilloma virus. Occur near intersection of mucous membranes and skin. See also Papilloma.) - 466
+Conjunctivitis (also use Chlamydia trachomatis and see Bacillus subtilis) - 489, 1550, 880, 802, 787, 727, 20, 80, 432, 722, 822, 1246, 1830
+Constipation (also see Parasites general and roundworm sets if necessary) -1550, 880, 802, 832, 787, 776, 422, 727, 20
+Contusion (bruise) - 9.1, 110, 2720
+Convoforce - 774
+Convulsions (1) - 10000, 880, 787, 727
+Convulsions, spasticity - 9.19, 8.25, 7.69
+Coraforce - 774
+Corallinus - 533
+Corn smut - 546, 1642, 289
+Corynebacterium diptheriae (see Diptheria)
+CoronaVirus - 291.7, 331.4, 437.6, 497.1, 583.5, 662.7, 1167, 1312.8, 1,491.2, 2,333.9, 2,650, 4,667.8, 145.9, 165.7
+Costalgia (rib pain) - 10000, 880, 787, 727
+Coughing - 522, 524, 525, 146, 1500, 1550, 0.5, 514, 530, 432, 440, 444, 720, 1234, 3702, 20, 125, 72, 95, 7.7
+Coxsackie (see also Mumps) - 136, 144, 232, 380, 422, 424, 435, 921, 923, 769, 1189, 595, 676
+Coxsackie B1 - 353, 384, 834, 587, 723
+Coxsackie B2 - 705, 534, 867
+Coxsackie B3 - 487, 868, 653, 654
+Coxsackie B4 - 421, 353, 540, 8632
+Coxsackie B5 - 462, 1043, 1083, 569, 647, 708, 774
+Coxsackie B6 - 488, 736, 814, 343, 551, 657, 668, 669
+Cramping and nausea - 72, 95, 190, 880, 832, 787, 727, 20, 4.9
+Cramps - 10000, 880, 787, 727, 26
+Cramps, menstrual - 26
+Crinis humansis - 646
+Critter 1 - 1033
+Critter 2 - 421, 1035, 1111
+Crocus sotillus - 710
+Crohn's disease (also use colitis, colon, and parasite freqs) - 727
+Cryptococcus neoformans (yeast which causes respiratory infection than can turn into meningitis. Also known as torulosis.) - 367, 428, 444, 476, 478, 522, 579, 594, 785, 792, 872, 2121, 5880, 5884, 597, 613, 624
+Cryptosporidium (parasitic protozoa sometimes causing diarrhea in humans) -220, 482, 575, 4122, 698, 711, 893, 895, 1276, 5690
+Cunninghamella - 311, 323
+Curva spic - 435
+Cuts - 20
+Cyclospora - 543, 316, 992, 751, 268, 2144
+Cysts, hydatid (see Parasites tapeworm)
+Cyst, ovarian - 982
+Cyst, solitary - 75, 76, 543
+Cystic fibrosis (Also called mucoviscidosis, a disorder of the exocrine glands that causes them to release very thick mucus. See also Parasites general and roundworm freqs) - 523, 557, 478, 776, 660, 727, 778, 787, 802, 880
+Cystitis, chronic (long-term inflammation of the urinary bladder and ureters) - 246, 1550, 880, 802, 787, 727, 465, 20
+Cystopyelo nephritis (inflammation from bladder to kidney) - 1385
+Cytomegalovirus (CMV, known as salivary gland virus or human herpes type 5) - 126, 597, 682, 1045, 2145
+Deafness (partial to complete) - 10000, 1550, 880, 802, 787, 727, 20 ( rife frequency list on this page are from Rife machine users )
+Deer tick (1) - 7989, 289, 737, 738, 271, 671, 773
+Dematium nigrum (soil fungi found in human lesions) - 243, 738
+Dental - 635, 640, 1036, 1043, 1094, 685, 60, 48, 465
+Dental foci (Neglecting this can prevent recovery from ANY illness) -3000, 95, 190, 47.5, 2720, 2489, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 666, 650, 600, 465, 5170, 646
+Depression (due to drugs or toxins) - 1.1, 73
+Depression (due to outside circumstances) - 35, 787
+Depression, anxiety, trembling, weakness - 3.5, 800
+Detox assist - 10000, 3176
+Diabetes (Warning; can cause large drop in blood sugar level) - 20, 35, 465, 6.8, 440, 484, 660, 727, 787, 800, 803, 880, 1850, 2008, 2127, 2000, 2003, 2013, 2050, 2080 for 3 min, 5000 for 15 min.
+Diabetes secondary - 10000, 2720, 2170, 1800, 1550, 880, 802, 727, 465, 20
+Diabetes tertiary - 1850, 32000, 4000, 500
+Diabetes (1) - 4200, 2128, 1865, 1850, 1550, 787, 465, 444, 125, 95, 72, 48, 302
+Diabetes associated infection (1) - 2020, 800, 727, 190, 80, 20
+Diabetic loading - 35, 700
+Diabetic toe ulcer (1) (use Staph aureus freqs and see Staph general)
+General antiseptic, and Circulation stimulation as needed) - 786, 1050, 1.2, 5000, 832, 20
+Diarrhea (see also Clostridium difficile, E. coli, and for chronic problems, giardia and IBS freqs. Also see Parasite general set if no relief.) - 1550, 880, 832, 802, 786, 727, 465
+Diphtheria (bacterial infection causing sore throat, fever, rapid heartbeat, nausea, chills, headache and may progress to damage heart and nerves from bacterial toxins. Rare in US.) - 151, 624, 776, 340, 925, 432, 590, 788
+Dirofilaria immitis (see Parasites heartworm)
+Disc, herniated - 727, 787, 2720, 10000
+Distemper - 242, 253, 254, 255, 312, 442, 551, 573, 624, 671, 712, 760, 940, 950, 1269, 1950, 8567, 660, 760
+Distortion (twisting of muscles, spine) - 9.1, 110
+Diverticulosis (characterized by tiny hernias of intestinal tissue protruding through the muscular wall of the colon) - 154, 934
+Dizziness (see Vertigo)
+DNA repair (exp) - 528, 731, 732
+Dog and cat hostility - 3.6
+Down's syndrome palliative - 20
+Droglioma (see Cancer, droglioma)
+Drug addiction - 20
+Duodenal ulcer (see Ulcer, duodenal)
+Duodenitis - 223
+Dupuytren's contracture (4th and 5th finger curling into hand, unable to straighten) - 1.2 , 250
+Dysentery (acute diarrhea with blood and mucus. Also use Entamoeba histolyica, Salmonella, and Shigella) - 1552, 802, 832
+Dysmenorrhea (painful menstruation) use with pure water douche - 26, 4.9, 1550, 880, 802, 787, 727, 465
+Dyspepsia (indigestion, if chronic or with bloating, also see Parasites general) - 10000, 880, 1550, 832, 800, 787, 727, 465, 444, 20, 125, 95, 72, 4.9
+E. coli (Escherichia coli; can cause infections in wounds and the urinary tract. If using these leads to cold symptoms, follow with Adenovirus freqs) - 282, 289, 7849, 327, 548, 333, 413, 642, 799, 802, 804, 832, 957, 1320, 1550, 1722
+E. coli mutant strain - 556, 934, 1242, 1244, 1703, 632, 634, 776
+Ear conditions, various (discharges, tinnitus, itching, hearing loss. Also see Otitis.) - 9.19, 10000, 880, 787, 727, 20, 410, 158, 201, 340, 440, 535, 542, 645, 652, 683
+Ear fungus (1) - 854
+Ear wax - 311, 320, 750, 984
+EBV (see Epstein-Barr Virus)
+Echinococcinum (tapeworms found in dogs, wolves, cats, & rodents that can infect man) - 164, 453, 542, 623
+Echo Virus (Endometriosis Tuberylosa, causes a type of meningitis) - 620, 625, 722, 765, 922, 514, 788, 461
+Eczema - 9.19, 707, 1550, 802, 787, 727, 10000, 5000, 2720, 2008, 2180, 2128, 664, 120, 20
+Eczema in vascular and lung functional disturbances - 9.39
+Eczema (1) - 770, 916, 415
+Eczema (2) - 730.2, 1550, 802, 787, 690
+Edema and swelling - 40, 522, 146, 6.3, 148, 444, 440, 880, 787, 727, 465, 20, 5000, 10000
+Electrolyte levels (water, sodium, potassium) to improve - 8.1, 20, 10000
+Elephantiasis (use with parasite, esp roundworm and nematode freqs) - 623, 824, 865, 710
+Emotional ties to diseases - 764, 664
+Emphysema (use with parasite, esp roundworm freqs) - 1234, 3672, 7344, 880, 787, 727, 120, 20, 80
+Encephalitis (inflammation of the tissues of the brain and spinal cord) - 841
+Endocarditis (see Listeriose)
+Endometriosis, chronic (growth of uterine tissue outside the uterus that may cause pain, infertility, & abnormal uterine bleeding. Use with general parasite, liver and pancreatic fluke sets) - 246, 800, 1550
+Endometriosis tuberylosa (see Echo virus)
+Energy and vitality - 9999
+Entamoeba histolytica (highly damaging protozoa causing dysentery and liver infection) - 148, 166, 308, 393, 631, 778
+Enterobiasis - (pinworms - see Parasites, enterobiasis)
+Enterococcinum (homeopathic nosode for Strep-family organisms found in the digestive and urinary tracts) - 686, 409
+Enterohepatitis (inflammation of bowel & liver) - 552, 932, 953
+Enuresis (bed wetting. Use with parasite sets) - 10000, 880, 787, 727
+Epicoccum - 734, 778
+Epicondylitis (tennis elbow) lateral or vertical - 1.2, 250, 728, 766, 776, 880
+Epidermophyton floccinum (fungus that attacks skin & nails, including some athlete's foot and "jock itch" ringworms. Also see Microsporum freqs and Fungal general if necessary.) - 465, 784, 644, 766, 345 (22107)
+Epididymitis (inflammation of testicle area, ducts. See also Orchitis.) - 2250, 1500, 880, 787, 727, 20
+Epilepsy - 10000, 880, 802, 787, 727, 700, 650, 600, 210, 633, 125, 20
+Epstein-Barr virus (the herpes virus causing mononucleosis) - 105, 172, 253, 274, 660, 663, 667, 669, 738, 825, 8768, 1013, 1920, 6618
+Epstein-Barr virus secondary (also try General parasite and roundworm freqs) - 744, 776, 778, 465, 880, 787, 727, 1032, 1920
+Eriterocoucinum - 686
+Erysipelas (bacterial infection manifesting in skin inflammation caused by strep pyrogenes or other pathogens and possibly related to the swine form of the disease) - 616, 776, 735, 845, 660, 10000, 880, 787, 727, 465, 20
+Erythema nosodum - 9.39
+Escherichia coli - (see E. coli)
+Esophagus (constriction. Also see General antiseptic and dental freqs) - 880, 787, 727
+Euglena - 432, 3215, 3225, 3325, 6448
+Eustachian tube inflammation - 1550, 880, 802, 787, 776, 727, 465
+Eye disorders (blurred vision, cataracts, crossed eyes, diplopia, infections, etc.) - 1830, 1600, 10000, 880, 787, 727, 20, 1552, 160, 350, 360, 2010, 1335, 496, 400
+Eye inflammation (also see General antiseptic) - 1.2, 80
+Eyelid droop (see Plosis)
+Eyes (glaucoma) - 1600, 1830, 880, 787, 727
+Eyesight (to sharpen) - 350, 360, 1830
+Facial cramps - 10000, 6000, 304, 1131, 33
+Facial paralysis - 10000, 880, 787, 727
+Facial toning - 1.2
+Fainting - 20
+Fascia (fibrous tissue under the skin. Also see Fibroid freqs) - 20
+Fatigue, general - 428, 424, 664, 660, 464, 125, 120, 95, 72, 20, 444, 1865, 10000, 5000
+Febris wolhynia (a Rickettsia illness, transmitted by lice, that is debilitating and conducive to relapse) - 547, 356
+Fel tauri (homeopathic preparation of ox bile rife technology) - 672
+Feli - 435
+Feline (cat) leukemia - 258, 332, 414, 424, 544, 830, 901, 918, 997, 741, 743
+Feli - 435, 742
+Felis - 430, 834, 2232, 3233
+Felon (pus, infection of finger tips) - 657, 659, 738, 751
+Felon II - 663, 665, 720, 722
+Feloris Wolyhnica - 547
+Fever (various causes) - 880, 800, 832, 422, 2112, 787, 727, 20
+Fever, sunstroke - 20, 440, 880
+Fibroadenoma mamanae (non-cancerous, fibrous nodules in the breasts) - 1384
+Fibroma - 2127, 2008, 727, 690, 666, 1550, 802, 465
+Fibromyalgia - 328, 880, 800, 728, 5000, 2720, 2180, 2128, 664, 464, 304, 120, 20
+Fibromyalgia (1) - 120, 140, 304, 464, 728, 800, 880, 2489, 3176, 5000, 6000, 9000 for 5 min
+Fibrosarcoma - 1744
+Fibrosis of Jung - 27.5, 220, 410
+Fibropendulum - 661, 7465, 211, 233, 766
+Fischpyrogen - 832
+Fissures - 787, 20, 10000
+Fistula Dentalis - 550, 727, 844, 878, 1122
+Fistula, ulcer (see also Staph freqs rife technology) - 880, 832, 787, 727
+FIV - 262, 323, 372, 404, 567, 712, 742, 760, 773, 916, 1103, 1132, 3701
+Flatulence - 1550, 880, 802, 787, 727, 465
+Flea - 2374
+Flu (see Influenza)
+Flukes (see Parasites, flukes)
+Fluor Alb (homeopathic cell salt) - 110, 342, 420, 423, 688, 757
+Follicular mange (contagious dermatitis found in many animals that is caused by mites and in which the principle activity is at the hair follicles) -253, 693, 701, 774
+Folliculitis, hot-tub (tiny pimples) - 174, 482, 5311
+Food poisoning (some classes. Also use Salmonella typhimurium and see General antiseptic, Abdominal pain, and Abdominal inflammation.) - 1552, 802, 832
+Foot & mouth syndrome (a mild viral infection found in young children) - 232, 237, 1214, 1243, 1244, 1271, 5411
+Foot-blisters - 10000, 880, 787, 727, 465
+Fractures - 220, 230, 10000, 880, 787, 727
+Frequency fatigue (tiredness (that is not detox) from using frequency generator too long) - 10.55, 7.83
+Frigidity, female - 10000, 20
+Frostbite - 880, 787, 727
+Frozen shoulder - 10000, 880, 802, 787, 727
+Fruitfly - 2167
+Fungus EW range - 823 to 829
+Fungus flora (1) - 331, 336, 555, 587, 632, 688, 757, 882, 884, 887
+Fungus, general (also see candida, yeast, and other specific types) - 72, 254, 422, 582, 787, 1016, 1134, 1153, 2222, 465, 1550, 784, 880, 802, 727, 20
+Fungus and mold, general - 728, 880, 784, 464, 886, 866, 414, 254, 344, 2411, 321, 555, 942, 337, 766, 1823, 524, 374, 743, 132, 866
+Furunkulosis (boils on skin. Also use Staph aureus freqs rife technology) - 880, 1550, 802, 787, 727, 465, 660, 20, 116, 770
+Furunkulosis herpes (also see Herpes general and Furunkulosis)- 200, 1000, 1550, 802, 787, 727 ( rife frequency list on this page are from Rife machine users )
+Fusarium general- 768, 625, 746
+Fusarium oxysporum (a fungus causing inflammation of the cornea of the eye) - 102, 332, 705, 795, 780
+Gallbladder pain - 1550, 800
+Gallstones - 3000, 1552, 880, 787, 727, 20, 6000, 10000, 444
+Gastritis and flatus - 832, 787, 727, 676, 422, 20
+General antiseptic - 855, , 787, 760, 777, 450, 660, 10000
+ 
+Gingivitis (inflammation of gums. See also Dental, Dental foci, Stomatitis. Take calcium and magnesium internally and brush with myrrh or goldenseal, and CoQ10) - 1550, 802, 787, 728, 726, 465, 20, 1556, 776
+ 
+Gliocladium (brain fungus) - 855, 469, 633
+ 
+Gonorrhea - 660, 600, 712
+Gout (see also Kidney freqs) - 9.39, 3000, 10000, 880, 787, 727, 20
+Granuloma dent - 441
+Gravel in urine - 2.65, 3000, 880, 787, 727, 20
+ 
+Haemophilia tonic (hereditary bleeding disorders in which the blood does not readily clot) - 778, 845, 751
+Hair, human - 646
+ 
+Halitosis - 1550, 802, 880, 787, 727, 20
+ 
+Hallucinations - 10000, 880, 787, 727, 20
+Hangover - 10000, 522, 146
+ 
+Hay fever - 880, 787, 727, 20
+Headaches - 304, 144, 1.2, 520, 5.8, 6.3, 7.83, 3000, 650, 625, 600
+Healing and regeneration - 2720, 47
+ 
+Heartburn, chronic - 787, 727, 685, 125, 95, 72, 20
+Heliobacterium pylori (ulcer) - 676
+ 
+Hemophilia - 603
+Hemorrage - 1550, 802
+ 
+Hemorrhoids - 4474, 6117, 774, 1550, 447, 880, 802, 727
+ 
+Hepatitis A - 321, 346, 414, 423, 487, 558, 578, 693, 786, 878, 3220, 717
+ 
+Hepatitis B - 334, 433, 767, 869, 876, 477, 574, 752, 779
+ 
+Hepatitis C - 166, 224, 317, 329, 528, 633, 929, 930, 931, 932, 933, 1371, 2189
+ 
+Hepatitis, general - 28, 1550, 1351, 880, 802, 727, 224, 317, 329, 477, 922
+ 
+Hepatitis, general secondary - 284, 458, 477, 534, 788, 922, 9670, 768, 777, 1041
+ 
+Hernia - 10000, 787, 727, 2720, 5000
+ 
+Herpes, general - 1577, 1550, 1489, 464, 1900, 304 for 3 min, 1488*, 2950 for 15 min.
+Hiatal hernia (use staph and strep sets)
+ 
+Hiccups - 20, 10000
+ 
+Hip pain (see also Arthritis) - 880, 787, 727, 20
+ 
+Histoplasma - 424, 616, 749
+ 
+HIV (see also AIDS) - 683, 714, 3554, 830, 450
+ 
+Hives (urticaria) - 1800, 880, 787, 727, 522, 146, 4.9
+ 
+Hoarseness - 880, 760, 727
+ 
+Hodgkin's disease (see Cancer)
+ 
+Hormonal imbalances - 5.5
+Hot flashes (complications) - 10000, 880, 787, 727
+ 
+Hyperacidity of stomach - , 20, 230
+ 
+Hyperosmia - 20, 10000, 522, 146
+Hypertension - 20, 95, 324, 528, 15, 9.19, 7.83, 6, 10000, 880, 787, 727, 304
+ 
+Hypotension (low blood pressure) - 727, 787, 880
+Hypothyroid - 12, 10000
+Hypoxia (low oxygen, use also Circulatory stasis) - 727, 880, 10000
+Ileocolitis, colon inflammation - 802, 832, 440
+Immune system stimulation - 8, 1862, 2008, 2128, 2180, 3347, 5611, 2791, 3448, 2929, 4O14, 5611, 2867, 2855, 432
+Impotence (many classes. Also use Circulatory stasis) - 2127, 465, 10000, 802, 787, 666, 95, 72, 650, 600
+Incontinence (1) - 2250, 2050, 2128, 690, 666 for 10 min
+Infantile paralysis (polio) - 880, 787, 776, 10000
+ 
+Infections general - 880, 802, 786, 728, 95, 72, 48, 20, 5500, 676, 422
+ 
+Infertility (see also Impotence) - 980, 802, 787, 727, 666, 650, 625, 600
+ 
+Influencinum vesica (blisters) general - 403, 292, 588, 612, 975, 407, 682
+Influenza- mutates to new strains constantly but these may be helpful.  See also influenza, Grippe and Influenza, Virus (use square wave)  10000, 1050, 3040, 440, 3673, 7766, 7344, 1234, 5000, 728, 7270, 784, 7870, 1600, 2720, 2498, 2170, 885, 1550, 1500, 2008, 20080, 304, 800, 8020, 880, 8450, 7760, 2128, 21275, 20, 1800, 440, 512, 683, 2050, 803, 8300, 776, 7660, 690, 8000, 850, 875
+Influenza_1_99_00 - 10000, 880, 727, 330, 728
+Influenza_2_99_00 - 440, 465, 613, 666, 727, 787, 800, 1000, 5000, 10000
+Influenza_with_respiratory_1 (winter 99 to 00) - 47, 1191, 2398, 2544, 5608, 7760, 7766, 672, 674, 676, 678, 680, 647, 649, 651, 653, 1215, 724, 726, 728, 730, 732, 746, 768, 687
+Influenza_1957_A_Asian - 768, 574
+Influenza_1978 - 844, 814, 610
+Influenza_1979 - 123, 513, 522, 565, 788, 601
+Influenza_1983 - 424, 730, 734, 428
+Influenza_1989 - 216, 322, 627, 703, 748
+Influenza_1993 - 522, 615, 778, 850, 959
+Influenza_1993_secondary - 207, 254, 580s, 848, 947, 7967, 8910, 739, 741, 760, 765, 773, 915
+Influenza_1994 - 689, 697, 699, 798
+Influenza_1994_secondary - 337, 690, 868, 869, 702, 727, 729, 776, 779
+Influenza_1997_1998 - 2008, 880, 787, 727, 35, 20, 465
+Influenza_Asian_grippe_A - 516, 656, 434
+Influenza_autumn_1998 (use 8700 and 7760 for 15min) - 250, 465, 8210, 8700, 7760
+Influenza_Bach_Poly - 122, 350, 487, 572, 634, 768, 823, 1043, 1272, 764, 771
+Influenza_grippe_general - 343, 500, 512, 541, 862, 1000, 1192, 3012, 3423, 10223
+Influenza_grippe_vapch - 153, 343
+Influenza_grippe_1986_tri - 532, 588, 660, 662, 664, 666, 668, 670, 994, 462, 712
+Influenza_grippe_1987 - 140, 332, 581, 953, 4868, 730
+Influenza_grippe_1988 - 267, 536, 568, 2050, 752, 781
+Influenza_grippe_1989 - 353, 536, 874
+Influenza_grippe_1990 - 541, 560, 656
+Influenza_haemophilus - 542, 552, 885, 959, 734, 633.1, 2532.4
+Influenza_haemophilus_type_B (can cause a type of meningitis) - 652, 942, 483, 731, 746
+Influenza_spanish - 462, 787
+Influenzum_toxicum - 854
+Influenza_triple_nosode - 421, 632, 1242, 1422, 1922, 3122
+Influenza_V_grippe - 861
+Influenza_V2_grippe - 324, 652, 653
+Influenza_V3_grippe - 550, 553
+Influenza_V4_grippe - 232, 352, 2558
+Influenza_V5_grippe - 945, 518
+Influenza_V75_Victoria - 343, 316, 1020
+Influenza_VA2_grippe - 334, 472, 496, 833, 836, 922, 728
+Influenza_VA2L_grippe - 447
+Influenza_virus_general - 728, 800, 880, 7760, 8000, 8250
+Influenza_virus_1991_1992 - 153, 345, 387, 758, 984, 985
+Influenza_virus_1991_1992_secondary - 330, 332, 334, 336, 338, 340, 350, 352, 354, 356, 358, 360, 525, 632, 740, 761, 762, 776, 777, 780
+Influenza_virus_1992_1993 - 535, 946
+Influenza_virus_1992_1993_secondary - 272, 534, 566, 668, 674, 776, 782, 947, 632, 640, 713, 715, 742, 773, 777
+Influenza_virus_1993_1994 - 757, 885, 895, 969
+Influenza_virus_1993_1994_secondary - 447, 457, 597, 756, 764, 776, 798, 878, 967, 9090, 663, 720, 728, 729, 745, 762, 764, 770, 773, 779
+Influenza_virus_A - 322, 332, 776
+Influenza_virus_A_1974 - 442
+Influenza_virus_A_Port_Chalmers - 622, 863
+Influenza_virus_B - 468, 530, 532, 536, 537, 568, 722, 740, 742, 744, 746, 748, 750, 1186, 679
+Influenza_virus_B_Hong_Kong - 555
+Influenza_virus_swine - 413, 432, 663, 839, 995
+Influenza_virus_British - 558, 932
+Insomnia- 3, 7.83, 10, 1550, 1500, 880, 802, 6000, 304
+Intelligence, clarity of thought - 20, 10000
+ 
+Intestinal problems, colon - 10, 440, 880, 787, 727
+ 
+Irritable bowel syndrome (use with Parasites giardia and Parasites general set) - 727, 787, 802, 1550
+Jaundice- 150, 1500, 880, 802, 60, 625, 600, 444, 1865, 146, 250, 125, 95, 72, 20
+ 
+Joint inflammation (also see arthritis sets) - 10000
+Kaposi's sarcoma - 249, 418, 647
+ 
+Kidney - 1633, 1550, 862, 650, 625, 600, 1865, 146, 250, 125, 95, 72, 20
+Kidney stones 787, 1000, 1552
+ 
+Knee, joint pain - 880, 787, 727, 28, 20, 7.69, 3, 250,
+Large intestine - 8, 440, 880
+Laryngeal polyp - 765, 202
+ 
+Larynx - 10, 465, 444, 1550, 787, 727, 28
+ 
+Laxative, mild - 802
+Legionella (Legionnaires' disease) - 723, 724, 897, 975, 8120, 8856, 690, 693
+Leprosy - 600, 1570, 1500, 880, 832, 802, 787, 776, 760, 727, 700, 690, 666, 650, 625, 600, 465, 444, 20, 500, 450, 440, 428, 660
+ 
+Leukocytogenesis, stimulates (see also Immune system stimulation) - 20, 727
+ 
+Leukose - 612, 633, 653, 3722, 644
+ 
+Lipoma (benign, soft tumor of fatty tissue) - 47, 606, 709
+ 
+Listeriose - 471, 628, 634, 774, 2162, 7867, 714, 724
+Lumbago - 800, 880, 787, 727, 125, 95, 72, 444, 1865, 9.19, 8.25
+ 
+Lupus, general -2024
+ 
+ 
+Lyme disease - 605, 620, 684, 673, 758, 797, 884, 1455, 6863, 6870, 533, 534, 732, 2050
+Lymph support - 15.05, 10.36, 3176
+ 
+Malabsorption syndrome- 787
+ 
+Malaria - 550, 555, 20, 28, 787, 880, 1518, 1348, 1473, 1002, 1019
+ 
+Malassezia furfur (causes tinea versicolor. See also Fungus general) - 222, 225, 491, 616, 700
+Mannan - 961, 661
+ 
+Marsh elder - 474
+Mastitis (an inflamed breast usually caused by bacterial infection) - 654, 698
+Mastoiditis (inflammation of the bony structure of the head in the region of the ears below the eyes) - 287
+Measles - 727, 787, 880, 342, 442, 443, 467, 520, 521, 552, 1489, 745, 757, 763, 712
+Meningioma (a benign, slow-growing tumor of the membranes that envelop the brain and spinal cord) - 446, 535, 537
+ 
+Meningitis-322, 517, 720, 733, 764, 822, 1044, 1422, 423
+ 
+Mental concentration - 10000
+Mental disorders 10000, 125, 72, 20, 428, 550, 802
+Mercury - 47, 48, 49, 75
+Methotrexate - 584
+Microsporum audouini- 831, 1222, 285
+ 
+Migraine - 10
+ 
+Mold - 565, 623, 745, 933, 1155
+ 
+Moles - 600, 625, 626, 659, 660, 728, 784
+ 
+Morgan (bact) - 787, 788, 726
+ 
+Motion sickness - 625, 600, 465, 648, 1865, 522
+ 
+Mucor mucedo - 612, 1000, 488, 766, 9788, 735
+ 
+Mucous membrane inflammation general - 380
+Multiple sclerosis - 728, 224, 317, 727, 787, 880
+ 
+Multiple sclerosis- 3057, 802, 880, 690, 660
+ 
+Muscles, to relax - 120, 240, 760, 6.8, 6000, 304
+Muscular dystrophy - 522, 146, 880, 787, 727
+Mycosis fungoides (a form of skin cancer resembling eczema) - 532, 678, 852
+ 
+Myoma (a benign tumor on the uterus) - 420, 453, 832
+ 
+Myositis (involves progressive muscle weakness) - 120, 125, 129, 1124, 1169
+Nasal polyp (benign growth inside the nasal passage) - 542, 1436
+Nausea and cramping - 95, 832, 727, 20
+Nephritis (kidney inflammatory disease. Also treat for stones and crystals supplementally), or nephrosis (non-inflammatory kidney disease) - , 423, 636, 688, 787, 10, 20, 10000, 3000
+Nerve disorders - 10000, 2720, 2489, 1800, 1600, 1550, 880, 787, 727, 625, 600, 95, 72, 660
+Neuralgia (a painful disorder of the nervous system) -95, 833, 10000
+Neuralgia, intercostal - 802
+Neuralgia, trigeminal - 880
+Neurosis - 28
+Neurospora sitophila - 705, 878
+Nigrospora spp - 302, 350, 764
+Nocardia asteroides (the microorganism causing Nocardiosis, an infectious pulmonary disease characterized by abscesses in the lungs) - 231, 237, 694, 719, 887
+Numbness (also see Circulatory stasis) - 10000, 2720, 2170, 1800, 1550, 802, 787, 727, 650, 625, 600, 440, 660 rife frequencies
+Oat smut - 806
+Oligodena - 853
+Orchitis (inflammation of testes due to TB, mumps, gonorrhea, cancer, bacteria, etc. See also causative condition if known) - 2489, 2170, 2008, 1800, 1600, 802, 880, 832, 787, 727, 666, 650, 600, 95, 72,
+Orchitis secondary - 727, 787, 880, 10000
+Osteitis (bone inflammation) - 770
+Osteoarthritis (also see Arthritis) - 1500, 770
+Osteomyelosclerosis (marrow replacement by bone in response to low-grade infection) - 79, 330
+Osteosinusitis max. - 243, 327
+Ostitis - 770, 743, 736, 724
+Otitis externa (outer ear infection. Also see Pseudomonas aeruginosa) -727, 787, 880, 174, 482, 5311
+Otosclerosis - 9.19
+Ovarian cyst - 567, 982, 711
+Ovarian disorders, general - 650, 625, 600, 465, 444, 26, 2720, 2489, 2170, 2127, 2008, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 690, 666, 20
+Ovarian elimination, to stimulate - 20
+Ovum - 752
+Pain (Also look under name of condition causing pain) - 666,3000, 95, 666, 80
+Pain of cancer - 666, 690 3000, 95, 2127, 2008, 727
+Pain of infection - 95, 3000, 880, 1550, 802, 787, 776, 7279
+Pain relief - 304, 6000, 3000, 666, 80
+Pain, acute - 95, 1550, 880, 787, 727, 690, 666
+Pancreas - 440, 464, 600, 624, 648, 1552, 727, 787, 880
+Pancreatic insufficiency - 250, 650, 625, 600, 465, 26, 2720, 2489, 1550, 802, 1500, 880, 776, 727, 690, 666, 20 rife frequencies
+Papilloma kidney (small, usually benign growth on a kidney) - 1102, 148, 264, 634, 767, 848, 917, 760,
+Paraceli - 232
+Paradontose - 1552
+Paralysis, nonspastic - 10000, 880, 776, 727, 650, 600, 444, 1865, 125, 72, 20
+Paralysis, spastic - 7, 880, 787, 776, 727, 650, 625, 600, 444, 1865, 125, 95, 72, 20
+Parasites, ascaris - 152, 442, 8146, 751, 1146, 797
+Parasites, enterobiasis (pinworms; intestinal worms frequently found in children) - 20, 120, 773, 826, 827, 835, 4152
+Parasites, flukes, blood - 144, 847, 867, 329, 419, 635, 7391, 5516, 9889
+Parasites, flukes, general - 143, 275, 435, 676, 763, 524, 854, 945, 651, 664, 6766, 435, 15244 Parasites,
+Parasites, flukes, intestinal (exp) - 686, 844, 848, 854, 2128, 2084, 2150
+Parasites, flukes, liver - 275, 676, 763, 238, 6641, 6672
+Parasites, flukes, lymph - 10000, 157
+Parasites, flukes, pancreatic (exp) - 1850, 2000, 2003, 2008, 2013, 2050, 2080, 6578
+Parasites, general (1) (cleanup with 728, 784, 880, 465) - 20, 64, 72, 96, 112, 120, 125, 128, 152, 240, 334, 422, 442, 524, 651, 688, 732, 751, 800, 854, 1864 rife frequencies
+Parasites, general (2) - 120, 128, 422, 644/642, 676, 688/690, 712, 728, 732
+Parasites general (3) - 47,72,80,95, 120, 125, 440, 465, 660, 665, 690, 727,728,740,770,780,800,880,1840,1865,1998.3176,10000
+Parasites, roundworms, general - 20, 120, 128, 152, 240, 650, 721, 4412, 543, 772, 835, 4152
+Parasites, trichinosis - 101, 541, 822, 1054, 1372 rife frequencies
+Parasites, turbatrix - 104
+Paresis - 9.4
+Paresthesia - 5.5
+Parkinson tremor, temporary relief - 6000, 130, 169
+Parkinson's disease (a slowly progressive, degenerative, neurologic disorder, also use Chlamydia pneumoniae and see Nocardia asteroides freqs) -693, 813, 5000, 1131, 33
+Parvovirus, canine - 185, 323, 562, 613, 622, 1000
+Parvovirus, canine mutant strain - 323, 514
+Pemniciosis - 232, 622, 822, 4211
+Pemphigus (rare, autoimmune skin disorders characterized by blisters in the outer layer of skin and mucous membranes) - 694, 893, 665
+Penqueculum - 746, 755, 1375, 6965, 626, 948
+Pepto streptococcus - 201, 629
+Periodontal disease (see also osteo infection freqs) - 1800, 1600, 650, 625, 600, 880, 787, 776, 727
+Peritonitis - 727, 787, 880
+Pertussis (whooping cough) - 526, 765, 46, 284, 9101, 697, 906
+Pesticide detox (see also Liver and Kidney support, Circulatory and Lymph stasis freqs) - 73, 26, 6, 1
+Phaqocyross, stimulates - 125, 727, 787, 880
+Pharyngitis (inflammation of pharynx, can cause chronic sore throat,halitosis, and pharyngeal ulcers. Also see Sore throat, Halitosis) - 380, 1600, 1550, 776, 784, 880, 727, 20, 522
+Phlebitis (vein inflammation) - 1500, 776
+Plasmacytoma (a tumor with plasma cells that occurs in the bone marrow, as in multiple myeloma, or outside of the bone marrow, as in tumors of the inner organs and lining of the nose, mouth, and throat) - 475
+Pleurisy (Inflammation of the lung membrane and abdominal lining) - 880, 787, 776, 727, 125, 72, 20, 450 rife frequencies
+Pneumocystis carnii (fungus which causes pneumonia usually developing in the immune suppressed or in infants) - 204, 340, 742
+ 
+Pneumonia - 1550, 1862, 787, 776, 727, 20, 450, 412, 766, 688, 683, 660
+Polio (also known as poliomyelitis) - 135, 283, 742, 776, 1500, 2632, 1850
+Polio secondary complications - 1550, 802, 428, 1500, 880, 787, 727
+Polyarthritis - 512
+Polyp, nasal - 542, 1436
+Polyp, uterine - 689
+Polyp, general - 2720, 2489, 2170, 2127, 2008, 1800, 1600, 727, 690, 666, 650, 625, 600, 465, 444, 20, 522, 146
+Porphyria (several rare disorders of the nervous system and skin) - 698, 780
+Prostate, enlarged (see Prostatitis and other prostate sets) - 2250, 2128, 2050, 690, 666.
+Prostatitis (benign prostate tumor or infection) - 100, 410, 522, 146, 2720, 2489, 2170, 2127, 2008, 1550, 802, 787, 776, 727, 690, 666, 465, 125, 95, 72, 20, 444, 522, 9.1
+Prostate problems, general - 2128, 2008, 2720, 664, 728, 408, 9.39, 2127, 2008, 727, 690, 666, 465, 880, 802, 787, 727, 125, 95, 73, 72, 20, 9, 9.19
+Proteus - 424, 434, 834
+Protozoa - 432, 753, 5776
+Pseudomonas pyocyanea - 437
+Psoriasis (also use Hypothyroid set and see General Parasite, ascaris, and other roundworm freqs) - 2128, 2008, 1552, 800, , 728, 664, 304, 96, 100, 60, 104, 64, 152, 2170
+Psorinum - 786, 767
+Pullularia pullulans (allergy remedy) - 432, 873, 1364, 684, 750
+Pyrogenium 62 (general homeopathic remedy for pus) - 429, 594, 622, 872, 497
+Pyrogenium ex ovo - 292, 1244, 1210, 1216
+Pyrogenium fish - 287, 304 Pyrogenium mayo - 688, 759, 1625, 727, 770
+Pyrogenium suis - 341, 356, 673
+Rabies (lyssinum) - 20, 120, 547, 793
+Radiation burns (also see Regeneration and Healing) - 727, 787, 880, 10000
+Ragweed - 473
+Raynaud's disease - 727, 20
+Regeneration and healing - 47, 2720
+Relaxation, to produce - 6000, 10, 7.83
+Reproductive - 335, 536, 622, 712
+Respiratory syncitial virus - 336, 712, 278
+Retrovirus, variants - 2489, 465, 727, 787, 880, 448, 800, 10000
+ 
+Rheuma (watery discharge from nose or eyes) - 952, 436, 595, 775
+Rheumaticus - 333, 376, 820
+Rheumatism - 10000, 776, 262
+Rhinitis (runny nose, also see Sinusitis) - 802, 1500, 880, 787, 727, 465, 522, 146
+Rhino pneumonitis - 185, 367, 820, 487
+Rhizopus nigricans - 132, 327, 775, 659, 660
+Ringworm (see Microsporum audouini, Microsporum canis, Trichophyton, and/or Epidermophyton) - 422, 442, 732, 5000, 60, 76, 92, 120, 128, 440, 800 for 6 min
+Roaches (may target a symbiot) - 100
+Rocky Mountain spotted fever - 375, 862, 943, 788, 468Nasal infection (see Sinusitis and Rhinitis)
+Nasal polyp (benign growth inside the nasal passage) - 542, 1436
+Nasturtium (a healing herb) - 143
+Nausea and cramping - 72, 95, 190, 880, 832, 787, 727, 20, 4.9
+Nematodes (See Parasites, nematodes)
+Neoplasms (See cancer)
+Nephritis (kidney inflammatory disease. Also treat for stones and crystals supplementally), or nephrosis (non-inflammatory kidney disease) - 1550, 274, 423, 636, 688, 880, 787, 727, 10, 20, 10000, 40, 73, 465, 3000
+Nerve disorders - 10000, 2720, 2489, 2170, 1800, 1600, 1550, 802, 880, 787, 727, 650, 625, 600, 125, 95, 72, 20, 440, 660
+Nervousness, Prozac agitation (akathsia. See also Relaxation) - 3, 7.83
+Neuralgia (a painful disorder of the nervous system) - 833, 3.9, 10000
+Neuralgia, intercostal - 802
+Neuralgia, trigeminal - 880
+Neurosis - 28
+Neurospora sitophila - 705, 878
+Nigrospora spp - 302, 350, 764
+Nocardia asteroides (the microorganism causing Nocardiosis, an infectious pulmonary disease characterized by abscesses in the lungs) - 228, 231, 237, 694, 719, 747, 887, 2890
+Nose, infection or congestion (see Sinusitis and Rhinitis)
+Numbness (also see Circulatory stasis) - 10000, 2720, 2489, 2170, 1800, 1600, 1550, 802, 880, 787, 727, 650, 625, 600, 440, 660
+Oat smut - 806
+Oligodena - 853
+Oospora - 9599, 5346
+Oral lesions (chronic cases will always return until metal dental work is replaced with uranium free porcelain. See also herpes simplex I and use Stomatitis) - 2720, 2489, 2008, 1800, 1600, 1550, 802, 880, 787, 727, 465, 444, 522, 146
+Orchitis (inflammation of testes due to TB, mumps, gonorrhea, cancer, bacteria, etc. See also causative condition if known) - 2720, 2489, 2170, 2127, 2008, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 690, 666, 650, 625, 600, 125, 95, 72, 20, 9
+Orchitis secondary - 727, 787, 880, 10000
+Ornithosis (or Psittacosis or Parrot Fever; an infectious pneumonia transmitted by certain birds) - 233, 331, 332, 583, 859, 1217
+Osteitis (bone inflammation) - 770
+Osteoarthritis (also see Arthritis) - 1500, 770
+Osteoitis - 2.65
+Osteomyelitis - 2720, 2489, 2170, 2127, 2008, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 690, 666
+Osteomyelosclerosis (marrow replacement by bone in response to low-grade infection) - 79, 330
+Osteosinusitis max. - 243, 327
+Ostitis - 770, 743, 736, 724
+Otitis externa (outer ear infection. Also see Pseudomonas aeruginosa) -727, 787, 880, 174, 482, 5311
+Otitis medinum (middle ear swelling and/or infection and fever. See also strep pneumonia) - 316, 784, 786, 125, 802, 72, 522, 440 for 5 min, 880, 720, 1550 for 10 min
+Otosclerosis - 9.19
+Ovarian cyst - 567, 982, 711
+Ovarian disorders, general - 650, 625, 600, 465, 444, 26, 2720, 2489, 2170, 2127, 2008, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 690, 666, 20
+Ovarian elimination, to stimulate - 20
+Ovum - 752
+Ox bile (the homeopathic remedy derived from it) - 672
+Ozaena - 184, 222, 439
+Pain (Also look under name of condition causing pain) - 3000, 95, 666, 80
+Pain of cancer - 3000, 95, 2127, 2008, 727, 690, 666
+Pain of infection - 3000, 95, 880, 1550, 802, 787, 776, 727, 4.9
+Pain relief - 304, 6000, 3000, 666, 80
+Pain, acute - 3000, 95, 10000, 1550, 802, 880, 787, 727, 690, 666
+Pancreas - 440, 464, 600, 624, 648, 1552, 727, 787, 880
+Pancreatic insufficiency - 20, 250, 650, 625, 600, 465, 444, 26, 2720, 2489, 2170, 2127, 2008, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 690, 666, 20
+Papilloma virus (causes warts and benign tumors having a branch or stalk and in some cases white patches (leukoplakia)) - 45, 489, 874*, 907*, 16970 (265, 5657), 64734 (1011, 9258), 67265 (1051, 9609), 466, 110, 767, 404
+Papilloma kidney (small, usually benign growth on a kidney) - 110, 148, 264, 634, 767, 848, 917, 760, 762, 1102
+Paraceli - 232
+Paradontose - 424, 1552
+Paralysis, nonspastic - 10000, 880, 787, 776, 727, 650, 625, 600, 444, 1865, 125, 95, 72, 20, 9.19, 8.25
+Paralysis, spastic - 10000, 880, 787, 776, 727, 650, 625, 600, 444, 1865, 125, 95, 72, 20, 7.69
+Paramecium caudatum - 4500, 1150, 2298
+Parasites, ascaris - 152, 442, 8146, 751, 1146, 797
+Parasites, enterobiasis (pinworms; intestinal worms frequently found in children) - 20, 120, 773, 826, 827, 835, 4152
+Parasites, filariose (worms in blood and organs of mammals, larvae passed from biting insects) - 112, 120, 332, 753
+Parasites, flukes, blood - 847, 867, 329, 419, 635, 7391, 5516, 9889
+Parasites, flukes, general - 143, 275, 435, 676, 763, 524, 854, 945, 651, 664, 6766, 435, 15244 Parasites, flukes, general (short set) - 524, 854, 651
+Parasites, flukes, intestinal (exp) - 651, 676, 844, 848, 854, 2128, 2084, 2150, 6766
+Parasites, flukes, liver - 143, 275, 676, 763, 238, 6641, 6672
+Parasites, flukes, lymph - 10050, 157
+Parasites, flukes, pancreatic (exp) - 1850, 2000, 2003, 2008, 2013, 2050, 2080, 6578
+Parasites, flukes, sheep liver - 826, 830, 834
+Parasites, follicular mange - 253, 693
+Parasites, general (1) (cleanup with 728, 784, 880, 465) - 20, 64, 72, 96, 112, 120, 125, 128, 152, 240, 334, 422, 442, 524, 651, 688, 732, 751, 800, 854, 1864
+Parasites, general (2) - 120, 128, 422, 644/642, 676, 688/690, 712, 728, 732, 800/802, 1550/1552, 1862/1864, 2112, 4412
+Parasites general (3) - 47, 72, 80, 95, 120, 125, 440, 444, 465, 660, 665, 690, 727, 728, 740, 770, 780, 800, 880, 1840, 1865, 1998, 3176, 10000
+Parasites, general, short set - 20, 64, 72, 96, 112, 120, 152, 651, 732
+Parasites, giardia - 334, 4334, 5429, 829, 812, 2018, 407
+Parasites, heartworms - 543, 2322, 200, 535, 1077, 799
+Parasites, helminthsporium (worm eggs) - 793, 969, 164, 5243
+Parasites, hookworm - 6.8, 440, 2008, 6436, 5868
+Parasites, leishmania donovan - 525, 781
+Parasites, leishmania braziliensis - 787
+Parasites, leishmania tropica - 791
+Parasites, pinworm - see Parasites, enterobiasis
+Parasites, roundworms, general - 20, 104, 120, 128, 152, 240, 650, 688, 332, 422, 112, 721, 942, 3212, 732, 4412, 543, 772, 827, 835, 4152, 5897, 7159
+Parasites, roundworms, general (short set) - 128, 152, 240, 422, 650, 688
+Parasites, schistosoma haematobium (blood flukes) - 847, 867, 635
+Parasites, schistosoma mansoni (blood fluke which can cause symptoms identical to hepatitis C) - 329, 9889
+Parasites, strongyloides (threadworm, genus of roundworms) - 332, 422, 721, 732, 749, 942, 3212, 4412
+Parasites, strongyloides secondary - 380, 698, 752, 776, 722, 738, 746, 1113
+Parasites, taenia - see Parasites, tapeworms
+Parasites, tapeworms (do not use for known tapeworms unless familiar with tapeworm protocol) - 164, 187*, 453, 523, 542, 623, 843, 854, 1223, 803, 3032, 5522*
+Parasites, tapeworms secondary - 142, 187, 624, 662
+Parasites, threadworms (see Parasites, strongyloides)
+Parasites, trichinosis - 101, 541, 822, 1054, 1372
+Parasites, turbatrix - 104
+Paresis - 9.4
+Paresthesia - 5.5
+Parkinson tremor, temporary relief - 6000 for 10 min, 130, 169
+Parkinson's disease (a slowly progressive, degenerative, neurologic disorder, also use Chlamydia pneumoniae and see Nocardia asteroides freqs) -693, 813, 1.1, 5000, 1131 for 3 min, 33 for 30 min
+Parrot Fever (see Ornithosis)
+Parvovirus, canine - 637, 185, 323, 562, 613, 622, 1000, 4027
+Parvovirus, canine mutant strain - 323, 514
+Parvovirus, canine type B - 323, 535, 613, 755
+Parvovirus, new strain - 2257, 488, 488
+Pasteurella combination (bacterial diseases spread by animal bites) - 323, 913, 694
+Pelvic inflammatory disease - 2720, 2489, 2170, 2127, 2008, 1800, 1600, 1550, 802, 787, 776, 727, 690, 666, 650, 625, 600, 465, 444, 522, 95, 72, 450, 428
+Pemniciosis - 232, 622, 822, 4211
+Pemphigus (rare, autoimmune skin disorders characterized by blisters in the
+outer layer of skin and mucous membranes) - 694, 893, 665
+Penicillium chyrosogenium - 129, 249, 344, 967
+Penicillium chyrosogenium secondary - 345, 688, 868, 1070, 2411, 728, 764, 765
+Penicillium notatum - 334, 629
+Penicillium notatum secondary - 321, 550, 555, 556, 558, 560, 562, 566, 572, 644, 825, 922, 942, 4870, 7780, 412, 715
+Penicillium rubrum - 332, 457, 460, 462, 766, 1015, 1018
+Pennyroyal (an herb) - 772
+Penqueculum - 746, 755, 1375, 6965, 626, 948
+Pepto streptococcus - 201, 629
+Pericarditis (NOTE, Cardiac conditions are inherently unstable. Therefore,we cannot recommend the use of frequencies on humans, even outside U.S. jurisdiction. These frequencies are for animal research only.) - 2720, 2170, 1600, 880, 1550, 802, 787, 727, 625, 125, 95, 72, 20
+Periodontal disease (see also osteo infection freqs) - 47.5, 1800, 1600, 650, 625, 600, 880, 787, 776, 727
+Peritonitis - 727, 787, 880
+Perniosis (chillbains : a disorder of the blood vessels caused by prolonged exposure to cold and characterized by skin lesions on the lower legs, hands, toes, feet, ears and face) - 20, 232, 622, 822, 4211, 2112
+Pertussis (whooping cough) - 526, 765, 46, 284, 9101, 697, 906
+Pertussis secondary - 880, 832, 802, 787, 776, 727, 1234, 7344
+Pesticide detox (see also Liver and Kidney support, Circulatory and Lymph stasis freqs) - 73, 26, 6, 1
+Phaqocyross, stimulates - 20, 125, 727, 787, 880
+Pharyngitis (inflammation of pharynx, can cause chronic sore throat,halitosis, and pharyngeal ulcers. Also see Sore throat, Halitosis) - 440, 380, 1600, 1550, 802, 776, 784, 880, 727, 20, 522, 146
+Phlebitis (vein inflammation) - 1500, 776
+Phoma Destructiva (homeopathic) - 163, 815, 621
+Pineal gland (to stimulate) - 20
+Plague (see Bubonic plague)
+Plantaris - 2008
+Plasmacytoma (a tumor with plasma cells that occurs in the bone marrow, as in multiple myeloma, or outside of the bone marrow, as in tumors of the inner organs and lining of the nose, mouth, and throat) - 475
+Pleurisy (Inflammation of the lung membrane and abdominal lining) - 1550, 802, 880, 787, 776, 727, 125, 95, 72, 20, 444, 1865, 450
+Plosis (eyelid droop. Also use Parasite general, ascaris, and roundworm) -10000
+Pneumococcus (see Streptococcus pneumoniae)
+Pneumocystis carnii (fungus which causes pneumonia usually developing in the immune suppressed or in infants) - 204, 340, 742
+Pneumonia (see also Pneumonia klebsiella, Pneumonia mycoplasma, Pneumonia bronchial, Pneumonocystis carnii, Streptococcus pneumoniae) - 1238, 1550, 1862, 802, 880, 787, 776, 727, 20, 450, 412, 766, 688, 683, 975, 2688, 660
+Pneumonia, bronchial (inflammation of bronchii and lungs) - 550, 802, 880, 787, 776, 727, 452, 1474, 578
+Pneumoniae klebsiella (causes an acute, bacterial pneumonia) - 412, 766, 776, 413, 840, 746, 765, 779, 783, 818
+Pneumonia mycoplasma (a contagious pneumonia of children and young adults) - 688, 975, 777, 2688, 660
+Pneumonia, walking (see Pneumonia mycoplasma)
+Pneumovirus (causes bronchiolitis and pneumonia in infants, see Respiratory syncitial virus)
+Polio (also known as poliomyelitis) - 135, 283, 742, 776, 1500, 2632, 1850
+Polio secondary complications - 1550, 802, 428, 1500, 880, 787, 727
+Polyarthritis - 512
+Polyp, nasal - 542, 1436
+Polyp, uterine - 689
+Polyp, general - 2720, 2489, 2170, 2127, 2008, 1800, 1600, 727, 690, 666, 650, 625, 600, 465, 444, 20, 522, 146
+Porphyria (several rare disorders of the nervous system and skin) - 698, 780
+Postsurgery detoxification of anaesthesia (also requires post-recovery saunas with electrolyte replacement) - 522, 146
+Proctitis (see Chlamydia trachomatis)
+Prostate, enlarged (see Prostatitis and other prostate sets) - 2250, 2128, 2050, 690, 666.
+Prostatitis (benign prostate tumor or infection) - 100, 410, 522, 146, 2720, 2489, 2170, 2127, 2008, 1550, 802, 787, 776, 727, 690, 666, 465, 125, 95, 72, 20, 444, 522, 9.1
+Prostatitis (1) - 2050, 2250 for 15 min
+Prostate adenominum - 442, 688, 1875, 748, 766
+Prostate hyperplasia - 920
+Prostate problems, general - 2128, 2008, 2720, 664, 728, 408, 9.39, 2127, 2008, 727, 690, 666, 465, 880, 802, 787, 727, 125, 95, 73, 72, 20, 9, 9.19
+Proteus - 424, 434, 834
+Protozoa - 432, 753, 5776
+Pruritis (see Itching)
+Pseudomonas aeruginosa (bacteria causing blue pus infections found in wounds, burns, and the urinary tract, et al) - 174, 482, 785, 1132, 5311, 3965, 405, 633, 191, 178, 731, 6646, 178
+Pseudomonas mallei (also called glanders bacillus. Causes glanders, a blue pus infection of the respiratory system and mouth, and transmitted occasionally to man by equine.) - 687, 857, 875, 1273, 501, 743, 774
+Pseudomonas pyocyanea - 437
+Psittacosis (see Ornithosis)
+Psoriasis (also use Hypothyroid set and see General Parasite, ascaris, and other roundworm freqs) - 2180, 2128, 2008, 2489, 1552, 880, 800, 786, 728, 664, 304, 96, 112, 100, 60, 104, 64, 152, 2170, 2720
+Psoriasis, ankylosing spondylitis - 3000, 95, 1550, 802, 880, 787, 776, 727, 650, 625, 600, 28, 1.2, 10, 35, 28, 7.69, 110, 100, 60, 428, 680
+Psorinum - 786, 767
+Pullularia pullulans (allergy remedy) - 432, 873, 1364, 684, 739, 750
+Pyelitis, proteus (bacteria commonly found in hospital-borne conditions) - 434, 594, 776
+Pyocyaneus (homeopathic nosode for Pseudomonas pyocyanea) - 437
+Pyoderma (or Pyoderma Gangrenosum; a rare skin disorder of unknown cause. Small pustules develop into large ulcers at various sites on the body. Also see Parasites general and General antiseptic) - 123, 132, 967, 974, 1556, 1489, 663
+Pyorrhea (Infection of periodontium causing inflammation of gums and bone loss. Although pyorrhea may be controlled or eliminated with treatment, infection will always return whenever subject experiences stress or poor diet, until mercury inlays (so-called 'silver' fillings) and nickel alloy ('stainless steel') dental appliances are replaced with porcelain that does not contain uranium and infected root canals and sockets are treated. See also Dental, Dental foci, Stomatitis, Gingivitis, Toothache) - 2720, 2489, 2008, 1800, 1600, 1550, 802, 880, 787, 776, 727, 465, 444, 522, 146
+Pyrogenium 62 (general homeopathic remedy for pus) - 151, 429, 594, 622, 872, 497, 498
+Pyrogenium ex ovo - 231, 1244, 1210, 1216
+Pyrogenium fish - 287, 304 Pyrogenium mayo - 688, 759, 1625, 727, 770
+Pyrogenium suis - 341, 356, 673
+Q Fever (an infectious disease caused by contact with animals with the parasitic Rickettsia bacteria and Coxiella burnetii whose symptoms may include headache, fever, chills, and sweats. See also Typhoid fever and Rickettsia) - 523, 1357, 607, 129, 632, 943, 1062, 549, 720, 726
+Rabies (lyssinum) - 20, 120, 547, 793
+Radiation burns (also see Regeneration and Healing) - 727, 787, 880, 10000
+Ragweed - 473
+Raynaud's disease - 727, 20
+Refractory an - 435
+Regeneration and healing - 47, 2720
+Relaxation, to produce - 6000, 10, 7.83
+Renal calculi (see Kidney stones)
+Renal excretory insufficiency; diastolic hypertensive (also see Kidney insufficiency) - 9.2
+Reproductive - 335, 536, 622, 712
+Respiratory syncitial virus - 336, 712, 278
+Retrovirus, variants - 2489, 465, 727, 787, 880, 448, 800, 10000
+Rhesus gravidatum - 312, 322, 536, 684
+Rheuma (watery discharge from nose or eyes) - 952, 436, 595, 775
+Rheumaticus - 333, 376, 820
+Rheumatism - 10000, 776, 262
+Rheumatoid arthritis (see Arthritis, rheumatoid)
+Rhinitis (runny nose, also see Sinusitis) - 1550, 802, 1500, 880, 787, 727, 465, 522, 146
+Rhino pneumonitis - 185, 367, 820, 487
+Rhizopus nigricans - 132, 327, 775, 659, 660
+Rhodo torula - 833, 598, 778
+Rhodococcus - 124, 835, 432, 764, 337, 682, 720
+Rickettsia (bacteria that are transmitted to man by lice, fleas, ticks, and mites. Can cause typhoid fever and Q fever.) - 129, 632, 943, 1062, 549, 720, 726
+Ringworm (see Microsporum audouini, Microsporum canis, Trichophyton, and/or Epidermophyton) - 422, 442, 732, 5000, 60, 76, 92, 120, 128, 440, 800 for 6 min
+Roaches (may target a symbiot) - 100
+Rocky Mountain spotted fever - 375, 862, 943, 788, 468, 308
+Salivary gland virus (human herpes type 5 - see Cytomegalovirus)
+Salmonella (can cause intestinal inflammation and infection, and contribute to flu in children) - 1522, 717, 972, 664, 643
+Salmonella paratyphi B - 59, 92, 643, 707, 717, 719, 752, 972, 7771, 1244, 6787, 165, 711
+Salmonella type B - 546, 1634
+Salmonella typhi (can cause typhoid fever) - 420, 664, 8656, 773
+Salmonella typhimurium (can cause food poisoning) - 693, 754, 762
+Sanguis menst - 591
+Sanguinera - 634
+Scabies (see Mange, follicular)
+Scarlet fever - 437, 880, 787, 727, 690, 666
+Schistosoma (see Parasites, schistosoma)
+Schumann resonance (relaxing) - 7.83
+Schunan B-Cell - 322, 425, 561, 600, 620, 623, 780, 781, 950, 952, 1023, 1524, 1097, 1100
+Sciaticor schias - 1550, 802, 880, 787, 727, 690, 666, 10
+Sclerosis, lateral (degeneration of spinal cord resulting in spastic paraplegia) - 254
+Sedation and pain relief - 304, 6000
+Sedative effect (Reported use on bleeding, bruises, insomnia, sinusitis) -2.5
+Seizure (1) - 329, 226, 953
+Semperillium - 1140
+Serum schweinepest - 503, 246, 604, 465
+Sexual dysfunction (see also Circulatory stasis, Orchitis) - 9.39, 2127, 2008, 465, 880, 802, 787, 727, 690, 666, 124, 95, 73, 72, 20, 650, 625, 600
+Shigella (can cause acute dysentery and diarrhea as well as infect nerves, brain, and spinal cord chronically) - 621, 762, 769, 770, 1550, 802, 832
+Shingles (see Herpes zoster)
+Silver (exp) - 15903
+Sinus Bacteria - 548
+Sinusitis (sinus and lung infections can be caused by a large number of pathogens including viruses like RSV, adenovirus, parainfluenza, influenza A, influenza B, rhino virus, et al. Common bacteria like strep pneum. are always suspect when condition is chronic. Sinusitis frontalis and maxillaris should be tried first.)
+Sinusitis (1) - 728, 784, 880, 20, 72, 120, 146, 400, 440, 464, 524, 548, 660, 712, 732, 802, 1500, 1552, 1600, 1862, 683 for 5 min
+Sinusitis (2) - 125, 160, 367, 472, 600, 615, 625, 650, 820, 952, 1150, 1520, 1865, 2000, 4392, 4400, 4412
+Sinusitis (3) - 60, 95, 128, 225, 414, 427, 432, 456, 610, 614, 618, 1234, 2600, 5500, 304
+Sinusitis (4) - 107, 160, 952, 942, 320, 741, 682, 1395
+Sinusitis frontalis - 952, 320, 682
+Sinusitis maxillaris - 160, 741
+Sleeping sickness - 120, 20
+Slipped discs (spasms from microbial toxins) - 125, 880, 787, 727, 95, 72, 20
+Smallpox (also known as variola, an extremely contagious viral disease marked by fever, prostration, and a rash of small blisters) - 142, 476, 511, 876, 1644, 2132, 2544, 1550, 802, 542, 569, 832, 3222
+Smallpox (secondary) - 334, 360, 471, 647, 506, 711, 880, 787, 727, 20
+Smegma - 153, 180, 638
+Sneezing - 880, 787, 727, 465, 146
+Sore throat (also see Pharyngitis, Strep general, Strep pyrogenes, and
+Actinomyces israelii) - 2720, 2489, 1800, 1600, 1550, 802, 880, 787, 776, 727, 46.5, 766
+Sorghum smut (homeopathic preparation for an allergen) - 294
+Spasms, muscle - 6.8
+Spastic paresis - 30.87, 48
+Spleen (secondary) - 10000, 2720, 2170, 1800, 1550, 880, 802, 727, 465, 20
+Spleen, enlarged - 35, 787, 3176
+Sporobolomyces - 753, 700
+Sporotrichum pruinosum - 584, 598, 687, 755, 715
+Stammering - 10000, 20, 6000, 7.83
+Staphylococci infection (see also other Staph freqs) - 960, 727*, 786*, 453, 678, 674, 550, 1109, 424, 943, 1050, 643, 2600, 7160, 639, 1089, 8697
+Staph infection (1) - 943, 727, 643, 20
+Staphylococcus aureus (can cause boils, carbuncles, abscesses, tooth infection, heart disease, and infect tumors) - 424, 727, 786*, 943, 1050, 8697, 644, 647, 745, 738, 744
+Staphylococcus general - 453, 550, 674, 728*, 786*, 1109, 7160, 634, 639, 1089
+Staphylococcus coagulae positive - 643
+Stemphylium - 461, 340, 114
+Stiff muscles - 320, 328, 304, 300, 240, 160, 776, 728, 1800, 125, 80, 40, 20, 6000
+Stiff muscles (secondary) - 250, 10, 5.8, 2.5, 1.5, 1.2, 1, 0.5, 1550, 802, 880, 787, 776
+Stiff neck - 4.9, 6, 9.19
+Stiff shoulder - 10000, 727, 766, 20
+Stomach disorders (see also E. Coli and Parasites general if no lasting relief) - 2127, 2008, 880, 784, 727, 690, 676, 664, 125, 95, 72, 20, 3.9, 450, 802, 1552, 832, 422
+Stomatitis (Inflammation of mucous membranes in the mouth. See also Candida, Herpes simplex I, Stomatitis aphthous, Pyorrhea, and Gingivitis) - 465, 677, 702, 787, 234, 278, 568, 672
+Stomatitis aphthous (ulcers on mucous membrane of mouth. Also called canker sores) - 478, 487, 498, 788, 955, 982
+Stomatitis aphthous (1) - 1901, 1902, 1903, 1904, 1905, 1906, 1907 for 5 min
+Streptococcus infection, general (streptococcus family. Also see General antiseptic and other Strep sets) - 1266, 880*, 848, 787, 784, 727, 875, 885, 2000
+Streptococcus enterococcinum (can cause infection in the digestive and urinary tracts) - 686, 409
+Streptococcus hemolytic (blood infection by strep) - 728, 880, 786, 712, 128, 134, 334, 443, 535*, 542, 675, 1415, 1522*, 1902, 691, 710, 1203, 368*, 318*
+Streptococcus mutant strain - 114, 437, 625, 883, 994
+Streptococcus mutant strain secondary - 108, 433, 488, 687, 833, 8686, 8777, 9676, 660, 732, 745, 754, 764
+Streptococcus pepto (can infect digestive tract) - 201, 629
+Streptococcus pneumoniae (can cause pneumonia, empyema, middle ear infections, endocarditis, peritonitis, arthitis, bacteremia, and meningitis) - 231, 232, 683, 846, 8865
+Streptococcus pyrogenes (pus-forming infections. Can cause sore throat, skin inflammation (erysipelas), scarlet fever. See also General antiseptic). - 616, 776, 735, 845, 660, 10000, 880, 787, 727, 465, 20
+Streptococcus viridans - 425*, 433*, 445, 935, 1010, 1060, 8478, 457, 465, 777, 778, 1214, 1216
+Strep virus - 563, 611, 727
+Streptococcus pneumoniae, mixed flora - 158, 174, 645, 801
+Streptomyces griseus (soil bacteria which yields streptomycin) - 333, 887
+Streptothrix (includes Nocardia and Actinomyces israeli) - 784, 228, 231, 237, 887, 2890, 222, 262, 2154, 465, 488, 567, 7880, 10000, 787, 747, 727, 20
+Stroke (follow up) - 3, 203, 1800, 880, 787, 727, 650, 625, 600, 125, 95, 72, 20, 1865, 522, 428, 10000, 20, 2720
+Strongyloides (see Parasites, strongyloides)
+Struma (family of organisms that can infect the thyroid causing goiter. Use kelp internally. Use Struma cystica, nodosa, and parenchyme freqs.)
+Struma cystica - 5311, 531, 756, 361
+Struma nodosa - 105, 122, 321, 517, 532, 651, 714
+Struma parenchyme - 121, 576
+Stye (staph infection of sebaceous gland of eyelash. Also use Staphylococci infection set) - 10000, 880, 787, 727, 20, 453, 2600
+Sub luxation induced disorders - 9.6
+Sudor pedis (excessive foot sweat) - 148
+Sun allergy (Examine prescription drugs, such as Psoralen, for photo-sensitization properties. ) - 3, 330
+Sunstroke - 444, 440, 190, 3000, 95, 522, 146, 880, 20, 10000
+Surgery pre-op and post-op to prevent and control nosocomial (hospital-acquired) and idiopathic infection (see also General antiseptic, Staph, and Strep sets) - 2170, 1800, 1600, 1550, 802, 1500, 880, 832, 802, 787, 776, 727, 465, 444, 522, 146, 428
+Surgery, detox of anaesthesia (see also Liver support) - 522, 146
+Surgical pain, post-op recovery - 3000, 2720, 95
+Swelling (edema. See also Kidney insufficiency and Lymph stasis freqs) -522, 146, 6.3, 148, 444, 440, 880, 787, 727, 20, 10000, 5000, 3000
+Swimmer's ear (also see Pseudomonas aeruginosa and Otitis externa) - 728, 784, 880, 464, 174, 482, 5311
+Swollen glands (use Lymph and see Mumps freq sets)
+Syphilis - 177, 650, 625, 600, 660, 658
+Tachycardia (rapid heart beat. For lab animals only. See also Heart tonic, Relaxation sets.) - 1.2
+Taenia (see Parasites tapeworm)
+Taste, none - 10000, 20
+Tendomyopathy - 320, 250, 160, 80, 40, 20, 10, 5.8, 2.5, 1.5, 1.2, 1, 0.5
+Tetanus (infectious disease of the central nervous system caused by clostridium tetani) - 244, 600, 554, 120, 352, 1142, 363, 458, 465, 628
+Tetanus (secondary complications) - 880, 787, 727
+Tetragenus - 393, 433, 2712
+Thalamus stimulant - 20
+Thermi bacteria - 233, 441
+Throat "tickle", chronic (see also Streptococcus sets) - 120, 666, 690, 727, 787, 800, 880, 1560, 1840, 1998, 766, 776
+Thrombophlebitis (inflammation of vein walls from clotting. Use on lab animals only. See also Circulatory stasis) - 1500, 776, 685
+Thrombosis, infective I herpes family (not to be used with arrhythmia or in U.S.) - 2720, 2489, 2170, 1800, 1550, 802, 880, 787, 727, 444, 125, 95, 72, 20, 444, 1865, 1489
+Thrush (use Candida and see Stomatitis freqs) - 414, 465
+Thymus, to stimulate - 20
+Tinea pedis (see Trichophyon mentagrophyte)
+Tinea cruris (see Epidermophyton floccinum)
+Tinea versicolor (see Malassezia furfur)
+Tinnitus (see also Circulatory stasis, Dental, Dental foci, General antiseptic, and Otitis freqs) - 20, 2720, 728, 784, 880
+Tobacco mosaic - 233, 274, 543, 782, 1052
+Tonsillar nosode - 1656
+Tonsillar pfropfe - 246, 151, 414
+Tonsillitis (inflammation of tonsils) - 1.2, 73, 1550, 802, 1500, 880, 832, 787, 776, 727, 650, 625, 600, 465, 144, 452, 582
+Tooth extraction follow up frequencies (see also General antiseptic set) -3000, 2720, 95, 47.5, 7.82
+Toothache (to neglect this can prevent recovery from any illness. Should also be treated professionally. See also Dental, Dental foci, Gingivitis, Pyorrhea.) - 3000, 95, 190, 47.5, 2720, 2489, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 666, 650, 600, 465, 646, 5170
+Toxins (to eliminate) - 0.5, 522, 146, 1552, 800
+Toxoplasmosis (a serious, infectious disease that can be either acquired or present at birth and that is commonly contracted by handling contaminated cat litter) - 434, 852
+Trachoma (use Chlamydia trachomatis)
+Trauma - 96, 192, 300, 760, 3000
+Trench mouth (use Gingivitis)
+Treponema pallidum (use also Syphilis) - 660, 902
+Trichinosis (the very serious parasitism resulting from eating pork or bear meat) - 101, 541, 822, 1054, 1372
+Trichodermia - 711
+Trichomonas (a microorganism causing vaginal irritation with discharge and itching) - 610, 692, 980
+Trichophytie general - 132, 725, 808, 812, 2422, 9493
+Trichophytie nagel - 381, 585, 593, 812
+Trichophytie nagel secondary - 133, 142, 373, 376, 378, 385, 387, 420, 425, 428, 576, 578, 580, 581, 583, 584, 587, 588, 592, 595, 597, 724, 725, 726, 750, 794, 797, 801, 805, 808, 809, 817, 886, 2422, 6887, 7688, 7697, 7885, 584, 587, 592, 732, 733, 738, 748, 765, 766, 771, 777, 778, 779, 1256
+Trichophyton mentagrophytes - 311, 414
+Trichophyton rubrum - 752, 923
+Trichophyton tonsuraus - 454, 765
+Trigeminal neuralgia - 2720, 2489, 2170, 1800, 1600, 1550, 802, 7.5, 880, 832, 787, 776, 760, 727, 650, 146, 7.82, 27.5, 428
+Trypanosoma gambiense - 255, 316, 403, 700, 724
+Tuberculinum - 332, 522, 664, 731, 737, 748, 1085, 1099, 1700, 761
+Tuberculosis (also see Tuberculinum) - 20, 740, 1840, 720, 1552*, 1600, 216, 802*, 784, 1500, 727, 690, 666
+Tuberculosis aviare - 303, 332, 342, 438, 440, 532, 3113, 6515, 697, 698, 720, 731, 741, 748, 770
+Tuberculosis bovine - 229, 523, 625, 635, 838, 877, 3353, 748, 757
+Tuberculosis klebsiella - 217, 220, 221, 686, 1132, 1644, 2313, 6516, 729, 748
+Tuberculosis rod form - 803*, 1513
+Tuberculosis secondary complications - 776, 2127, 2008, 465
+Tuberculosis, rod, E. coli, TB infections - 799, 802, 804, 1550, 1513
+Tuberculosis, virus - 2565, 1552*
+Tularemia (a serious infectious disease also called deerfly fever or rabbit fever) - 324, 427, 823
+Tumor, brain - see Cancer, astrocytoma, glioma, glioblastoma
+Turbatrix - 104
+Typhoid fever (typhus infection related symptoms causing high fever, headache, and rash. Also use Salmonella typhi and Rickettsia and see Q fever.) - 3205, 824, 1550, 802, 690, 1800, 1862, 712, 714
+Ulcer, duodenal - 676, 727, 750, 880, 10000
+Ulcer, gastric - 676
+Ulcers, general - 676, 664, 802, 784, 2489, 2170, 2127, 1800, 1600, 880, 832, 802, 787, 776, 727, 73
+Ulcer, ventric - 142, 566, 676, 232, 1000
+Ulcer, ventricular - 769, 760
+Urea-plasma - 756
+Uremia (also known as uremic poisoning; excessive amounts of nitrogenous waste products in the blood, as seen in kidney failure. Also use Kidney and Lymph stasis freqs.) - 911
+Urethritis (also see Vaginosis and use Chlamydia trachomatis) - 2720, 2170, 2127, 1800, 1600, 1550, 802, 1500, 880, 832, 787, 776, 727, 650, 625, 600, 465, 444, 1865, 125, 95, 72, 1.2
+Urticaria (hives, often due to toxins) - 1800, 522, 146, 4.9, 787, 727
+Uterine polyp - 689
+Vaccinium (a homeopathic nosode) - 476
+Vaginosis (non-specific infection. Also see Gardinerella, Candida, and Trichomonas) - 414, 542, 642, 652, 800, 832, 845, 866, 942, 728, 784, 880, 464
+Varicella (see herpes zoster)
+Varicoses - 1.2, 28
+Variola (see Smallpox)
+Vegetative dystonia (involuntary muscle dysfunction) - 40
+Vein thrombosis (see Thrombophlebitis)
+Verruca (a rough-surfaced, supposedly-harmless, virus-caused skin wart. Also see Wart) - 644, 767, 797, 877, 953, 173, 787
+Vertigo (also use Otitis and see General antiseptic freqs) - 60, 5.8, 4
+Vision, poor (see also Cataracts) - 350, 360
+Vitamag complete set - 1, 2, 3, 4, 5, 6, 7, 7.8, 9, 10, 13, 16, 19.5, 22.5, 24
+Vitiligo (loss of pigmentation in areas of skin. Use with B complex with extra PABA internally and PABA cream topically. Also see E. coli, Parasite General, Liver support, and Fungus freqs if necessary) - 440, 600, 650, 2112, 880, 787, 727, 444, 20
+Wart, condyloma (venereal warts caused by infectious papilloma virus) - 466, 907
+Warts (general, also see Papilloma and Parasites roundworms and flukes) - 2720, 2489, 2170, 2127, 2008, 1800, 1600, 1500, 907, 915, 727, 690, 666, 644, 767, 953, 495, 466
+Warts (papilloma type, branch or stalk) - 907, 466
+Warts (verruca) - 644, 767, 953, 787
+Warts, plantar - 915, 918 for 15-30 min
+Wellness - 6.8, 7.83
+Werlhof - 690, 452
+Wheat smut - 10163, 156, 375
+Wheat stem rust (1) - 643
+Whiplash - 20, 2720, 10000
+White Blood Cell stimulation (see Immune system stimulation)
+Whooping cough (see Pertussis)
+Wolhynia fever (a Rickettsia illness, transmitted by lice, that is debilitating and conducive to relapse. Also see Rickettsia) - 547
+Wound healing (also see General antiseptic) - 2720, 880, 787, 727, 220, 190, 20, 40
+Yeast, cervical (also use Candida) - 788, 706, 771
+Yeast, general (also see Candida. Use Parasites general, roundworm, and ascaris if no lasting relief) - 72, 254, 375, 522, 876, 987, 414, 422, 465, 582, 787, 1016, 2222
+Yeast (baker's) - 843
+Yellow fly - 996
+Yellow fever (a severe, viral infection which can cause damage to the liver, kidneys, heart, and entire gastrointestinal tract) - 20, 142, 178, 232, 432, 734, 1187, 733, 779, 10000
+Yersenia pestis (see Bubonic plague)
+Zygomycosis (also called mucormycosis; a serious fungal infection usually associated with uncontrolled diabetes mellitus or immunosuppressive drugs) - 942, 623, 733
 Acne: 0.05, 0.37, 0.83, 2.50, 3.00, 73.30, 383.75, 387.00, 389.00, 393.00,
 Acute Inflammatory neuropathy: 0.04, 0.32, 0.62, 5.97, 35.25, 112.73, 296.00, 392.97, 701.66, 933.50
 Acrocephalosyndactylia: 0.14, 1.22, 2.62, 12.72, 125.78, 158.33, 351.30, 532.41, 613.32, 709.80,
@@ -47,7 +1244,6 @@ Aicardi Syndrome: 0.78, 8.00, 92.50, 125.00, 355.08, 452.59, 515.16, 687.62, 712
 AIDP: 0.04, 0.32, 0.62, 5.97, 35.25, 112.73, 296.00, 392.97, 701.66, 933.50,
 AIDS: 0.15, 5.58, 22.00, 30.00, 47.50, 360.59, 365.00, 388.90, 434.00, 456.11
 AIDS / HIV: 0.18, 0.24, 22.00, 30.00, 47.50, 162.82, 365.00, 388.90, 434.00, 456.11 
-
 AIS - Acquired Im Syndrome: 0.15, 5.58, 22.00, 30.00, 47.50, 360.59, 365.00, 388.90, 434.00, 456.11
 Airsickness: 0.09, 10.57, 30.42, 88.31, 109.50, 257.68, 346.27, 344.20, 572.00, 792.33
 Alagille Syndrome: 0.08, 0.80, 0.95, 22.50, 57.50, 175.00, 419.34, 563.19, 813.96, 983.17
@@ -102,7 +1298,6 @@ Anaphylactic Reaction: 0.14, 0.75, 2.50, 65.00, 87.30, 236.42, 400.00, 561.93, 7
 Anaphylactoid Purpura: 0.13, 0.23, 0.65, 18.20, 57.50, 108.02, 305.31, 606.30, 719.94, 822.53,
 Anaphylaxis: 0.14, 0.75, 2.50, 65.00, 87.30, 236.42, 400.00, 561.93, 714.82, 978.05
 Anaplasmosis: 0.10, 0.24, 0.80, 15.20, 32.50, 97.50, 322.06, 377.91, 492.50, 723.00 
-
 Anderson-Fabry Disease: 0.07, 0.22, 0.73, 2.50, 5.25, 50.00, 275.36, 536.42, 655.20, 755.49
 Androgen Insens. Syn: 0.06, 7.50, 67.50, 95.00, 376.29, 475.05, 527.00, 665.34, 761.85, 987.23
 Anemia: 0.08, 0.55, 5.97, 23.00, 50.50, 80.50, 97.53, 210.50, 533.21, 909.26
@@ -158,7 +1353,6 @@ Antithrombin III Deficiency: 0.05, 0.65, 1.00, 5.62, 7.00, 377.91, 400.00, 563.1
 Anus Diseases: 0.05, 0.60, 2.25, 7.50, 97.50, 475.00, 527.00, 667.00, 752.70, 986.22
 Anus Prolapse: 0.13, 0.23, 0.75, 0.85, 51.31, 327.25, 495.00, 681.50, 791.95, 953.00,
 Anxiety Disorders: 0.08, 0.62, 0.87, 5.81, 225.00. 423.07, 572.00, 727.33, 841.12, 903.91 
-
 Aortic Arteritis, Giant Cell: 0.13, 0.23, 0.75, 0.80, 5.25, 7.25, 35.00, 95.47, 226.32, 422.53
 Aortic Valve Stenosis: 0.03, 0.25, 0.90, 13.52, 150.00, 275.33, 510.25, 655.20, 759.83, 926.70,
 Aortitis Syndrome: 0.10, 0.35, 52.50, 70.00, 97.50, 225.15, 450.00, 689.41, 712.00, 993.41,
@@ -213,7 +1407,6 @@ Arthritis, Rheumatoid: 0.19, 1.00, 2.80, 17.50, 398.40, 225.00, 510.25, 682.02, 
 Arthrogryposis: 0.19, 0.57, 0.83, 2.25, 5.09, 67.50, 96.50, 325.16, 424.37, 566.41,
 Arthromyodysplasia, Congenital: 0.19, 0.57, 0.83, 2.25, 5.09, 67.50, 96.50, 325.16, 424.37, 566.41,
 Arthropathy, Neurogenic: 0.11, 5.33, 7.00, 15.00, 125.00, 350.00, 425.00, 571.00, 828.00, 932.00, 
-
 Arthropod Diseases: 0.06, 0.85, 7.80, 25.00, 52.50, 275.09, 426.90, 571.00, 829.00, 937.41,
 Arthropod-Borne Encephalitis: 0.15, 0.23, 0.60, 0.95, 7.50, 150.89, 455.34, 527.50, 896.50, 917.20
 Arylsulfatase A Deficiency: 0.16, 0.55, 0.85, 7.50, 32.50, 35.54, 95.69, 376.29, 515.70, 689.93
@@ -268,13 +1461,11 @@ Autonomic Failure,: 0.07, 8.00, 13.98, 42.50, 97.50, 325.17, 515.70, 650.00, 750
 Autonomic Nervous System: 0.05, 0.37, 0.83, 2.75, 3.00, 70.00, 95.09, 175.16, 275.00, 357.30
 Autosomal Chromosome: 0.19, 0.23, 0.97, 15.19, 63.77, 258.23, 302.30, 452.50, 833.00, 975.75,
 Awakening Epilepsy: 0.07, 0.18, 0.73, 0.87, 5.71, 7.25, 22.50, 97.50, 375.35, 500.00, 
-
 Avascular Necrosis of Bone: 0.13, 0.22, 0.93, 5.50, 17.50, 32.50, 72.50, 127.00, 356.50, 624.37
 Avian Influenza: 0.17, 0.24, 0.75, 0.97, 5.62, 30.00, 62.50, 93.50, 150.00, 872.00
 Avitaminosis: 0.04, 0.26, 0.46, 7.50, 37.50, 57.50, 100.00, 210.25, 436.42, 561.93,
 Ayerza's Syndrome: 0.14, 0.40, 0.78, 1.00, 2.50, 12.33, 15.58, 52.50, 225.79, 424.94
 Azorean Disease: 0.14, 0.25, 0.87, 7.50, 8.00, 13.93, 85.68, 225.23, 475.68, 527.00
-
 Babesiasis: 0.04, 0.18, 0.70, 0.90, 7.50, 45.75, 71.50, 95.00, 219.34, 379.93
 Babesiosis: 0.04, 0.18, 0.70, 0.90, 7.50, 45.75, 71.50, 95.00, 219.34, 379.93
 Bacillus Infections: 0.05, 0.37, 0.83, 2.50, 3.00, 73.30, 355.08 359.00, 363.00, 393.00,
@@ -319,7 +1510,6 @@ Bedsore: 0.18, 0.62, 0.93, 12.76, 47.23, 187.50, 271.50, 571.34, 622.53, 864.00,
 Behcet Disease: 0.11, 0.55, 0.85, 16.20, 47.50, 376.29, 476.50, 527.00, 667.00, 742.00
 Behcet Syndrome: 0.11, 0.55, 0.85, 16.20, 47.50, 376.29, 476.50, 527.00, 667.00, 742.00
 Bell Palsy: 0.12, 17.85, 27.50, 47.50, 150.00, 225.00, 452.59, 683.00, 712.00, 993.41, 
-
 Bell's Palsy: 0.12, 17.85, 27.50, 47.50, 150.00, 225.00, 452.59, 683.00, 712.00, 993.41,
 Benign Essential Tremor: 0.11, 0.57, 81.30, 105.71, 221.50, 337.50, 570.51, 691.51, 775.48, 971.55
 Benign Intracranial Hypert.: 0.06, 0.49, 0.68, 7.50, 102.50, 231.70, 472.50, 625.69, 705.70, 857.20
@@ -375,7 +1565,6 @@ Bonnevie-Ullrich Syndrome: 0.07, 0.57, 0.73, 2.50, 50.00, 150.00, 475.00, 527.00
 BOR Syndrome: 0.15, 0.49, 0.62, 0.80, 5.11, 125.00, 426.90, 571.00, 838.00, 932.00,
 Borna Disease: 0.04, 0.35, 2.50, 35.16, 93.50, 458.50, 517.50, 689.41, 712.00, 993.41,
 Botulism: 0.02, 0.32, 16.55, 85.00, 232.41, 458.50, 519.68, 687.62, 712.42, 992.00, 
-
 Botulism, Infantile: 0.02, 0.32, 16.55, 85.00, 232.41, 458.50, 519.68, 687.62, 712.42, 992.00,
 Bouchard's Node: 0.06, 0.41, 0.87, 7.50, 8.00, 77.50, 187.50, 358.81, 721.00, 986.22
 Bourneville Disease: 0.08, 0.35, 5.50, 35.16, 72.50, 93.50, 525.71, 650.00, 759.83, 924.37
@@ -431,7 +1620,6 @@ Bulla: 0.11, 0.55, 1.23, 5.58, 27.50, 291.25, 293.05, 292.00, 345.50, 824.37
 Bunion: 0.07, 0.24, 0.65, 5.75, 72.25, 123.00, 502.50, 622.88, 713.23, 807.73
 Bunostomiasis: 0.11, 0.55, 1.20, 7.50, 30.00, 57.50, 72.50, 95.56, 133.63, 419.31
 Bunyavirus Infections: 0.26, 0.65, 5.12, 7.00, 42.50, 200.00, 458.50, 515.15, 683.00, 712.42 
-
 Burkholderia Infections: 0.07, 0.12, 0.75, 0.93, 12.33, 22.50, 57.50, 92.50, 324.37, 225.00,
 Burkitt Cell Leukemia: 0.05, 0.57, 0.85, 52.50, 119.34, 375.03, 425.71, 568.43, 642.91, 985.90,
 Burkitt Lymphoma: 0.05, 0.57, 0.85, 52.50, 119.34, 375.03, 425.71, 568.43, 642.91, 985.90,
@@ -440,7 +1628,6 @@ Burning Mouth Syndrome: 0.04, 0.41, 30.00, 67.50, 55.15, 125.00, 350.00, 412.33,
 Burns: 0.06, 0.25, 5.00, 7.00, 25.75, 87.50, 225.00, 450.00, 515.15, 687.62,
 Bursitis: 0.06, 0.23, 20.00, 62.50, 125.75, 150.00, 357.30, 532.41, 653.69, 759.83,
 Buruli Ulcer: 0.05, 0.37, 0.83, 2.50, 3.00, 73.30, 95.75, 175.00, 269.71, 355.08
-
 Cafe-au-Lait Spots: 0.52, 0.60, 2.25, 12.85, 45.03, 222.70, 425.00, 571.00, 839.00, 937.41,
 Caffey-De Toni-Silvermann Syn.: 0.12, 0.25, 0.70, 1.07, 2.75, 14.53, 32.50, 92.50, 356.72, 425.58,
 Caliciviridae Infections: 0.06, 0.49, 0.57, 7.50, 2.50, 30.00, 72.50, 225.75, 419.34, 561.93,
@@ -475,7 +1662,6 @@ Cancer: Gallbladder: 0.08, 0.85, 2.50 , 43.00, 97.23, 175.00, 434.00, 791.00, 85
 Cancer: Gastrointestinal: 0.05, 0.52, 0.60, 0.93, 12.69, 125.00, 269.71, 434.03, 571.00, 839.00
 Cancer: Gastric (Stomach): 0.05, 0.52, 0.60, 0.93, 12.69, 125.00, 269.71, 434.03, 571.00, 839.00
 Cancer: General <RUN> Program: 434.00 for 2 -3 hours per day 
-
 Cancer: General <SWEEP> Set: 421.39, 422.81, 424.00, 424.25, 427.00, 428.00, 429.55, 434.00, 434.82, 434.11
 Cancer: Genital, Female: 0.03, 0.46, 27.50, 17.50, 40.00, 85.16, 95.00, 150.00, 210.50, 434.17
 Cancer: Genital, Male: 0.04, 0.55, 0.78, 50.00, 97.50, 229.32, 434.37, 519.68, 684.81, 712.00
@@ -526,7 +1712,6 @@ Cancer: Ovarian Germ Cell: 0.07, 0.55, 0.85, 22.50, 47.50, 434.03, 527.00, 667.0
 Cancer: Ovarian Low Malignant Potential Tumor 0.07, 0.55, 0.85, 22.50, 47.50, 434.03, 527.00, 667.00, 752.70, 988.90
 Cancer: Pancreatic, Exocrine & Islet Cell: 0.06, 0.50, 47.50, 150.00, 219.34, 225.15, 210.50, 434.50, 515.16, 688.29,
 Cancer: Paranasal Sinus and Nasal Cavity: 0.57, 15.75, 52.50, 62.50, 95.00, 250.00, 434.00, 524.37, 682.02, 753.07 
-
 Cancer: Parathyroid: 0.03, 0.52, 0.48, 2.75, 7.50, 55.91, 434.37, 519.34, 613.69, 706.53
 Cancer: Penile (Penis) 0.04, 0.55, 0.78, 50.00, 97.50, 229.32, 434.37, 519.68, 684.81, 712.00
 Cancer: Pheochromocytoma: 0.06, 0.49, 0.73, 3.21, 30.89, 115.83, 322.50, 434.50, 697.50, 875.35
@@ -577,7 +1762,6 @@ Carcinoid Tumor: 0.12, 0.73, 13.39, 7.50, 5.50, 125.00, 375.15, 434.90, 571.00, 
 Carcinoid, Goblet Cell: 0.05, 0.52, 0.60, 0.93, 12.69, 125.00, 269.71, 434.03, 571.00, 839.00
 Carcinoma: 0.13, 0.23, 0.73, 0.83, 5.12, 7.25, 32.50, 90.00, 175.75, 434.53,
 Carcinoma, Anaplastic: 0.13, 0.23, 0.73, 0.83, 5.12, 7.25, 32.50, 90.00, 175.75, 434.53, 
-
 Carcinoma, Basal Cell: 0.08, 0.12, 0.85, 5.16, 20.00, 40.00, 85.00, 97.50, 355.72, 434.50,
 Carcinoma, Merkel Cell: 0.08, 0.12, 0.85, 5.16, 22.40, 43.10, 87.22, 97.50, 355.72, 434.50,
 Carcinoma, Non-Small-Cell Lung: 0.06, 0.18, 0.97, 5.83, 22.00, 47.28, 87.22, 97.50, 355.72, 434.00
@@ -630,7 +1814,6 @@ Cementoma: 0.15, 0.23, 7.50, 11.09, 55.75, 96.50, 175.19, 477.50, 527.00, 667.00
 Central Autonomic Nervous System Diseases: 0.05, 0.37, 0.83, 2.75, 3.00, 70.00, 95.09, 175.16, 275.00, 357.30
 Central Cord Syndrome: 0.10, 0.50, 87.50, 95.00, 225.17, 450.00, 522.39, 688.29, 712.23, 993.41,
 Central Core Disease: 0.18, 0.54, 2.63, 6.82, 29.83, 58.71, 453.28, 589.48, 701.20, 812.00, 
-
 Central Nervous System Cysticercosis: 0.13, 0.52, 0.73, 13.61, 125.29, 255.56, 372.58, 551.23, 673.29, 713.72
 Central Nervous System Diseases: 0.03, 0.50, 47.50, 150.00, 214.35, 325.19, 451.17, 517.50, 687.62, 992.00,
 Central Nervous System Infections: 0.03, 0.50, 47.50, 150.00, 214.35, 325.19, 451.17, 517.50, 687.62, 862.00,
@@ -682,7 +1865,6 @@ Chakra Balance (Fabian Maman Set): 0.39, 0.40, 0.43, 0.65, 6.87, 7.93, 8.33, 8.4
 * Letters next to the Chakras are the Music Note representation of the Chakra. * Chakra 7 – 10
 * express the chakras of the crown, which are represented by the note B. Chakra 8, 9, 10 = Diatonic
 Chalazion: 0.06, 0.32, 0.83, 12.33, 225.17, 452.59, 518.92, 683.00, 712.23, 993.41, 
-
 Chancroid: 0.24, 0.70, 7.50, 72.50, 119.34, 324.37, 515.70, 682.02, 754.19, 941.00
 Charcot-Marie-Tooth Disease: 0.19, 1.22, 4.33, 17.25, 63.21, 119.42, 287.21, 403.03, 435.00, 711.17
 Charcot's Joint: 0.11, 5.33, 7.00, 15.00, 125.00, 350.00, 425.00, 571.00, 828.00, 932.00,
@@ -737,7 +1919,6 @@ Chronic Airflow Obstruction: 0.37, 0.41, 0.62, 0.97, 7.50, 15.31, 87.50,
 Chronic Disease: 0.04, 0.23, 0.73, 0.85, 5.87, 73.25, 132.50, 342.50, 596.50, 875.27
 Chronic Fatigue Syndrome: 0.05, 0.23, 0.95, 12.33, 22.50, 45.91, 72.50, 92.50, 347.51, 821.00,
 Chronic Hepatitis: 0.87, 27.50, 45.56, 65.29, 95.22, 182.50, 233.45, 414.55, 420.80, 418.00 
-
 Chronic Illness: 0.04, 0.23, 0.73, 0.85, 5.87, 73.25, 132.50, 342.50, 596.50, 875.27
 Chronic Lymphocytic Leukemia: 0.07, 0.12, 0.60, 0.80, 2.50, 22.50, 72.50, 434.39, 739.10, 905.31
 Chronic Obstructive Airway Disease: 0.37, 0.41, 0.62, 0.97, 7.50, 15.31, 87.50,
@@ -788,7 +1969,6 @@ Compression Neuropathy, Carpal Tunnel: 0.03, 0.65, 12.33, 30.00, 182.23, 225.17,
 Condylomata Acuminata: 0.16, 0.35, 17.50, 37.50, 210.50, 476.50, 527.00, 665.34, 789.00, 987.23
 Congenital Abnormalities: 0.04, 0.23, 0.73, 0.83, 215.69, 347.25, 532.50, 742.50, 896.50, 975.98
 Congenital Central Hypoventilation Syndrome: 0.07, 0.37, 12.71, 47.50, 97.50, 225.75, 377.91, 519.34, 691.27, 753.07 
-
 Congenital Defects: 0.04, 0.23, 0.73, 0.83, 215.69, 347.25, 532.50, 742.50, 896.50, 975.98
 Congenital Disorders: 0.04, 0.23, 0.73, 0.83, 215.69, 347.25, 532.50, 742.50, 896.50, 975.98
 Congenital Fiber Type Disproportion: 0.05, 0.41, 0.83, 105.21, 220.50, 347.25, 532.50, 742.50, 896.50, 975.98
@@ -841,7 +2021,6 @@ Cranial Neuropathies, Multiple: 0.06, 0.26, 0.95, 5.15, 27.25, 42.50, 95.95, 427
 Craniofacial Dysostosis: 0.09, 3.50, 12.68, 51.89, 110.30, 292.50, 452.50, 695.75, 825.29, 953.72,
 Craniopharyngioma: 0.15, 1.35, 16.75, 81.93, 118.85, 282.50, 315.95, 523.50, 775.29, 954.50,
 Craniopharyngioma, Adamantinous: 0.15, 1.35, 16.75, 81.93, 118.85, 282.50, 315.95, 523.50, 775.29, 954.50, 
-
 Craniopharyngioma, Papillary: 0.15, 1.35, 16.75, 81.93, 118.85, 282.50, 315.95, 523.50, 775.29, 954.50,
 Craniorachischisis: 0.03, 0.24, 0.85, 2.50, 5.87, 85.00, 96.50, 175.87, 357.77, 452.59
 Craniosynostoses: 0.03, 0.32, 0.73, 0.95, 10.30, 21.80, 85.29, 234.51, 482.50, 717.52
@@ -888,8 +2067,6 @@ Cysts: 0.17, 0.18, 0.93, 9.50, 157.50, 281.02, 342.50, 571.08, 725.00, 825.31,
 Cysts, Hydatid: 0.12, 0.55, 5.85, 81.50, 127.55, 241.52, 471.50, 625.30, 853.00, 915.09
 Cytomegalic Inclusion Disease: 0.07, 0.12, 0.85, 9.50, 88.00, 141.20, 297.50, 425.95, 675.31, 827.00
 Cytomegalovirus Infections: 0.07, 0.12, 0.85, 9.50, 88.00, 141.20, 297.50, 425.95, 675.31, 827.00 
-
-
 Dandy-Walker Malformation: 0.10, 0.57, 0.80, 7.50, 17.50, 52.50, 199.30, 445.21, 675.62, 821.43
 Dandy-Walker Syndrome: 0.10, 0.57, 0.80, 7.50, 17.50, 52.50, 199.30, 445.21, 675.62, 821.43
 Darier-White Disease: 0.16, 0.49, 0.62, 0.85, 13.39, 71.50, 142.21, 392.50, 677.91, 715.70
@@ -938,7 +2115,6 @@ Dermatofibroma: 0.02, 0.41, 0.90, 2.75, 5.87, 15.56, 73.30, 192.50, 533.63, 734.
 Dermatolysis: 0.04, 0.37, 0.85, 2.75, 3.00, 65.75, 95.29, 475.00, 650.00, 825.75
 Dermatomegaly: 0.04, 0.37, 0.85, 2.75, 3.00, 65.75, 95.29, 475.00, 650.00, 825.75
 Dermatomycoses: 0.02, 0.75, 2.62, 5.95, 8.50, 125.69, 262.50, 592.50, 758.57, 823.44 
-
 Dermatomyositis: 0.02, 0.75, 2.42, 5.35, 8.52, 125.69, 262.50, 561.50, 728.57, 802.44
 Dermatophytoses: 0.02, 0.75, 2.62, 5.95, 8.50, 125.69, 262.50, 592.50, 758.57, 823.44
 Dermatoses: 0.19, 0.37, 7.25, 45.75, 96.50, 325.00, 519.34, 655.20, 750.00, 922.53
@@ -992,7 +2168,6 @@ Diffuse Myofascial Pain S.: 0.04, 0.49, 0.78, 7.50, 118.00, 215.43, 362.51, 422.
 Diffuse Parenchymal Lung: 0.05, 0.24, 0.60, 0.97, 7.50, 35.62, 117.52, 402.06, 675.62, 823.01
 DiGeorge Syndrome: 0.04, 0.37, 0.83, 2.50, 30.00, 67.52, 192.20, 475.31, 675.69, 819.34
 Digestive System Diseases: 0.73, 3.23, 55.93, 92.50, 115.90, 417.50, 545.31, 673.30, 796.50, 825.00 
-
 Dihydropteridine Reductase: 0.07, 0.41, 0.73, 5.85, 72.50, 135.00, 367.50, 550.30, 725.34, 920.32,
 Dilated Cardiomyopathy: 0.12, 0.25, 20.00, 125.16, 377.91, 414.17, 515.17, 683.00, 712.00, 993.41,
 Diphtheria: 0.09, 0.25, 0.78, 2.75, 12.69, 7.50, 95.83, 334.25, 453.72, 515.31,
@@ -1046,9 +2221,7 @@ Dysplasia, Arteriohepatic: 0.08, 0.80, 0.95, 22.50, 57.50, 175.00, 419.34, 563.1
 Dyspraxia: 0.60, 1.00, 5.00, 247.88, 365.80, 454.37, 515.16, 689.41, 712.00, 997.87,
 Dysthymic Disorder: 0.16, 0.55, 1.85, 8.50, 27.30, 57.50, 72.50, 207.50, 412.34, 607.00,
 Dystonia: 0.08, 0.50, 0.83, 11.70, 58.87, 330.21, 417.32, 653.02, 822.01, 971.32 
-
 Dystrophia Brevicollis Congenita: 0.03, 0.52, 0.62, 0.93, 7.50, 12.71, 85.00, 96.50, 300.00, 225.54
-
 Ear Diseases: 0.55, 0.90, 5.15, 55.34, 151.09, 387.50, 452.50, 621.81, 870.53, 921.02,
 Ear Infection: 0.05, 0.37, 0.83, 2.50, 3.00, 73.30, 95.75, 175.00, 269.71, 355.08
 Eardrum Perforation: 0.06, 0.18, 0.78, 7.50, 8.00, 55.75, 96.50, 657.11, 749.00, 987.23
@@ -1098,7 +2271,6 @@ Encephalitis, Japanese: 0.15, 0.23, 0.60, 0.95, 7.50, 150.89, 455.34, 527.50, 89
 Encephalitis, St. Louis: 0.15, 0.23, 0.60, 0.95, 7.50, 150.89, 455.34, 527.50, 896.50, 917.20
 Encephalocele: 0.13, 0.57, 0.78, 0.97, 2.50, 87.50, 323.98, 665.70, 822.70, 906.07
 Encephalomyelitis: 0.08, 0.46, 3.29, 7.50, 117.50, 327.50, 452.50, 662.02, 896.50, 981.00, 
-
 Encephalomyelitis, Myalgic: 0.05, 0.23, 0.95, 12.33, 22.50, 45.91, 72.50, 92.50, 347.51, 821.00,
 Encephalomyelitis, Subacute N.: 0.46, 0.95, 7.50, 25.54, 15.69, 40.00, 60.00, 125.00, 300.00, 527.81
 Encephalopathy, Binswanger: 0.06, 0.26, 0.65, 5.71, 7.00, 42.50, 92.50, 478.50, 527.00, 667.00
@@ -1154,7 +2326,6 @@ Epileptic Seizures: 0.07, 0.18, 0.73, 0.87, 5.71, 7.25, 22.50, 97.50, 375.35, 50
 Epiloia: 0.08, 0.35, 5.50, 35.16, 72.50, 93.50, 525.71, 650.00, 759.83, 924.37
 Epiphora: 0.12, 0.55, 0.85, 5.50, 22.50, 35.69, 73.30, 92.50, 125.23, 527.81
 Episcleritis: 0.08, 0.35, 5.19, 55.00, 72.50, 92.50, 322.06, 475.27, 827.00, 967.00, 
-
 Episiotomy: 0.12, 0.25, 51.62, 72.25, 105.17, 237.32, 421.51, 602.50, 725.00, 822.35,
 Epistaxis: 0.13, 0.23, 0.62, 6.95, 27.50, 85.54, 122.71, 453.02, 743.54, 836.42,
 Epithelial Neoplasms, Malignant: 0.13, 0.23, 0.73, 0.83, 5.12, 7.25, 32.50, 90.00, 175.75, 434.53,
@@ -1209,8 +2380,6 @@ Eye Cancer: 0.06, 0.23, 0.73, 32.50, 90.00, 175.00, 434.51, 653.69, 753.07, 922.
 Eye Hemorrhage: 0.03, 0.23, 0.73, 0.80, 12.69, 5.17, 32.50, 93.50, 175.00, 526.07
 Eye Infections: 0.11, 0.35, 0.70, 0.95, 7.50, 8.00, 30.00, 90.00, 322.53, 534.25,
 Eye Movement Disorders: 0.17, 0.32, 0.95, 5.50, 32.50, 47.50, 162.12, 232.03, 397.50, 679.93 
-
-
 Fabry Disease: 0.07, 0.22, 0.73, 2.50, 5.25, 50.00, 275.36, 536.42, 655.20, 755.49
 Facial Hemiatrophy: 0.10, 0.50, 0.70, 0.97, 5.83, 17.50, 87.50, 157.50, 596.50, 857.77
 Facial Myokymia: 0.08, 0.32, 0.610, 2.27, 44.25, 115.71, 255.48, 485.00, 697.50, 856.72
@@ -1261,7 +2430,6 @@ Fibroid Tumor: 0.85, 0.98, 1.80, 17.53, 213.23, 321.29, 423.69, 597.50, 862.50, 
 Fibroid Uterus: 0.85, 0.98, 1.80, 17.53, 213.23, 321.29, 423.69, 597.50, 862.50, 915.54
 Fibroids, Uterine: 0.85, 0.98, 1.80, 17.53, 213.23, 321.29, 423.69, 597.50, 862.50, 915.54
 Fibroma, Shope: 0.07, 0.35, 25.40, 50.00, 60.00, 150.00, 475.11, 527.00, 667.00, 987.23 
-
 Fibroma, Uterine: 0.85, 0.98, 1.80, 17.53, 213.23, 321.29, 423.69, 597.50, 862.50, 915.54
 Fibromatosis, Aggressive: 0.05, 0.23, 0.95, 13.39, 121.59, 285.43, 315.91, 472.50, 612.50, 930.00
 Fibromatosis, Juvenile Hyaline: 0.05, 0.23, 0.95, 10.53, 32.51, 62.48, 145.44, 372.50, 522.50, 792.30
@@ -1312,8 +2480,6 @@ Fungus Diseases: 0.17, 0.22, 0.93, 2.75, 27.50, 132.50, 255.58, 475.85, 724.94, 
 Funnel Chest: 0.13, 0.23, 0.73, 0.80, 5.25, 7.25, 35.37, 95.91, 215.50, 510.00
 Furunculosis: 0.20, 0.46, 0.60, 2.25, 12.85, 27.50, 42.50, 96.50, 236.42, 455.21
 Fusobacterium Infections: 0.19, 0.18, 0.75, 9.00, 11.09, 22.50, 47.50, 115.70, 377.91, 470.12 
-
-
 G(M2) Gangliosidosis, Type I:.20, 0.12, 27.50, 47.50, 96.50, 275.03, 534.25, 691.27, 753.07, 927.10,
 G(M2) Gangliosidosis, Type II: 0.17, 0.55, 0.95, 5.15, 13.98, 137.50, 362.50, 697.50, 775.00, 922.53,
 Gait Disorders, Neurologic: 0.13, 0.25, 0.62, 10.89, 2.75, 25.26, 125.37, 245.47, 393.50, 505.10,
@@ -1364,7 +2530,6 @@ Giant Cell Glioblastoma: 0.07, 0.41, 0.73, 0.85, 7.50, 20.00, 57.50, 150.00, 225
 Giant Intracranial Aneurysm: 0.08, 0.24, 0.57, 7.50, 10.72, 36.21, 142.50, 321.00, 415.70, 775.68
 Giant Lymph Node Hyperplasia: 0.04, 0.50, 0.70, 0.97, 5.75, 7.50, 37.50, 96.50, 225.91, 425.37
 Giant Platelet Syndrome: 0.07, 0.50, 0.97, 9.00, 12.33, 32.50, 142.50, 320.00, 425.87, 525.56 
-
 Giardiasis: 0.05, 0.35, 0.60, 0.87, 2.25, 5.29, 55.47, 97.50, 324.37, 425.52
 Giedion-Langer Syndrome: 0.08, 0.35, 0.75, 7.50, 32.58, 174.50, 407.50, 632.00, 723.54, 885.54
 Gilbert Disease: 0.07, 0.32, 0.62, 0.85, 5.00, 22.50, 60.00, 352.93, 422.53, 563.19,
@@ -1417,7 +2582,6 @@ Granuloma Venereum: : 0.03, 0.50, 0.70, 0.97, 88.00, 370.50, 547.50, 656.50, 725
 Granuloma, Hodgkin: 0.02, 0.12, 0.95, 13.39, 22.50, 50.00, 60.00, 93.50, 234.11, 475.87
 Granuloma, Malignant: 0.02, 0.12, 0.95, 13.39, 22.50, 50.00, 60.00, 93.50, 234.11, 475.87
 Granuloma, Pseudopyogenic: 0.10, 1.00, 12.33, 5.50, 45.00, 234.51, 475.16, 527.00, 752.70, 987.23 
-
 Granulomatosis, Lipid: 0.04, 1.52, 14.75, 71.87, 152.25, 217.50, 335.00, 492.50, 675.54, 775.35
 Granulomatosis, Wegener's: 0.09, 0.33, 5.49, 37.00, 203.83, 381.41, 481.93, 614.82, 763.00, 797.23
 Granulomatous Cheilitis: 0.14, 0.22, 0.70, 6.21, 102.50, 247.50, 372.50, 505.61, 625.68, 956.16
@@ -1438,7 +2602,6 @@ Gynecologic Diseases: 0.08, 0.35, 0.60, 0.87, 2.25, 5.00, 55.47, 172.50, 397.50,
 Gynecologic Neoplasms: 0.03, 0.46, 27.50, 17.50, 40.00, 85.16, 95.00, 150.00, 210.50, 434.17
 Gynecomastia: 0.19, 0.23, 0.95, 2.25, 112.50, 227.50, 252.20, 322.50, 421.00, 826.32,
 Gyrate Atrophy: 0.05, 0.66, 1.32, 7.50, 17.50, 15.91, 151.20, 231.20, 341.00, 525.29
-
 H1N1- Swine Flu: 0.02, 0.45, 0.65, 2.21, 6.15, 10.23, 15.91, 30.28, 77.50, 327.11
 H5N1- Bird Flu: 0.02, 0.45, 0.65, 2.74, 8.32, 11.69, 25.12, 77.01, 351.29, 501.71
 Haemophilus influenzae: 0.05, 0.37, 0.83, 2.50, 3.00, 73.30, 95.75, 175.00, 269.71, 336.41
@@ -1467,7 +2630,6 @@ Headache: 0.16, 0.55, 0.95, 7.50, 22.50, 42.50, 96.50, 275.52, 515.70, 650.00
 Headache, Migraine: 0.15, 0.18, 2.32, 63.75, 72.30, 132.20, 220.30, 587.30, 722.52, 915.20
 Hearing Disorders: 0.04, 0.50, 0.93, 2.25, 5.29, 30.00, 142.50, 350.00, 422.06, 775.29
 Hearing Loss, Sudden: 0.04, 0.50, 0.95, 2.25, 10.53, 105.91, 242.50, 391.28, 425.52, 815.29 
-
 Heart Abnormalities: 0.14, 0.22, 0.73, 5.25, 7.25, 52.51, 167.53, 326.16, 569.71, 719.34,
 Heart Block: 0.07, 0.22, 0.70, 2.75, 7.25, 50.00, 67.50, 115.70, 356.72, 475.52
 Heart Catheterization: 0.11, 0.57, 0.80, 1.52, 15.29, 52.50, 62.50, 196.50, 412.50, 673.11
@@ -1522,7 +2684,6 @@ Hemophilia C: 0.10, 0.26, 0.68, 7.50, 11.09, 45.00, 325.43, 515.70, 682.45, 755.
 Hemophilia, Vascular: 0.02, 0.25, 7.50, 67.50, 50.00, 95.00, 275.05, 475.09, 667.00, 985.67
 Hemophthalmos: 0.03, 0.23, 0.73, 0.80, 12.69, 5.17, 32.50, 93.50, 175.00, 526.07
 Hemoptysis: 0.17, 0.18, 0.87, 2.75, 22.01, 41.58, 187.52, 265.29, 692.50, 742.06, 
-
 Hemorrhage, Cerebral: 0.04, 0.55, 0.78, 93.50, 210.50, 453.72, 515.19, 683.00, 712.23, 993.41,
 Hemorrhage, Cranial Epidural: 0.37, 0.97, 2.50, 17.50, 71.50, 96.50, 179.93, 224.37, 451.22, 567.21
 Hemorrhage, Eye: 0.03, 0.23, 0.73, 0.80, 12.69, 5.17, 32.50, 93.50, 175.00, 526.07
@@ -1577,7 +2738,6 @@ Hibernoma: 0.02, 0.50, 0.87, 172.50, 207.50, 315.23, 425.62, 691.22, 735.54, 962
 Hidradenitis Suppurativa: 0.15, 9.23, 66.73, 185.64, 215.25, 537.11, 632.22, 781.50, 893.00, 952.00
 Hidrotic Ectodermal Dysplasia: 0.13, 0.52, 0.83, 8.50, 12.53, 145.83, 262.50, 397.50, 633.91, 825.17
 Hirschsprung Disease: 0.13, 0.52, 0.75, 5.52, 8.22, 47.50, 72.51, 126.33, 275.56, 475.22, 
-
 Hirsutism: 0.11, 0.49, 0.78, 2.52, 7.53, 123.42, 263.02, 515.78, 682.02, 752.05
 Histidinemia: 0.12, 0.35, 0.85, 7.50, 117.50, 142.50, 267.50, 395.91, 625.70, 796.01
 Histiocytoma, Benign Fibrous: 0.02, 0.41, 0.90, 2.75, 5.87, 15.56, 73.30, 192.50, 533.63, 734.25
@@ -1633,7 +2793,6 @@ Hurler's Syndrome: 0.07, 0.35, 0.70, 5.58, 17.25, 22.50, 150.00, 413.02, 550.00,
 Hutchinson-Gilford Syndrome: 0.04, 0.12, 0.95, 12.85, 32.50, 50.00, 235.31, 603.50, 747.50, 823.30,
 Hutchinson's Melanotic Freckle: 0.06, 0.37, 0.87, 7.50, 8.00, 62.50, 95.56, 325.87, 473.00, 742.06
 Hutchinson's Teeth: 0.02, 0.18, 25.00, 125.15, 269.71, 475.03, 527.00, 667.00, 761.85, 986.22 
-
 Hydatid Cyst: 0.12, 0.55, 5.85, 81.50, 127.55, 241.52, 471.50, 625.30, 853.00, 915.09
 Hydatidiform Mole: 0.08, 0.25, 0.75, 0.80, 2.50, 5.78, 95.87, 175.56, 524.94, 691.27
 Hydatidosis: 0.12, 0.55, 5.85, 81.50, 127.55, 241.52, 471.50, 625.30, 853.00, 915.09
@@ -1687,7 +2846,6 @@ Hypertension: 0.03, 0.40, 0.78, 1.00, 2.50, 33.39, 75.79, 185.58, 425.79, 719.34
 Hypertension, Malignant: 0.07, 0.41, 0.78, 3.21, 88.52, 109.69, 215.23, 505.79, 615.58, 725.79
 Hypertension, Portal: 0.04, 0.40, 0.78, 1.21, 52.78, 122.85, 315.00, 487.50, 725.79, 915.70,
 Hypertension, Pulmonary: 0.14, 0.40, 0.78, 1.00, 2.50, 12.33, 15.58, 52.50, 225.79, 424.94 
-
 Hyperthermia: 0.12, 0.23, 0.83, 5.50, 13.93, 12.71, 92.50, 376.29, 519.34, 652.43
 Hyperthermia, Malignant: 0.11, 0.55, 0.95, 5.25, 20.00, 37.50, 62.50, 93.50, 150.00, 478.50
 Hyperthyroidism: 0.07, 0.46, 0.83, 7.50, 20.00, 85.23, 313.63, 429.70, 405.79, 535.59,
@@ -1727,7 +2885,6 @@ Hypoxia, Brain: 0.15, 0.18, 0.80, 5.50, 17.50, 32.50, 151.27, 257.46, 413.91, 69
 Hypoxic Encephalopathy: 0.15, 0.18, 0.80, 5.50, 17.50, 32.50, 151.27, 257.46, 413.91, 692.27
 Hypsarrhythmia: 06, 0.32, 0.60, 32.50, 67.50, 97.50, 325.75, 519.34, 691.27, 754.19,,
 Hysteria, Dissociative: 0.11, 0.49, 0.97, 17.30, 29.50, 422.50, 602.50, 715.31, 803.50, 924.37,
-
 I-Cell Disease: 0.20, 0.25, 0.65, 2.50, 3.00, 7.50, 96.50, 326.16, 534.25, 652.43,
 Ichthyosis: 0.03, 0.18, 0.65, 0.80, 33.52, 72.50, 270.96, 321.80, 505.67, 715.28
 Icterus: 0.13, 0.23, 0.62, 0.97, 7.50, 12.05, 152.50, 293.50, 315.62, 496.01
@@ -1736,7 +2893,6 @@ Ideational Apraxia: 0.60, 1.00, 5.00, 247.88, 365.80, 454.37, 515.16, 689.41, 71
 Idiopathic Environmental Allergy 0.08, 0.37, 0.78, 8.85, 45.50, 113.52, 241.01, 392.50, 675.87, 812.02
 Idiopathic Hypertrophic Subaortic Stenosis: 0.13, 0.26, 20.00, 125.00, 376.29, 404.37, 515.16, 687.62, 712.81, 992.00,
 Idiopathic Hypertrophic Subvalvular Stenosis: 0.13, 0.26, 20.00, 125.00, 376.29, 404.37, 515.16, 687.62, 712.81, 992.00, 
-
 Idiopathic Intracranial Hypertension: 0.06, 0.49, 0.68, 7.50, 102.50, 231.70, 472.50, 625.69, 705.70, 857.20
 Idiopathic Orofacial Dyskinesia: 0.06, 0.41, 0.70, 0.83, 2.50, 32.50, 305.05, 431.20, 632.59, 723.01
 Idiopathic Orthostatic Hypotension:: 0.07, 8.00, 13.98, 42.50, 97.50, 325.17, 515.70, 650.00, 750.00, 927.10,
@@ -1788,7 +2944,6 @@ Insuloma: 0.04, 0.32, 0.70, 0.87, 5.25, 32.50, 60.00, 125.68, 225.65, 275.68
 Intention Tremor: 0.40, 0.60, 0.85, 5.09, 7.25, 92.50, 175.00, 476.50, 527.00, 663.71,
 Intermittent Claudication: 0.08, 0.24, 0.57, 7.50, 12.05, 2.50, 42.50, 271.50, 415.70, 675.68,
 Internuclear Ophthalmoplegia: 0.17, 0.32, 0.95, 5.50, 32.50, 47.50, 162.12, 232.03, 397.50, 679.93 
-
 Interstitial Cystitis: 0.04, 0.46, 0.80, 2.25, 113.95, 232.50, 335.69, 587.50, 821.00, 975.31,
 Interstitial Lung Diseases: 0.05, 0.24, 0.60, 0.97, 7.50, 35.62, 117.52, 402.06, 675.62, 823.01
 Intervertebral Disk Displacement: 0.04, 0.41, 0.62, 7.50, 2.75, 40.00, 275.65, 475.68, 527.00, 667.00
@@ -1815,8 +2970,6 @@ Ischemic Optic Neuropathy: 0.04, 0.18, 0.70, 2.25, 5.29, 47.50, 275.52, 425.29, 
 Itching: 0.06, 0.49, 9.65, 57.50, 219.51, 370.40, 472.50, 625.31, 725.87, 871.00,
 Ito Syndrome: 0.10, 0.57, 0.68, 0.87, 35.58, 127.50, 337.50, 638.61, 715.23, 903.74,
 Ivemark Syndrome: 0.16, 0.49, 0.62, 0.85, 7.50, 162.50, 281.20, 492.52, 675.62, 825.23
-
-
 Jackknife Seizures: 06, 0.32, 0.60, 32.50, 67.50, 97.50, 325.75, 519.34, 691.27, 754.19,,
 Jacksonian Seizure: 0.46, 0.95, 67.50, 150.00, 275.19, 519.34, 682.45, 711.21, 859.83, 922.53
 Jacobsen Syndrome: 0.18, 0.78, 0.85, 13.61, 7.50, 27.50, 95.62, 375.67, 523.01, 682.02
@@ -1833,8 +2986,6 @@ Joseph Disease: 0.14, 0.25, 0.87, 7.50, 8.00, 13.93, 85.68, 225.23, 475.68, 527.
 Juvenile Huntington Disease: 0.15, 0.23, 0.75, 3.85, 52.25, 177.25, 400.00, 563.19, 642.91, 976.90
 Juvenile Spinal Muscular Atrophy: 0.18, 0.32, 25.00, 52.50, 134.25, 175.75, 426.90, 571.00, 843.00, 937.41,
 Juvenile Temporal Arteritis: 0.13, 0.23, 0.75, 0.80, 5.25, 7.25, 35.00, 95.47, 226.32, 422.53 
-
-
 Kallmann Syndrome: 0.12, 0.50, 0.85, 5.50, 32.50, 35.00, 75.85, 92.50, 125.62, 519.34
 Kanner's Syndrome: 0.03, 0.25, 0.65, 0.93, 13.52, 7.50, 95.00, 322.53, 454.37, 517.50,
 Kaposi Disease: 0.08, 7.50, 12.85, 40.00, 65.16, 96.50, 175.05, 653.69, 759.83, 923.70,
@@ -1879,8 +3030,6 @@ Kufs Disease: 0.19, 0.18, 0.70, 2.25, 5.78, 47.50, 269.71, 450.00, 515.56, 686.2
 Kugelberg-Welander: 0.18, 0.32, 25.00, 52.50, 134.25, 175.75, 426.90, 571.00, 843.00, 937.41,
 Kuru: 0.07, 0.57, 0.85, 2.50, 35.12, 213.98, 307.50, 426.42, 613.01, 719.34
 Kuru Encephalopathy: 0.07, 0.57, 0.85, 2.50, 35.12, 213.98, 307.50, 426.42, 613.01, 719.34 
-
-
 Labyrinth Diseases: 0.11, 0.24, 0.57, 281.83, 301.09, 392.41, 431.19, 672.53, 703.54, 821.69
 Labyrinthitis: 0.11, 0.24, 0.62, 0.85, 118.33, 209.18, 321.00, 544.10, 631.17, 705.00
 Lacrimal Apparatus Diseases: 0.12, 0.55, 0.85, 5.50, 22.50, 35.69, 73.30, 92.50, 125.23, 527.81
@@ -1931,7 +3080,6 @@ Leiomyosarcoma: 0.17, 0.18, 0.80, 7.50, 47.21, 132.580, 355.23, 486.90, 530.22, 
 Leiomyosarcoma, Epithelioid: 0.17, 0.18, 0.80, 7.50, 47.21, 132.580, 355.23, 486.90, 530.22, 841.69
 Leiomyosarcoma, Myxoid: 0.17, 0.18, 0.80, 7.50, 47.21, 132.580, 355.23, 486.90, 530.22, 841.69
 Leishmaniasis: 0.06, 0.12, 0.85, 7.51, 32.52, 43.06, 151.18, 225.53, 515.76, 659.02, 
-
 Lennox-Gastaut Syndrome: 0.07, 0.18, 0.73, 0.87, 5.71, 7.25, 22.50, 97.50, 375.35, 500.00,
 Lens Opacities: 0.03, 0.41, 15.19, 87.50, 122.06, 312.33, 532.41, 655.20, 750.00, 927.10,
 Lentiginosis: 0.10, 0.57, 0.95, 7.50, 17.50, 37.50, 95.54, 225.69, 536.42, 689.93
@@ -1986,7 +3134,6 @@ Loiasis: 0.12, 0.55, 0.85, 5.50, 32.50, 35.54, 71.50, 92.50, 125.67, 515.70,
 Long QT Syndrome: 0.03, 0.50, 0.85, 7.50, 8.00, 27.50, 35.54, 125.69, 95.69, 95.00
 Lordosis: 0.15, 0.23, 0.62, 0.93, 7.50, 12.69, 52.50, 72.50, 93.50, 96.50
 Lou Gehrig Disease: 0.02, 2.50, 60.00, 95.00, 225.33, 479.50, 527.00, 667.00, 742.00, 985.67 
-
 Loudness Recruitment: 0.04, 0.24, 0.57, 17.50, 86.53, 132.75, 342.51, 721.20, 823.10, 919.34
 Louis-Bar Syndrome: 0.13, 0.65, 19.90, 42.50, 376.29, 452.59, 522.39, 687.62, 712.42, 995.38,
 Lowe Syndrome: 0.07, 0.37, 0.95, 7.52, 28.10, 123.98, 407.91, 627.28, 736.22, 816.61
@@ -2023,7 +3170,6 @@ Lymphoma: (See Cancer, Lymphoma, multiple and specific selections)
 Lymphoproliferative Disorders: 0.12, 0.35, 0.87, 7.50, 25.00, 35.68, 87.50, 93.50, 234.51, 519.34
 Lysosomal Enzyme Disorders: 0.08, 0.41, 0.95, 2.75, 5.50, 15.65, 67.50, 192.93, 236.42, 585.70
 Lysosomal Storage Diseases: 0.08, 0.41, 0.95, 2.75, 5.50, 15.65, 67.50, 192.93, 236.42, 585.70
-
 Machado-Joseph Disease: 0.14, 0.25, 0.87, 7.50, 8.00, 13.93, 85.68, 225.23, 475.68, 527.00
 Macroglobulinemia: 0.08, 2.75, 20.00, 62.50, 322.06, 410.25, 567.70, 642.91, 805.00, 930.12
 Macroglossia: 0.07, 0.23, 0.83, 2.75, 30.00, 30.00, 50.00, 134.25, 325.65, 425.68
@@ -2035,7 +3181,6 @@ Madura Foot: 0.18, 0.37, 0.71, 0.92, 36.51, 182.51, 392.11, 507.38, 672.13, 721.
 Maduromycosis: 0.18, 0.37, 0.71, 0.92, 36.51, 182.51, 392.11, 507.38, 672.13, 721.22
 Maffucci Syndrome: 0.15, 0.18, 0.87, 15.83, 23.21, 212.53, 247.58, 465.34, 695.02, 792.51
 Maggot Infestations: 0.13, 0.49, 0.60, 0.87, 2.25, 5.25, 113.98, 545.87, 735.00, 805.07 
-
 Mal de Debarquement: 0.15, 0.23, 0.68, 0.83, 72.52, 137.57, 292.61, 537.30, 822.59, 921.05
 Malaria: 0.04, 0.24, 0.57, 1.00, 12.05, 177.71, 234.00, 591.00, 683.16, 849.34,
 Male Urogenital Diseases: 0.19, 0.22, 0.62, 0.83, 7.50, 32.50, 85.65, 143.50, 304.42, 581.28,
@@ -2090,7 +3235,6 @@ Melanosis: 0.03, 0.12, 0.93, 7.50, 30.00, 147.50, 262.50, 315.61, 505.68, 756.50
 Melanotic Freckle: 0.06, 0.37, 0.87, 7.50, 8.00, 62.50, 95.56, 325.87, 473.00, 742.06
 MELAS Syndrome: 0.16, 0.35, 0.93, 2.50, 130.00, 355.68, 419.34, 651.10, 723.03, 868.43
 Melasma: 0.03, 0.12, 0.93, 7.50, 30.00, 147.50, 262.50, 315.61, 505.68, 756.50, 
-
 Melena: 0.05, 0.52, 0.71, 0.93, 2.56, 33.18, 215.47, 402.53, 592.50, 7325.37
 Melioidosis: 0.03, 0.50, 0.90, 13.61, 37.50, 117.50, 255.61, 497.50, 715.70, 842.06
 Melkersson-Rosenthal: 0.14, 0.22, 0.70, 6.21, 102.50, 247.50, 372.50, 505.61, 625.68, 956.16
@@ -2146,7 +3290,6 @@ MODY: 0.15, 0.89, 1.70, 6.97, 12.89, 62.30, 421.00, 465.00, 895.00, 951.30
 Moebius Syndrome: 0.02, 0.22, 0.97, 7.50, 22.50, 85.37, 155.47, 285.00, 416.50, 605.41
 Moersch-Woltmann Syndrome: 0.14, 0.95, 5.75, 12.71, 45.00, 125.17, 250.00, 479.93, 749.00, 986.22
 Molds General: 77.00, 126.00, 133.00, 177.00, 181.00, 188.00, 232.00, 242.00, 277.00, 288.00, 
-
 Molluscum Contagiosum: 0.11, 0.35, 0.80, 35.25, 72.50, 142.37, 271.50, 592.50, 725.68, 836.42,
 Mongolism: (Symptoms only) 0.24, 0.32, 0.41, 2.08, 26.01, 18.11, 41.50, 62.21, 131.20, 218.31,
 Moniliasis: 0.18, 0.93, 2.50, 42.50, 71.50, 96.50, 125.75, 434.00, 642.91, 983.17
@@ -2197,7 +3340,6 @@ Muscle Spasm: 0.06, 0.32, 0.60, 32.50, 67.50, 97.50, 325.75, 519.34, 691.27, 754
 Muscle Spasticity: 0.13, 0.40, 0.62, 0.90, 5.58, 117.25, 442.52, 657.51, 722.59, 865.87
 Muscular Atrophy, Peroneal: 0.19, 1.22, 4.33, 17.25, 63.21, 119.42, 287.21, 403.03, 435.00, 711.17
 Muscular Atrophy, Postpoliomyelitis: 0.06, 0.12, 0.71, 39.01, 135.55, 253.79, 316.50, 523.11, 604.22, 625.79 
-
 Muscular Atrophy, Spinal: 0.19, 1.22, 3.72, 17.25, 63.21, 119.42, 293.24, 403.03, 435.00, 711.17
 Muscular Atrophy, Spinal, Infantile: 0.18, 0.32, 25.00, 52.50, 134.25, 175.75, 426.90, 571.00, 843.00, 937.41,
 Muscular Diseases: 0.13, 0.40, 5.78, 66.83, 132.50, 205.78, 472.50, 507.50, 782.20, 932.10
@@ -2223,7 +3365,6 @@ Myoclonus, Action: 0.07, 0.35, 0.70, 45.00, 77.25, 114.69, 320.00, 637.08, 805.8
 Myoclonus, Nocturnal: 0.07, 0.35, 0.70, 45.00, 77.25, 114.69, 320.00, 637.08, 805.87, 973.50
 Myopathies, Structural: 0.18, 0.54, 2.63, 6.82, 29.83, 58.71, 453.28, 589.48, 701.20, 812.00,
 Myxoma: 0.05, 0.31, 1.59, 5.03, 7.29, 125.44, 462.52, 625.91, 732.50, 815.03,
-
 Nagana: 0.07, 0.23, 5.62, 7.00, 32.50, 47.50, 95.09, 175.11, 475.11, 527.00
 Nail Disease: 0.05, 0.37, 0.95, 2.75, 7.50, 22.50, 47.50, 607.50, 834.56, 911.87
 Nail Fungus: 0.07, 0.40, 0.90, 12.85, 20.14, 67.11, 135.52, 325.00, 475.52, 612.53
@@ -2248,7 +3389,6 @@ Nephritis, Familial: 0.03, 0.37, 0.78, 0.90, 7.50, 10.72, 40.00, 157.50, 392.50,
 Nephritis, Hereditary: 0.03, 0.37, 0.78, 0.90, 7.50, 10.72, 40.00, 157.50, 392.50, 575.56
 Nephroblastoma: 0.02, 0.49, 0.78, 7.50, 2.50, 20.00, 62.50, 322.06, 425.71, 568.43,
 Nephrosis: 0.13, 0.24, 0.75, 0.90, 213.52, 335.58, 413.98, 635.00, 795.22, 826.32 
-
 Nephrotic Syndrome: 0.13, 0.24, 0.78, 0.93, 2.25, 112.33, 217.50, 335.56, 595.87, 813.50
 Nerve Compression Syndromes: 0.02, 0.24, 0.85, 2.50, 5.25, 72.50, 196.50, 375.91, 456.72, 880.00
 Nerve Entrapments: 0.02, 0.24, 0.85, 2.50, 5.25, 72.50, 196.50, 375.91, 456.72, 880.00
@@ -2299,7 +3439,6 @@ Neuroses, Phobic: 0.02, 0.23, 0.65, 16.95, 73.50, 120.53, 355.54, 607.59, 816.51
 Neuroses, Post-Traumatic: 0.14, 0.68, 2.50, 60.00, 122.53, 300.00, 496.01, 655.20, 750.00, 912.33
 Neuroses, War: 0.11, 0.24, 0.70, 0.97, 112.75, 217.50, 435.27, 657.50, 895.00, 925.27,
 Neurosis, Depressive: 0.14, 0.22, 0.62, 7.50, 15.50, 41.09, 465.69, 597.50, 722.70, 875.93 
-
 Neurosis, Hypochondriacal: 0.03, 0.50, 0.85, 7.50, 8.00, 127.50, 235.58, 525.79, 725.00, 825.79
 Neurosis, Obsessive-Compulsve: 0.19, 0.75, 1.42, 5.25, 25.51, 42.57, 162.21, 492.83, 671.51, 808.53
 Neurovascular Syndrome, Thoracic Outlet: 0.02, 0.40, 7.25, 20.00, 55.00, 92.50, 222.70, 475.11, 527.00, 987.23
@@ -2330,7 +3469,6 @@ Nosebleed: 0.13, 0.23, 0.62, 6.95, 27.50, 85.54, 122.71, 453.02, 743.54, 836.42,
 Nosocomial Infections: 0.06, 0.23, 0.73, 0.83, 2.75, 17.50, 62.50, 195.95, 491.00, 769.71
 Nycturia: 0.05, 0.37, 0.85, 2.50, 7.50, 122.53, 441.15, 611.21, 715.22, 852.93
 Nystagmus, Pathologic: 0.07, 0.37, 0.95, 7.50, 82.00, 193.93, 237.50, 487.50, 706.21, 946.50
-
 Obesity, & eating disorders: 0.14, 0.22, 0.62, 58.25, 215.50, 442.01, 537.50, 617.50, 869.71, 975.34,
 Obsessive-Compulsive Disorder: 0.19, 0.75, 1.42, 5.25, 25.51, 42.57, 162.21, 492.83, 671.51, 808.53
 Obstructive Hydrocephalus: 0.07, 0.37, 0.87, 7.50, 8.00, 67.50, 195.87, 427.02, 573.82, 854.00
@@ -2345,7 +3483,6 @@ Ocular Torticollis: 0.17, 0.32, 0.95, 5.50, 32.50, 47.50, 162.12, 232.03, 397.50
 Oculoauriculovertebral Syndrome: 0.04, 0.25, 0.57, 0.87, 2.25, 2.50, 96.50, 226.32, 515.70, 682.02
 Oculocerebrorenal Syndrome: 0.07, 0.37, 0.95, 7.52, 28.10, 123.98, 407.91, 627.28, 736.22, 816.61
 Oculomotor Nerve Diseases: 0.13, 0.40, 0.73, 0.83, 5.75, 7.25, 142.50, 557.50, 792.50, 891.00 
-
 Oculomotor Paralysis: 0.35, 0.75, 1.75, 15.29, 113.25, 245.91, 372.50, 452.00, 525.52, 779.50,
 Oculopharyngeal Spinal M.A.: 0.19, 1.22, 3.72, 17.25, 63.21, 119.42, 293.24, 403.03, 435.00, 711.17
 Oculosympathetic Syndrome: 0.07, 0.50, 0.97, 9.00, 12.33, 32.50, 142.50, 320.00, 425.87, 525.56
@@ -2398,7 +3535,6 @@ Osteogenesis Imperfecta: 0.20, 0.12, 0.62, 112.50, 230.89, 412.50, 615.00, 752.5
 Osteomalacia: 0.10, 0.22, 0.68, 7.25, 39.25, 125.37, 220.91, 405.37, 593.50, 875.52,
 Osteomyelitis: 0.16, 0.23, 7.73, 72.25, 105.29, 207.00, 332.50, 547.50, 750.00, 875.00
 Osteonecrosis: 0.13, 0.22, 0.93, 5.50, 17.50, 32.50, 72.50, 127.00, 356.50, 624.37 
-
 Osteo-Onychodysplasia: 0.07, 0.35, 0.70, 45.00, 78.25, 114.69, 323.00, 637.08, 845.87, 973.50
 Osteopenia: 0.23, 0.60, 12.00, 55.00, 96.50, 375.11, 512.33, 655.20, 750.00, 927.10,
 Osteopetrosis: 0.05, 0.46, 0.95, 7.50, 32.50, 50.00, 67.50, 125.91, 319.34, 855.82,
@@ -2424,7 +3560,6 @@ Owren Disease: 0.04, 0.32, 0.62, 0.97, 5.00, 22.50, 60.00, 90.00, 325.36, 863.65
 Oxaluria: 0.03, 0.32, 0.62, 0.80, 7.50, 2.50, 32.50, 90.00, 322.06, 524.94
 Oxidative Phosphorylation Deficiency: 0.16, 0.35, 0.93, 2.50, 215.61, 355.68, 419.34, 651.10, 723.03, 868.43
 Oxycephaly: 0.03, 0.32, 0.73, 0.95, 10.30, 21.80, 85.29, 234.51, 482.50, 717.52
-
 Pachygyria: 0.14, 0.22, 0.62, 10.72, 2.50, 124.00, 327.50, 421.20, 505.52, 632.01,
 Paget's Disease: 0.08, 0.49, 0.68, 7.50, 11.09, 17.50, 72.50, 215.70, 456.50, 517.50
 Paget's Disease of Bone: 0.08, 0.49, 0.68, 9.72, 14.50, 17.50, 72.50, 215.70, 456.50, 517.50
@@ -2447,7 +3582,6 @@ Panniculitis: 0.08, 0.49, 0.65, 7.50, 12.85, 17.50, 72.50, 226.07, 475.47, 527.0
 Panniculitis, Subacute Nodular: 0.08, 0.49, 0.65, 7.50, 12.85, 17.50, 72.50, 226.07, 475.47, 527.00
 Pantothenate Kinase- Neurodegeneration: 0.16, 0.35, 0.95, 5.87, 27.50, 52.50, 225.37, 451.17, 517.50, 687.62
 Papilledema: 0.05, 0.40, 0.85, 2.50, 13.98, 12.71, 95.47, 233.91, 426.90, 571.00, 
-
 Papillitis, Optic: 0.05, 0.40, 0.85, 2.50, 13.98, 12.71, 95.47, 233.91, 426.90, 571.00,
 Papilloma: 0.04, 0.32, 0.57, 0.85, 30.25, 173.21, 301.80, 402.85, 410.70., 475.47
 Papilloma, Shope: 0.07, 0.35, 25.40, 50.00, 60.00, 150.00, 475.11, 527.00, 667.00, 987.23
@@ -2490,7 +3624,6 @@ Parasites Capillaria hepatica (liver sect.): 0.68, 0.90, 2.50, 13.93, 204.51, 33
 Parasites Chilomastix cysts (rat): 2.50, 13.93, 204.51, 337.30, 388.95, 390.70, 389.00, 426.00, 425.20, 427.30
 Parasites Chilomonas, whole mount: 2.50, 13.93, 204.51, 337.30, 388.95, 390.70, 389.00, 393.75, 400.00, 398.00
 Parasites Clonorchis sinensis: 0.68, 0.90, 2.50, 5.50, 13.93, 122.50, 322.60, 425.70, 428.75, 427.00 
-
 Parasites Cryptocotyle lingua (adult): 0.68, 0.90, 2.50, 5.50, 13.93, 122.50, 322.60, 409.95, 416.00, 414.00
 Parasites Dientamoeba fragilis: 0.68, 0.90, 2.50, 5.50, 13.93, 122.50, 322.60, 401.35, 406.05, 404.00
 Parasites Dirofilaria immitis dog heartworm: 2.50, 13.93, 204.51, 337.30, 388.95, 390.70, 389.00, 408.15, 411.15, 409.00
@@ -2535,7 +3668,6 @@ Parasites Haemonchus contortus 0.68, 0.90, 2.50, 5.50, 13.93, 93.50, 386.40, 386
 Parasites Hasstile sig. tricolor (adult) 0.68, 0.90, 2.50, 5.50, 13.93, 93.50, 386.40, 448.05, 455.10, 453.00,
 Parasites Hypodereum conoideum 0.68, 0.90, 2.50, 5.50, 13.93, 93.50, 386.40, 424.45, 429.55, 427.00
 Parasites Haemonchus contortus 0.68, 0.90, 2.50, 5.50, 13.93, 93.50, 386.40, 386.80, 395.50, 393.00 
-
 Parasites heartworms: 0.13, 0.22, 0.93, 5.50, 17.50, 32.50, 52.50, 70.00, 92.50, 122.53
 Parasites helminthsporium (worm eggs): 0.04, 0.32, 0.65, 0.90, 5.75, 7.50, 37.50, 150.00, 375.41, 496.01
 Parasites hookworm: 0.16, 0.30, 0.57, 0.95, 2.50, 5.50, 20.00, 150.00, 319.34, 478.50
@@ -2576,7 +3708,6 @@ Parasites Strongyloides (filariform larva) 0.68, 0.90, 2.50, 5.50, 13.93, 93.50,
 Parasites Sub terminal spores bac. smear 0.68, 0.90, 2.50, 5.50, 13.93, 93.50, 386.40, 388.00 385.15, 385.95
 Parasites taenia: (use Parasites, tapeworms)
 Parasites tapeworms: 0.10, 0.25, 0.68, 5.75, 2.75, 7.50, 96.50, 226.07, 475.44, 527.00 
-
 Parasites tapeworms echinococcinum: (dog and cats) 0.10, 0.25, 0.68, 5.87, 2.50, 7.50, 96.50, 215.70, 475.00, 527.00
 Parasites threadworms: 0.68, 0.90, 2.50, 5.50, 13.93, 93.50, 386.40, 398.40, 402.00, 400.00,
 Parasites Tobacco mosaic virus 0.68, 0.90, 2.50, 5.50, 13.93, 93.50, 386.40, 427.15, 420.55, 428.00
@@ -2619,7 +3750,6 @@ Paronychia: 0.02, 0.32, 0.62, 0.97, 112.85, 213.93, 325.28, 516.07, 616.52, 773.
 Parotitis, Epidemic: 0.13, 0.30, 0.83, 2.50, 7.50, 22.50, 142.02, 251.02, 325.58, 471.87
 Paroxysmal Cold Hemoglobinuria: 0.19, 0.23, 3.95, 62.50, 162.50, 219.11, 320.10, 472.53, 888.03, 937.39,
 Paroxysmal Nerve Pain: 0.08, 0.25, 0.65, 2.50, 8.00, 77.50, 196.50, 315.70, 524.94, 660.41, 
-
 Paroxysmal Nocturnal Hemoglobinuria: 0.19, 0.23, 3.95, 62.50, 162.50, 219.11, 320.10, 472.53, 888.03, 937.39,
 Paroxysmal Sleep: 0.14, 0.57, 0.73, 7.50, 2.50, 50.00, 187.50, 455.30, 672.23, 775.87,
 Parsonage-Turner Syndrome: 0.15, 0.57, 15.16, 52.50, 119.34, 357.30, 424.37, 561.93, 642.91, 930.12
@@ -2668,7 +3798,6 @@ Pes Cavus: 0.92, 32.75, 150.01, 293.70, 329.05, 415.84, 423.47, 472.12, 512.14, 
 Petechiae: 0.13, 0.23, 0.65, 18.20, 57.50, 108.02, 305.31, 606.30, 719.94, 822.53,
 Peter's Anomaly: 0.07, 0.12, 0.65, 118.83, 202.50, 315.32, 481.51, 525.83, 622.50, 791.52,
 Peutz-Jeghers Syndrome: 0.14, 0.55, 0.95, 35.71, 71.25, 82.50, 142.50, 393.50, 632.41, 719.34 
-
 Peyronie's Disease: 0.04, 0.57, 0.62, 0.95, 7.50, 295.54, 487.50, 605.72, 723.82, 935.42
 Pfeiffer Syndrome: 0.14, 1.22, 2.62, 12.72, 125.78, 158.33, 351.30, 532.41, 613.32, 709.80,
 Phakomatosis, Bourneville: 0.08, 0.35, 5.50, 35.16, 72.50, 93.50, 525.71, 650.00, 759.83, 924.37
@@ -2721,7 +3850,6 @@ Pleural Diseases: 0.13, 0.35, 5.85, 17.50, 87.50, 137.50, 457.50, 695.87, 850.00
 Pleural Effusion: 0.17, 0.31, 0.82, 7.50, 117.52, 237.58, 357.53, 495.34, 533.91, 661.20,
 Pleurisy: 0.08, 0.41, 1.47, 5.25, 47.53, 121.21, 357.50, 497.50, 612.50, 821.02,
 Pneumococcal Infections: 0.05, 0.35, 2.75, 30.93, 75.81, 187.50, 405.32, 715.00, 803.51, 905.32, 
-
 Pneumonia: 0.05, 0.35, 0.75, 0.93, 5.71, 7.50, 345.83, 465.34, 593.50, 725.00,
 Pneumonia, Interstitial: 0.05, 0.24, 0.60, 0.97, 7.50, 35.62, 117.52, 402.06, 675.62, 823.01
 Pneumonia, Lobar: 0.05, 0.35, 0.75, 0.93, 5.71, 7.50, 345.83, 465.34, 593.50, 725.00,
@@ -2770,7 +3898,6 @@ Porphyria, Erythropoietic: 0.08, 0.41, 2.83, 15.25, 67.25, 221.01, 471.02, 597.5
 Porphyria, Erythropoietic, Congenital: 0.08, 0.41, 2.83, 15.25, 67.25, 221.01, 471.02, 597.52, 722.30, 822.57,
 Porphyrias: 0.15, 0.25, 3.97, 27.50, 110.53, 215.87,467.50, 715.34, 802.41, 952.20
 Port Wine Stain: 0.23, 0.41, 9.21, 24.82, 141.63, 277.31, 382.11, 625.71, 856.00, 901.28, 
-
 Postcommissurotomy Syndrome: 0.03, 0.33, 1.22, 11.09, 62.08, 201.51, 372.48, 417.52, 625.30, 731.21
 Post polio syndrome: 0.06, 0.12, 0.71, 39.01, 135.55, 253.79, 316.50, 523.11, 604.22, 625.79
 Pressure Ulcer: 0.18, 0.62, 0.93, 12.76, 47.23, 187.50, 271.50, 571.34, 622.53, 864.00,
@@ -2822,7 +3949,6 @@ Psychotic Disorders: 0.57, 0.68, 0.87, 2.50, 5.71, 32.50, 92.50, 322.53, 519.34,
 PTA Deficiency: 0.10, 0.26, 0.68, 7.50, 11.09, 45.00, 325.43, 515.70, 682.45, 755.49
 PTEN Hamartoma Tumor Syndrome: 0.06, 0.26, 0.68, 9.00, 10.89, 45.91, 125.29, 526.16, 652.43, 750.00
 Pterygium: 0.08, 2.18, 17.93, 71.50, 121.80, 217.50, 431.69, 615.85, 791.52, 923.31, 
-
 Ptosis, Eyelid: 0.07, 0.25, 22.50, 42.50, 125.00, 377.91, 524.37, 650.00, 759.83, 926.70,
 PTSD: 0.14, 0.68, 2.50, 60.00, 122.53, 300.00, 496.01, 655.20, 750.00, 912.33
 Puerperal Disorders: 0.14, 0.89, 1.92, 5.85, 67.10, 135.50, 432.50, 525.31, 734.25, 878.50,
@@ -2866,16 +3992,12 @@ Pyoderma Gangrenosum: 0.03, 0.32, 0.73, 0.95, 14.00, 75.31, 185.00, 310.50, 625.
 Pyorrhea Alveolaris: 0.06, 0.32, 0.73, 0.87, 12.33, 15.00, 85.54, 150.00, 225.36, 575.83
 Pyothorax: 0.11, 0.55, 0.80, 5.15, 151.34, 252.50, 562.50, 696.50, 797.50, 822.53,
 Pyrexia: 0.12, 0.23, 0.83, 5.50, 13.93, 12.71, 92.50, 376.29, 519.34, 652.43
-
-
 Q Fever: 0.80, 1.12, 9.85, 51.71, 75.93, 412.02, 385.69, 690.00, 812.93, 906.42,
 Quadrantanopsia: 0.13, 0.58, 0.73, 2.58, 5.78, 145.91, 372.52, 428.01, 511.19, 605.59
 Quadriparesis: 0.15, 0.46, 0.95, 5.85, 62.50, 107.50, 217.50, 496.50, 855.72, 915.31,
 Quadriplegia: 0.15, 0.46, 0.95, 5.85, 62.50, 107.50, 217.50, 496.50, 855.72, 915.31, 
-
 Quadriplegic Infantile Cerebral Palsy: 0.06, 0.32, 20.00, 85.75, 150.00, 225.00, 222.70, 454.50, 515.17, 687.62
 Quincke's Edema: 0.12, 0.52, 0.80, 5.07, 15.00, 90.00, 375.05, 410.25, 564.28, 824.96,
-
 Rabies: 0.07, 0.18, 1.65, 7.93, 102.53, 165.50, 415.00, 693.50, 875.31, 915.93,
 Rachischisis: 0.32, 0.80, 7.50, 25.16, 52.50, 255.93, 522.53, 691.27, 753.07, 912.33
 Rachitis: 0.07, 0.46, 1.56, 5.95, 17.50, 127.50, 250.00, 465.75, 696.50, 819.34
@@ -2920,7 +4042,6 @@ Renal Failure, Chronic: 0.13, 0.18, 0.65, 0.97, 7.50, 11.95, 40.00, 150.00, 524.
 Renal Failure, End-Stage: 0.13, 0.18, 0.65, 0.97, 7.50, 11.95, 40.00, 150.00, 524.94, 689.93, 752.05
 Renal Osteodystrophy: 0.04, 0.55, 0.78, 0.97, 5.87, 57.05, 152.03, 592.50, 602.59, 953.72,
 Renal Rickets: 0.04, 0.55, 0.78, 0.97, 5.87, 57.05, 152.03, 592.50, 602.59, 953.72 
-
 Reptile Diseases: 0.16, 0.57, 0.65, 0.87, 2.50, 15.75, 232.50, 492.50, 826.07, 925.95,
 Residual Cancer: 0.61, 15.90, 52.81, 62.71, 97.53, 248.00, 434.50, 524.37, 601.27, 781.09
 Residual Tumor: 0.61, 15.90, 52.81, 62.71, 97.53, 248.00, 434.50, 524.37, 601.27, 781.09
@@ -2970,7 +4091,6 @@ Rickets: 0.07, 0.46, 1.56, 5.95, 17.50, 127.50, 250.00, 465.75, 696.50, 819.34,
 Rickets, Renal: 0.04, 0.55, 0.78, 0.97, 5.87, 57.05, 152.03, 592.50, 602.59, 953.72
 Rickettsia Infections: 0.13, 0.18, 0.83, 5.25, 127.50, 212.50, 335.28, 560.00, 695.95, 997.50,
 Rift Valley Fever: 0.04, 0.12, 0.95, 14.030, 118.52, 251.29, 365.28, 590.00, 722.70, 977.50, 
-
 Right Ventricular Dysplasia, Arrhythmogenic: 0.05, 0.40, 0.85, 2.75, 5.00, 55.16, 269.71, 555.30, 707.00, 825.50
 Right Ventricular Hypertrophy: 0.12, 0.57, 0.95, 5.58, 20.00, 145.79, 262.50, 393.50, 734.51, 919.34
 Riley-Day Syndrome: 0.14, 0.25, 0.85, 5.25, 7.25, 325.00, 587.50, 745.31, 815.90, 927.00,
@@ -3002,7 +4122,6 @@ Rubeola: 0.06, 0.26, 0.75, 2.25, 7.50, 52.50, 369.50, 373.01, 371.05, 687.62
 Rubinstein-Taybi Syndrome: 0.07, 0.15, 3.50, 67.11, 81.50, 109.50, 112.02, 384.07, 471.00, 551.00
 Runt Disease: 0.07, 0.50, 0.97, 9.00, 12.85, 32.50, 42.50, 190.00, 325.37, 425.52,
 Russell Silver Syndrome: 0.41, 0.73, 7.87, 27.50, 227.50, 367.50, 525.28, 615.70, 745.01, 933,27
-
 Saccular Aneurysm: 0.08, 0.24, 0.57, 7.50, 10.72, 36.21, 142.50, 321.00, 415.70, 775.68
 Sacroiliac Joint Dysfunction: 0.11, 0.24, 0.57, 38.83, 222.72, 317.50, 431.20, 572.50, 695.67, 905.62
 Saethre-Chotzen Syndrome: 0.14, 1.22, 2.62, 12.72, 125.78, 158.33, 351.30, 532.41, 613.32, 709.80,
@@ -3019,7 +4138,6 @@ Salpingitis: 0.17, 0.55, 0.95, 75.00, 125.28, 237.50, 362.50, 597.50, 775.95, 91
 Samter's Syndrome: 0.18, 0.57, 1.00, 5.25, 27.50, 72.50, 172.50, 395.75, 575.28, 760.00,
 Sandfly Fever: 0.03, 0.25, 2.78, 35.93, 115.71, 237.50, 495.00, 734.25, 852.59, 915.35,
 Sandhoff Disease: 0.17, 0.55, 0.95, 5.15, 13.98, 137.50, 362.50, 697.50, 775.00, 922.53, 
-
 Sanfilippo Syndrome: 0.07, 0.35, 0.70, 5.58, 17.25, 22.50, 150.00, 413.02, 550.00, 719.34
 Santavuori-Haltia Disease: 0.19, 0.18, 0.70, 2.25, 5.78, 47.50, 269.71, 450.00, 515.56, 686.21
 Sao Paulo Typhus: 0.07, 0.52, 7.57, 33.80, 282.75, 405.75, 523.88, 667.50, 825.28, 915.70
@@ -3075,7 +4193,6 @@ Scotoma, Central: 0.07, 0.73, 2.50, 5.81, 50.00, 175.27, 434.25, 566.41, 847.96,
 Scotoma, Centrocecal: 0.07, 0.73, 2.50, 5.81, 50.00, 175.27, 434.25, 566.41, 847.96, 930.12
 Scrub Typhus: 0.02, 0.32, 0.62, 0.97, 12.69, 112.50, 265.75, 425.71, 745.19, 935.70,
 Seasickness: 0.15, 0.23, 0.68, 0.83, 72.52, 137.57, 292.61, 537.30, 822.59, 921.05 
-
 Seasonal Affective Disorder: 0.13, 0.22, 55.00, 73.30, 92.50, 132.41, 233.91, 475.27, 527.00, 667.00,
 Sebaceous Cyst: 0.12, 0.25, 8.62, 17.25, 82.50, 115.87, 325.00, 491.51, 673.35, 874.54,
 Seborrheic Keratosis: 0.12, 0.68, 0.85, 12.05, 7.50, 27.50, 97.50, 275.62, 523.01, 687.45
@@ -3124,7 +4241,6 @@ Short Bowel Syndrome: 0.18, 0.30, 45.75, 72.50, 92.50, 375.19, 477.50, 527.00, 6
 Shoulder Injuries: 0.12, 5.50, 32.50, 125.71, 229.32, 479.50, 527.00, 667.00, 789.00, 918.20
 Shoulder-Girdle Neuropathy: 0.15, 0.57, 15.16, 52.50, 119.34, 357.30, 424.37, 561.93, 642.91, 930.12
 Shoulder-Hand Syndrome: 0.09, 0.52, 0.65, 0.93, 5.71, 87.50, 255.31, 525.29, 675.31, 878.50 
-
 Shy-Drager Syndrome: 0.07, 8.00, 13.98, 42.50, 97.50, 325.17, 515.70, 650.00, 750.00, 927.10,
 Sialidosis: 0.20, 0.25, 0.65, 2.50, 3.00, 7.50, 96.50, 326.16, 534.25, 652.43,
 Sialorrhea: 0.24, 0.90, 9.00, 13.52, 85.00, 92.50, 250.00, 376.29, 425.75, 845.10
@@ -3179,7 +4295,6 @@ Sphaerophorus Infections: 0.19, 0.18, 0.75, 9.00, 11.09, 22.50, 47.50, 115.70, 3
 Sphenopalatine Neuralgia: 0.60, 0.87, 2.25, 5.17, 55.83, 115.71, 255.48, 485.00, 697.50, 856.72
 Spherocytosis, Hereditary: 0.19, 0.30, 0.87, 137.94, 322.53, 477.50, 527.00, 667.00, 749.00, 988.90
 Spider Veins: 0.16, 2.10, 55.03, 150.00, 229.32, 476.50, 527.00, 667.00, 742.00, 987.23 
-
 Spielmeyer-Vogt Disease: 0.19, 0.18, 0.70, 2.25, 5.78, 47.50, 269.71, 450.00, 515.56, 686.21
 Spina Bifida: 0.32, 0.80, 7.50, 25.16, 52.50, 255.93, 522.53, 691.27, 753.07, 912.33
 Spina Bifida Occulta: 0.18, 7.50, 25.17, 52.50, 112.33, 175.00, 524.37, 682.45, 753.07, 927.10,
@@ -3230,7 +4345,6 @@ Still's Disease, Juvenile: 0.06, 0.78, 7.50, 40.00, 398.40, 476.50, 527.00, 665.
 Stings: 0.03, 0.55, 0.78, 7.25, 50.00, 85.16, 97.50, 210.50, 752.63, 925.71
 Stomatitis, Aphthous: 0.05, 0.41, 0.80, 5.17, 42.50, 119.34, 357.30, 527.00, 662.71, 789.00,
 Stomatognathic Diseases: 0.17, 0.37, 0.90, 2.75, 5.12, 52.50, 90.00, 234.25, 842.00, 937.41, 
-
 Storage Pool Deficiency: 0.11, 0.49, 0.78, 12.50, 63.00, 102.50, 402.50, 651.20, 821.52, 924.37
 Strabismus: 0.17, 0.57, 37.50, 87.50, 90.00, 452.59, 519.68, 684.81, 712.23, 997.87,
 Strabismus, Convergent: 0.12, 0.55, 0.95, 5.25, 25.51, 42.50, 162.52, 492.57, 675.51, 828.53
@@ -3277,8 +4391,6 @@ Syringomyelia: 0.12, 5.12, 7.00, 32.50, 95.75, 175.00, 522.53, 682.02, 759.83, 9
 Systemic Inflammatory Response Syndrome: 0.13, 0.43, 7.00, 13.98, 132.41, 275.75, 512.33, 650.00, 753.07, 926.70,
 Systemic Lupus Erythematosus: 0.11, 0.49, 0.73, 2.25, 7.50, 30.00, 270.28, 333.91, 791.03, 905.07
 Systolic Click-Murmur Syndrome: 0.04, 0.24, 49.71, 132.85, 235.51, 321.51, 405.62, 592.52, 654.32, 779.50, 
-
-
 Tachyarrhythmia: 0.02, 0.52, 1.20, 2.25, 17.50, 72.50, 219.34, 688.29, 712.00, 995.38,
 Tachycardia: 0.02, 0.52, 1.20, 2.25, 17.50, 72.50, 219.34, 688.29, 712.00, 995.38,
 Tactile Agnosia: 0.12, 5.62, 67.50, 93.50, 222.70, 425.00, 522.53, 689.93, 752.63, 923.70
@@ -3326,7 +4438,6 @@ Tetraplegia: 0.15, 0.46, 0.95, 5.85, 62.50, 107.50, 217.50, 496.50, 855.72, 915.
 Thalamic Diseases: 0.02, 0.22, 25.00, 55.75, 125.00, 229.32, 450.00, 515.16, 712.81, 993.41,
 Thalassemia: 0.05, 0.29, 0.65, 6.21, 7.87, 45.00, 56.52, 135.21, 302.16, 409.22
 Thanatophoric Dysplasia: 0.16, 0.30, 0.57, 20.00, 37.50, 95.11, 312.33, 476.50, 527.00, 753.23, 
-
 Thesaurismosis: 0.13, 0.52, 2.61, 110.39, 211.11, 351.02, 405.85, 622.28, 753.08, 832.63
 Thiamine Responsive Maple Syrup Urine Disease: 0.03, 0.50, 0.87, 10.47, 37.11, 87.50, 135.23, 225.68, 397.50, 597.50
 Third-Nerve Palsy: 0.13, 0.40, 0.73, 0.83, 5.75, 7.25, 142.50, 557.50, 792.50, 891.00
@@ -3378,7 +4489,6 @@ Torticollis: 0.18, 0.30, 5.50, 22.50, 40.00, 96.50, 332.41, 475.11, 667.00, 752.
 Torulosis: 0.97, 1.12, 17.75, 51.20, 131.02, 217.50, 517.50, 653.00, 772.29, 956.03,
 Tourette Syndrome: 0.16, 0.23, 12.85, 55.75, 125.00, 210.50, 479.93, 593.20, 761.85, 987.23
 Toxic Shock Syndrome: 0.18, 0.22, 55.00, 62.50, 132.41, 210.50, 475.17, 527.00, 667.00, 749.00, 
-
 Toxocariasis: 0.18, 0.24, 10.53, 27.50, 35.00, 57.50, 96.50, 325.11, 475.16, 527.00,
 Toxoplasma gondii Infection: 0.17, 0.32, 32.50, 47.50, 60.00, 125.71, 476.50, 527.00, 749.00, 987.23
 Toxoplasmosis: 0.17, 0.32, 32.50, 47.50, 60.00, 125.71, 476.50, 527.00, 749.00, 987.23
@@ -3431,12 +4541,10 @@ Typhoid Fever: 0.13, 0.40, 0.87, 43.20, 92.50, 310.25, 479.50, 527.00, 789.00, 9
 Typhus: 0.37, 0.75, 23.90, 45.00, 96.50, 202.59, 522.53, 655.20, 750.00, 923.70,
 Typhus, Abdominal: 0.13, 0.40, 0.87, 43.20, 92.50, 310.25, 479.50, 527.00, 789.00, 985.67
 Typhus, Epidemic Louse-Borne: 0.37, 0.75, 23.90, 45.00, 96.50, 202.59, 522.53, 655.20, 750.00, 923.70, 
-
 Typhus, Sao Paulo: 0.07, 0.52, 7.57, 33.80, 282.75, 405.75, 523.88, 667.50, 825.28, 915.70
 Typhus, Scrub: 0.02, 0.32, 0.62, 0.97, 12.69, 112.50, 265.75, 425.71, 745.19, 935.70,
 Tyrosine Transaminase Deficiency: 0.05, 0.35, 0.68, 2.50, 5.50, 35.16, 93.50, 682.45, 752.63, 910.25
 Tyrosinemias: 0.05, 0.35, 0.68, 2.50, 5.50, 35.16, 93.50, 682.45, 752.63, 910.25
-
 UDPglucose 4-Epimerase Deficiency Disease: 0.11, 0.24, 0.65, 0.83, 2.50, 127.50, 255.47, 387.50, 696.50, 825.91
 UDPglucose-Hexose-1-Phosphate Uridylyltransferase Deficiency: 0.11, 0.24, 0.65, 0.83, 2.50, 127.50, 255.47, 387.50, 696.50, 825.91
 Ulcer, Aphthous: 0.05, 0.41, 0.80, 5.17, 42.50, 119.34, 357.30, 527.00, 662.71, 789.00
@@ -3472,11 +4580,9 @@ Uterine Prolapse: 0.10, 0.42, 0.93, 5.25, 35.00, 83.00, 178.00, 519.34, 689.93, 
 Uveitis: 0.07, 2.50, 5.50, 25.16, 45.00, 125.09, 269.71, 479.93, 527.00, 667.00,
 Uveomeningoencephalitic: 0.15, 0.93, 5.09, 17.50, 35.75, 73.30, 125.00, 375.09, 830.00, 932.00,
 Uveomeningoencephalitis: 0.15, 0.93, 5.09, 17.50, 35.75, 73.30, 125.00, 375.09, 830.00, 932.00
-
 Vaginal Disease: 0.07, 0.12, 0.85, 5.62, 15.16, 40.00, 419.34, 561.93, 640.00, 985.90
 Vaginal Prolapse: 0.10, 0.42, 0.93, 5.25, 35.00, 83.00, 178.00, 519.34, 689.93, 931.00
 Vaginitis, Monilial: 0.18, 0.93, 3.78, 42.50, 71.50, 96.50, 125.75, 434.00, 642.91, 983.17 
-
 Valvular Heart Diseases: 0.11, 0.22, 0.73, 3.75, 7.05, 51.27, 137.50, 236.42, 472.29, 851.17
 Van Bogaert's Leukoencephalitis: 0.05, 1.52, 5.69, 55.15, 375.03, 479.93, 527.00, 662.71, 789.00, 987.23
 Varicella: 0.04, 0.12, 57.50, 92.50, 332.41, 225.17, 454.50, 517.50, 689.41, 712.81
@@ -3528,8 +4634,6 @@ von Willebrand Disease: 0.02, 0.25, 7.50, 67.50, 50.00, 95.00, 275.05, 475.09, 6
 Vulvar Cancer: (see Cancer: Vulvar Neoplasms)
 Vulvar Diseases: 0.03, 5.81, 13.98, 35.00, 72.50, 97.50, 134.25, 250.00, 410.25, 564.28
 Vulvar Lichen Sclerosus: 0.03, 12.71, 35.33, 72.50, 97.50, 122.53, 222.70, 563.19, 640.00, 978.05 
-
-
 Waardenburg's Syndrome: 0.04, 0.52, 5.09, 35.00, 175.33, 432.41, 561.93, 714.82, 823.00, 987.23
 Waldenstrom Macroglobulinemia: 0.08, 2.75, 20.00, 62.50, 322.06, 410.25, 567.70, 642.91, 805.00, 930.12
 Wallenberg Syndrome: 0.03, 0.50, 0.87, 13.52, 7.50, 27.50, 35.00, 125.69, 297.50, 437.50
@@ -3564,7 +4668,6 @@ Wolman Disease: 0.10, 7.50, 8.00, 5.05, 13.93, 35.00, 90.00, 377.91, 564.28, 985
 Wounds and Injuries: 0.16, 0.25, 0.62, 7.00, 12.71, 35.00, 90.00, 410.25, 560.00, 714.82
 WPW Syndrome: 0.08, 0.55, 7.50, 8.00, 12.33, 96.50, 175.16, 410.25, 642.91, 978.05
 Wryneck: 0.18, 0.30, 5.50, 22.50, 40.00, 96.50, 332.41, 475.11, 667.00, 752.70,
-
 Xanthoma: 0.12, 0.23, 0.87, 5.50, 97.50, 376.29, 432.41, 563.19, 642.06, 983.17
 Xanthoma Disseminatum: 0.14, 0.41, 0.97, 7.50, 10.72, 20.00, 57.50, 175.87, 415.70, 568.43
 Xanthomatosis: 0.12, 0.23, 0.87, 5.50, 97.50, 376.29, 432.41, 563.19, 642.06, 983.17
@@ -3574,17 +4677,14 @@ Xeroderma: 0.03, 0.18, 0.65, 0.80, 33.52, 72.50, 270.96, 321.80, 505.67, 715.28
 Xeroderma Pigmentosum: 0.08, 7.50, 12.85, 40.00, 65.16, 96.50, 175.05, 653.69, 759.83, 923.70,
 Xerostomia: 0.12, 5.81, 25.00, 87.50, 225.00, 458.50, 522.39, 683.00, 712.23, 992.00,
 X-Linked Adrenoleukodystrophy: 0.19, 0.75, 0.90, 5.16, 30.00, 229.32, 434.25, 564.28, 714.82, 978.05 
-
 X-Linked Lymphoproliferative Syndrome: 0.12, 0.35, 0.87, 7.50, 25.00, 35.68, 87.50, 93.50, 234.51, 519.34
 X-Linked Retinoschisis: 0.04, 0.12, 0.95, 13.39, 13.93, 50.00, 165.80, 493.20, 722.70, 905.31,
 XXY Males: 0.16, 0.55, 0.85, 2.50, 5.50, 27.50, 37.50, 150.00, 125.69, 515.70
 XYY Karyotype: 0.11, 2.50, 32.50, 125.00, 275.05, 451.17, 515.16, 684.81, 712.81, 997.87,
-
 Yaws: 0.57, 5.00, 32.50, 50.00, 90.00, 319.34, 522.53, 689.93, 752.63, 910.25
 Yellow Fever: 0.05, 7.50, 17.50, 47.50, 96.50, 475.05, 527.00, 657.11, 753.23, 987.23
 Yersinia Infections: 0.15, 5.50, 12.85, 35.16, 93.50, 269.71, 426.90, 571.00, 822.00, 937.41,
 Yersinosis: 0.15, 5.50, 12.85, 35.16, 93.50, 269.71, 426.90, 571.00, 822.00, 937.41,
-
 Zellweger Syndrome: 0.16, 0.57, 0.78, 0.93, 2.75, 7.50, 22.50, 40.00, 125.00, 225.71, 434.25, 566.41, 709.83, 985.90
 Zellweger-Like Syndrome: 0.16, 0.57, 0.78, 0.93, 2.75, 7.50, 22.50, 40.00, 125.00, 225.71, 434.25, 566.41, 709.83, 985.90
 Zenker Diverticulum: 0.23, 7.50, 22.50, 35.05, 95.00, 375.33, 424.37, 563.19, 714.82, 978.05
