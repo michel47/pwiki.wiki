@@ -11,6 +11,15 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Sun Mar 29 05:05:49 CEST 2020 (day 8)
+
+- slept well again <3 :)
+- a little headache no symptoms
+- maybe a little lungs undercapacity as every previous day,
+  but no apparent pain (regenerating time!)
+  
+- vitamin C
+
 ### Sat Mar 28 06:30:04 CET 2020 (day 7)
 
 - nice night, woke up 6am with a little nausea
@@ -25,7 +34,8 @@ so in reverse chronology :
 - dry eyes
 - headache at lunch
 - all day good w/o any breathing issue
-- can stil do 10 pushup w/ gasping for air
+- can still do 10 pushup w/ gasping for air
+- vitamines A,B,C,D,E,Zinc Echinacia
 - be able to get a little out from the lungs ...
 - ichy eyes use VitaFons' water
 - pine neddle boiling water inhalation is still draining noze!
