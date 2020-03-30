@@ -11,23 +11,20 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Mon Mar 30 05:52:43 CEST 2020
+ - a good regenerative night again :)
+ - ichy eyes are wake up
+
 ### Sun Mar 29 05:05:49 CEST 2020 (day 8)
 
 - slept well again <3 :)
 - a little headache no symptoms
 - maybe a little lungs undercapacity as every previous day,
   but no apparent pain (regenerating time!)
-  
 - vitamin C
-
-### Mon Mar 30 05:52:43 CEST 2020
- - ichy eyes are wake up
-
-### Sun Mar 29 07:13:41 CEST 2020
- - slept well
- - little headache, and muscle aches in legs and arms
- - a little "ashma" in the evening
- - empty fridge !
+- muscle aches in legs and arms
+- a little "ashma" in the evening
+- empty fridge !
 
 ### Sat Mar 28 06:30:04 CET 2020 (day 7)
 
