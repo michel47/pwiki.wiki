@@ -20,11 +20,21 @@ so in reverse chronology :
   
 - vitamin C
 
+### Mon Mar 30 05:52:43 CEST 2020
+ - ichy eyes are wake up
+
+### Sun Mar 29 07:13:41 CEST 2020
+ - slept well
+ - little headache, and muscle aches in legs and arms
+ - a little "ashma" in the evening
+ - empty fridge !
+
 ### Sat Mar 28 06:30:04 CET 2020 (day 7)
 
 - nice night, woke up 6am with a little nausea
 - medit (shamanic drums): <https://ytube.netlify.com/ytnoad.htm#ZDRdhPgVeEY>
 - origano drop + clay
+- no major symptoms
 
 ### Fri Mar 27 04:45:38 CET 2020 (day 6)
 
