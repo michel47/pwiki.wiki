@@ -11,9 +11,36 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+
+
+### Thu Apr  2 08:31:41 CEST 2020
+
+  - nice restful night
+  - woke up with accelerated heart
+
+### Wed Apr  1 08:00:49 CEST 2020
+
+  - didn't sleep until 1am
+  - slight muscle pain
+  - good day overall
+  - no cough but somethign is there in the throat
+  - stayed late at night :(
+  - wrote to the kids (told them)
+  - little headache during the day
+  - a slight lost of smell in the evening
+
+### Tue Mar 31 05:52:43 CEST 2020
+
+ - bla day in buble !
+ - ichy eyes
+ - runny noze
+  - a little difficulties at night, agitated
+
 ### Mon Mar 30 05:52:43 CEST 2020
  - a good regenerative night again :)
  - ichy eyes are wake up
+ - got food delivery w/ <https://ecublens.glideapp.io/> [super cool!]
+ - a little bit cold w/ wind
 
 ### Sun Mar 29 05:05:49 CEST 2020 (day 8)
 
