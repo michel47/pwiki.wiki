@@ -2,7 +2,164 @@
 
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 
+
+# harker/space/virus 
+
+slamer : 17min to infect all the internet (2002)
+wannacry : few hour w/ payload
+
+## after social distancing : corporate distancing
+
+moving toward unenclosed carrier for all comm.
+
+### current-see mutual credit
+
+see also [*](https://medium.com/holochain/the-holocene-explosion-2-3-game-changing-possibilities-in-a-world-of-unenclosable-carriers-7c1a97f32e9c)
+
+interrest-free lending !
+changing the time cost of money, which means that a dollar now is worth more than a dollar later.
+
+[trible bottom lines][tbl] accounting (reputation) 
+
+One possible approach to triple credit rating could be:
+Your people rating affects your interest rates, in order to make it more attractive for you to borrow money if you’re deemed to affect people positively through your commerce, and less attractive if you’re not.
+Your planet rating affects your transaction fees, with the idea being that polluters and extractors pay a tax to the system to offset the environmental costs borne by everyone. If you have a reputation for positively impacting the planet, you could actually incur a negative tax, which means you’re essentially being paid to transact by the system, in reflection of the good you externalize.
+Your profit rating affects your credit limits, similar to existing credit ratings, with the idea being that your likelihood to pay back funds ought to remain a central factor in how much you can borrow.
+
+
+[tbl]: https://en.wikipedia.org/wiki/Triple_bottom_line#People,_the_social_equity_bottom_line
+
+## Privacy is not negotiable
+
+* it has to be built in !
+* creation of $USER.key file (ideally on a RAMDISK or within an agent)
+
+## origamy hospitals
+
+* 
+
+## Olympics postponed
+
+  world is shifting !!!
+  last time during war cancellation ...
+  
+  our society as we know it won't recover,
+  leaving room to the new !
+  
+.
+
+
+## online wait-line to allow social distance
+
+ blockchain based, with notification etc.
+ 
+.
+  
+## holoWiki search
+
+ using lunrjs on IPFS !
+ see: https://lunrjs.com/docs/index.html
+  
+
+## front-end: 
+ - Is static generator the right thing ?
+   (https://www.sitepoint.com/7-reasons-not-use-static-site-generator/)
+
+ - the list : https://github.com/myles/awesome-static-generators
+ - metalsmith: https://rawgit.com/sitepoint-editors/metalsmith-demo/master/build/
+   (https://www.sitepoint.com/create-static-site-metalsmith/)
+ - https://www.staticgen.com/bashblog
+ - docPad
+   - https://github.com/docpad/docpad
+   - https://www.youtube.com/watch?v=5PxNY9w7Cj0
+   - importers: 
+      * downloader
+      * repocloner
+      * tumblr
+      * docPad editor
+      * miniCMS
+      * adaptors:
+        - prose.io
+        - inlineGUI
+ - [CMS.js](https://github.com/chrisdiana/cms.js)
+ - flatdoc: http://ricostacruz.com/flatdoc/
+ - https://orchid.run/
+ - Statiq: https://github.com/statiqdev/Statiq.Framework
+ - https://www.staticgen.com/
+ - Next.js:
+    - examples: https://github.com/zeit/next.js/tree/canary/examples
+ - https://gohugo.io
+ - Jekyll
+
+ others:
+   - https://gitbook.com
+ hosting:
+   - https://console.firebase.google.com/
+   - https://netlify.com/
+
+
+### firebase:
+
+ * blockRing: https://console.firebase.google.com/u/0/project/blockring/overview
+   - https://blockring.firebaseapp.com/
+   - https://blockring.web.app/
+
+## out of the bubble
+
+ - youtube algo: long-term satisfying whatch-time
+    - https://www.youtube.com/watch?v=fHsa9DqmId8
+    - metrics: CTR, whach-time, survey, subscribe etc.
+
+ - partial-subscription : not-all: 1 top, 1 rnd, 1 bottom
+
+# making the discoverable web
+ journey: familiar -> unfamiliar
+ discover: invisible -> visible
+.
+
+# how to make a global wiki !
+
+.
+
+# evident wisdom limit when we age
+
+our brain limit, heart limit
+physical exhaustion materialized, show us how to live
+
+.
+
+# one hand that heals and repairs
+
+helping hand for you, when you need it.
+.
+
+
+# Hi Z-Gen !
+I want to design a new money for you how you want it
+send me tiktoks about how you want it !
+
+.
+
+# 
+  compare to modern tesla
+   . fractal technology for common good
+   . knowledge and mychelium
+   . mushroom and living crystal
+   . conecting the collective
+   . dance class
+   . planetary OS architect
+   . lead the leaders
+
+
 ## exporting vimwiki to html
+.
+
+## cicivtech: common good
+
+for the people, by the people,
+fund bythe people, (distribute for the people)
+
+.
 
 
 ## saving humanity / gradual change ...

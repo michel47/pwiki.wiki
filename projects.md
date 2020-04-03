@@ -16,10 +16,11 @@
  - [[https://github.com/P2PCI-project/holoring.git|P2PCI holoRing]]
  - P2PCI Team
    - [[P2PCI-org|Organization flow]]
+   - [[wiki2:on-boarding|On-Boarding]]
  - P2PCI community
    - [P2PCI-wiki](../github.com/P2PCI-project/holoring/wiki/index)
  - LikeinMind: http://confocal-manawatu.pbworks.com/w/page/16346911/Top
- - P2PCI on PBWorks: http://confocal-manawatu.pbworks.com/w/page/128990790/P2P%20Collective%20Intelligence%20Project
+ - P2PCI on [[PBWorks]]: http://confocal-manawatu.pbworks.com/w/page/128990790/P2P%20Collective%20Intelligence%20Project
 
   ### HoloRing (unifying blockchain) :
 
@@ -34,7 +35,7 @@
 
   - https://csap2.ml
   - sparks
-  - happycoin [avalanche](https://duckduckgo.com/?q=!g+%23happinessavalanche)
+  - happycoin [avalanche](https://duckduckgo.com/?q=!g+%23happinessavalanche) (with Water Charity)
   - ceres
   - lmrg
 
@@ -55,3 +56,8 @@
   https://en.wikipedia.org/wiki/The_Social_Contract 
   http://www.ibiblio.org/ml/libri/r/RousseauJJ_ContratSocial_p.pdf
 
+5. Misc. & Strategies 💎
+    - websites: 
+        [[holoSites]]
+        static site for making them compatible w/ [[holoRing]]
+    - conferences and reach out

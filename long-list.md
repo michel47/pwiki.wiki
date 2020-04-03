@@ -40,3 +40,28 @@
 - https://www.xn--one--ow4b.tk 
 - https://www.®evolution.gq
 - https://®evolution.gq
+
+## droppages site
+
+- https://devine.droppages.com
+- https://spiritmind.droppages.com
+- https://organinc.droppages.com
+- https://advancement.droppages.com
+- https://civilized.droppages.com
+- https://ipfs.droppages.com
+- https://mgc.droppages.com
+- https://limitless.droppages.com
+- https://advancementofcivilizationeffort.droppages.com
+- https://zonea.droppages.com
+- https://higherone.droppages.com
+- https://webring.droppages.com
+- https://circles.droppages.com
+- https://ahe.droppages.com
+- https://human.droppages.com
+- https://revolution.droppages.com
+- https://incubator.droppages.com
+- https://tinker.droppages.com
+- https://devel.droppages.com
+- https://wah.droppages.com
+
+

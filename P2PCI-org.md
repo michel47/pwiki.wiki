@@ -22,6 +22,6 @@
    is a concern.
 2. It is important to look at what Open Business Model approach we plan to
 take.
-3. An abundance of tools can slow down the collaboration process.
+3. An abundance of [[tools]] can slow down the collaboration process.
 
  
