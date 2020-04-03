@@ -5,6 +5,10 @@
 
 holowiki is one of the tools avalable with the [[../testing/blockchain/holoring/wiki/holoSphere|holoSphere]] plateform
 
+
+And holowiki is a [[ToK|tree of knowledge]], i.e.
+a set of published document interlinked with [[hololinks]].
+
 Addresses can be of multiple forms:
 
 - michelc@gradual:/holowiki/#MyProfile
