@@ -12,11 +12,17 @@ no worry to have, I will pull the alarm if needing.
 so in reverse chronology :
 
 
+### Fri Apr  3 06:08:33 CEST 2020
+
+  - woke up 5:30ish
+  - un leger point de cote at lunch-time
 
 ### Thu Apr  2 08:31:41 CEST 2020
 
   - nice restful night
+  - vitamins A,B,C,D,E Zinc
   - woke up with accelerated heart
+  - all day good, add a good smell all day (encense), lost a little of it in the evening
 
 ### Wed Apr  1 08:00:49 CEST 2020
 
