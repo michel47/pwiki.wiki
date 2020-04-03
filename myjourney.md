@@ -16,6 +16,10 @@ so in reverse chronology :
 
   - woke up 5:30ish
   - un leger point de cote at lunch-time
+  - runny noze
+  - ichy eyes at 14pm
+  - a little ashma in the evening
+  - and amydals : painful at the touch
 
 ### Thu Apr  2 08:31:41 CEST 2020
 
