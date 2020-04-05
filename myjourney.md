@@ -14,11 +14,13 @@ so in reverse chronology :
 ### Sun Apr  5 07:52:19 CEST 2020
 
   - got up with light headache
+  - went in the wood (outside for the first time)
+  - breathing ok, my eyes super ichy (crying too)
 
 ### Sat Apr  4 07:02:44 CEST 2020
 
-  - dry ichy eye
-  - a little lung heavyness
+  - dry ichy eyes
+  - a little lungs heavyness
   - runny noze at meals
   - other then that nothing
   - light ashma at bed time
