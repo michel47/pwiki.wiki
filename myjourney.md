@@ -11,6 +11,17 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Sun Apr  5 07:52:19 CEST 2020
+
+  - got up with light headache
+
+### Sat Apr  4 07:02:44 CEST 2020
+
+  - dry ichy eye
+  - a little lung heavyness
+  - runny noze at meals
+  - other then that nothing
+  - light ashma at bed time
 
 ### Fri Apr  3 06:08:33 CEST 2020
 
