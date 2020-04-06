@@ -11,11 +11,24 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Mon Apr  6 06:23:07 CEST 2020
+
+ - get up at 6am,
+ - stinging eyes
+ - use vita fon II 
+ - saline w/ 1 drop of silver
+
+
 ### Sun Apr  5 07:52:19 CEST 2020
 
   - got up with light headache
+  - "pink eye" in the morning
   - went in the wood (outside for the first time)
   - breathing ok, my eyes super ichy (crying too)
+
+  ##### Updated Ophthalmology ties (https://www.aao.org/headline/alert-important-coronavirus-context)
+
+  > Several published reports and a recent news article suggest that SARS-CoV-2 can cause conjunctivitis, either as an early sign of infection, or during hospitalization for severe COVID-19 disease. Thus, it is possible that SARS-CoV-2 is transmitted to the conjunctiva by aerosol or through hand to eye contact. There is also evidence for SARS-CoV-2 RNA in tears of COVID-19 patients with conjunctivitis, although infectious virus has not yet been cultured from the conjunctiva of any COVID-19 patient.
 
 ### Sat Apr  4 07:02:44 CEST 2020
 
