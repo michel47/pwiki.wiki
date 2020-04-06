@@ -1,16 +1,35 @@
-# Some Random Notes ...
+# Some Random Notes ... $Date: {{HDATE}} $
+
 
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 
+## spotted file system
 
-# harker/space/virus 
+files system w. date and time, spot instead of inode
+and trajectory trail. (branch as backups)
+.
+
+## UV light in fridge
+
+one for each shelves powered on existing light w/ timer
+,
+
+
+## hacker/space/virus 
 
 slamer : 17min to infect all the internet (2002)
 wannacry : few hour w/ payload
+.
 
 ## after social distancing : corporate distancing
 
 moving toward unenclosed carrier for all comm.
+
+
+### Streaming mutable
+
+a mutable that has room for the '$Next: one$' with a '$Key: $' to 
+verify it ! ([verified forward chain]])
 
 ### current-see mutual credit
 
