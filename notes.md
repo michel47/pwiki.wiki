@@ -1,4 +1,4 @@
-# Some Random Notes ... $Date: {{HDATE}} $
+# Some Random Notes ... $Date: {{DATE}} $
 
 
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
@@ -11,6 +11,16 @@
  note: git id always points to previous version (backward chain)
  whereas tag are mutable and points to next file (forward chain)
  
+
+
+## easy blockchain
+
+by implementing the "$prev: $" RCSKeyword in git,
+it makes a natural blockchain (secured with SHA1)
+
+HEAD can be predicted with "mutable" (forward chain)
+  has that reference the creator of the previous block
+  so fork are totally different chains
 
 ## spotted file system
 
