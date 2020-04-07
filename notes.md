@@ -4,9 +4,12 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
-## git trail :
+## git trail store previous commitid
 
- command to store commitids on [artifacts](https://sys.artifacts.ai/xkq5s/)
+ hence making git act as a blockchain :)
+ the commitids can be pushed on [artifacts](https://sys.artifacts.ai/xkq5s/)
+ note: git id always points to previous version (backward chain)
+ whereas tag are mutable and points to next file (forward chain)
  
 
 ## spotted file system
