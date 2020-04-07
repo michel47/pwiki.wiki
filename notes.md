@@ -2,6 +2,12 @@
 
 
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
+<br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
+
+## git trail :
+
+ command to store commitids on [artifacts](https://sys.artifacts.ai/xkq5s/)
+ 
 
 ## spotted file system
 
