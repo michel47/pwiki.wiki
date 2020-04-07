@@ -11,12 +11,19 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Tue Apr  7 04:11:13 CEST 2020
+
+ - eyes hurt ..., dry etc.
+ - use salty water to clean
+ - use a green tea bag on right eye and salty on left
+ 
 ### Mon Apr  6 06:23:07 CEST 2020
 
  - get up at 6am,
  - stinging eyes
  - use vita fon II 
  - saline w/ 1 drop of silver
+ - not brathing problem, but feel soar throat (especially when sallowing)
 
 
 ### Sun Apr  5 07:52:19 CEST 2020
