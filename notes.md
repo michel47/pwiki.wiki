@@ -4,6 +4,48 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+## 
+
+take only one link to undo it all
+Borromean rings, [Efimov state](https://en.wikipedia.org/wiki/Efimov_state)
+remove one: it falls apart !
+
+phys,soul,mind
+Real,imaginary,symbolic : (https://en.wikipedia.org/wiki/Jacques_Lacan)
+physical,feminie,masculine
+physic,emotion,intelect
+
+[A24978](https://oeis.org/A242978) -> curious to check how it look in dozenal system ?
+
+## knots and bacteria
+
+backteria better than human at undoing knots
+
+see [Matt Parker][mp]'s [talk](https://youtu.be/1wAaI_6b9JE?t=1290)
+
+[mp]: https://qwant.com/?q=Matt+Parker+math
+
+## value system
+
+human and living being as "krysthal" nodes
+acting as value amplififier with factor 2x
+(as a photo ampli: bouncing light in resonant cavity
+ if proper frequency we put our own energy
+ in the right direction
+ if not we absorbe the light and diffuse it in mundaine task
+)
+
+ KIND: network need tiles of 12p (full trust)
+ 
+ krysthal tiles :
+ 4P -> 5sq -> 12 shapes -> 60 surfaces + 4 communicators -repeat 
+ 
+ 4com: 60/4=15 and 60/4*5=75 -> 60 x 5 = 300
+       64/4=16     64/4*5=80 -> 64 x 5 = 320
+ 
+ 64 * 4 = 256 -> 64 x 5 = 256 + 64 = 320
+ 
+
 ## git trail store previous commitid
 
  hence making git act as a blockchain :)
@@ -11,8 +53,6 @@
  note: git id always points to previous version (backward chain)
  whereas tag are mutable and points to next file (forward chain)
  
-
-
 ## easy blockchain
 
 by implementing the "$prev: $" RCSKeyword in git,
