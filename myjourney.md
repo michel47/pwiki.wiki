@@ -11,6 +11,23 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Fri Apr 10 06:01:02 CEST 2020
+
+ - stuffy troat at wake up
+ - back muscle pain
+ - and light "point de cote" (heart side)
+
+### Thu Apr  9 06:52:51 CEST 2020
+
+ - dry eyes at wake up time
+ - little chest pain in the morning (left side)
+ - afternoon eyes were ok
+ - breathing over pine niddle hot water
+
+### Thu Apr  8 07:04:02 CEST 2020
+
+ - ichy eyes most of day
+
 ### Tue Apr  7 04:11:13 CEST 2020
 
  - eyes hurt ..., dry etc.

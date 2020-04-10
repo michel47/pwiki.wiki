@@ -4,7 +4,12 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
-## 
+## source tracking ...
+
+remove '$qm: $' only is file match the source :)
+hence all the derived file points to it source-chain !
+
+## security by fragility !
 
 take only one link to undo it all
 Borromean rings, [Efimov state](https://en.wikipedia.org/wiki/Efimov_state)
