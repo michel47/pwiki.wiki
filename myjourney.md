@@ -11,11 +11,26 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Sun Apr 12 04:29:39 CEST 2020
+
+ - some shortness in the previous evening
+ - weight on lungs in the morning
+ - sensitive amigdal
+ - as if I have a second round of symptoms (mutation? re-infection))
+   however it is milder
+
+### 
+ - taff night for Colleen too
+ - dry eyes in the morning
+ - wash is up w/ saline
+ - vitamins C, omega3 zinc, 
+
 ### Fri Apr 10 06:01:02 CEST 2020
 
  - stuffy troat at wake up
  - back muscle pain
  - and light "point de cote" (heart side)
+ - agitated night, difficulty breathing at start
 
 ### Thu Apr  9 06:52:51 CEST 2020
 
