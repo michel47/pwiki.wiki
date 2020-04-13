@@ -11,6 +11,14 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Mon Apr 13 05:25:31 CEST 2020
+
+ - not totally perfect breath before sleep
+ - "[un chat dans la gorge][cdg]" the morning
+ - eyes still itchy at woke up time
+
+[cdg]: https://duckduckgo.com/?q=!gt+un+chat+dans+la+gorge
+
 ### Sun Apr 12 04:29:39 CEST 2020
 
  - some shortness in the previous evening
