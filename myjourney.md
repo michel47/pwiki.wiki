@@ -11,6 +11,39 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Mon Apr 20 12:26:30 CEST 2020
+
+ - woke up at 3am
+ - dry eyes
+
+### Sun Apr 19 15:32:01 CEST 2020
+
+ - muscle pain and headache
+ - no cough
+ - hurting eyes
+
+### Sat Apr 18 04:44:24 CEST 2020
+
+ - eyes woke me up at 3am-ish
+ - 4th week !
+ - went to the store for the 1st time since symptoms
+
+
+### Fri Apr 17 07:31:16 CEST 2020
+
+ - dry eyes are wake-up time
+ - small headache this morning
+ - itchy eyes all along the day (wash w/ boxwood tea)
+ - muscle pain (arms, legs)
+
+### Thu Apr 16 17:38:04 CEST 2020
+
+ - went out to the farm (1st outing!)
+
+### Wed Apr 15
+
+ - short night !
+
 ### Mon Apr 13 05:25:31 CEST 2020
 
  - not totally perfect breath before sleep

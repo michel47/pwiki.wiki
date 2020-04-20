@@ -1,13 +1,79 @@
-# Some Random Notes ... $Date: {{DATE}} $
+[#](#) Some Random Notes ... $Date: {{DATE}} $
 
 
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+
+## demoRing (parallel holoVerse)
+
+ConsciousBeings (aka CB) who don't run IPFS are directed to a centralized version
+of IPFS i.e. "heliohost" version of the gateway storing
+QCU & artifacts in cold storage while user running ther
+mfs w/i the browser, this way the can have the full experience
+in isolation of the "real" holoVerse 
+
+
+## captcha etc.
+
+turing test : human vs machine 
+
+human able to talk (natural language)
+
+Proof of balance (hCaptcha)
+Proof of person (flip challenge: Winograd Schema Challenge (WSC))
+
+- idea on the capability of human of common sense
+- anti Sybil (small grow of network) : /!\ not scalable a la "G1"
+- turst build over history 
+- The social network are fast mixing,
+  meaning that a random walk in the honest part of the network quickly approaches
+  the uniform distribution.
+
+
+even thought the technology is amaszing
+both have it wrong ... proving you are human make no sense
+ in an are of "AI amplified human" 
+ 
+ . moreoever a conscious can borrow an non human form
+   (our soul is NOT our physical person)
+ . on can deploy a TuckMachine (using hCaptcha) to solve flip chalenge of idena
+ . AI-resistant : human generated / common sense == limited in numbers == hackable
+
+## robustify link w/ automatic blockRing decoration !
+
+changing all url into a blockchain...
+(all keyword into a holoRing ... -> sementic web by construction :)
+
+source: url
+content: log
+snapshot trail & (spot)
+
+(link to archives : archive.is or perma.cc)
+
+see also: http://robustlinks.mementoweb.org/about/
+
+
 ## source tracking ...
 
+RCS keywords generalized
 remove '$qm: $' only is file match the source :)
 hence all the derived file points to it source-chain !
+
+## linker / shortcut / stats
+
+a la https://fblinker.com/ + https://perma.cc
+
+ see also : https://www.lifewire.com/shortening-long-links-3486603
+ 
+ GET+URL->shortkey
+
+.
+
+## apps + website gen 
+
++ glideapp + status 4 merge together
+
 
 ## security by fragility !
 
