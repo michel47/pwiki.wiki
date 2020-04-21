@@ -32,6 +32,11 @@ Yesterday was $YesterDate$
   - cristalization making a fluid solid : densification (except water expends!)
   - birthing : solidification of life == expension !
 
+
+  - ritualisation of cocreation :
+     - space for it : one topic and field connected dialog 
+     - make it live + tiktok to replicate
+
 ## Notes:
 
   - make some time tea w/ honey and sambuscus today
