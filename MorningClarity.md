@@ -1,8 +1,46 @@
+---
+# $Date: Tue Apr 21 06:06:35 CEST 2020$
+YesterDate: Thu Apr  9 06:20:32 CEST 2020$
+
+---
 # Morning Clarity
 
-Today is $Date: Thu Apr  9 06:20:32 CEST 2020$
+Today is $Date: {{HDATE}}$ : A prime Day
+Yesterday was $YesterDate$
 
-*Priority*: cleanup funds situation 
+# Insight:
+
+  - Theluric Healing
+     using earth frequency to heal 
+     like probiotic vs. ant-biotic (ncov2 is an earth anti-biotic)
+     (bad people are like earth cancer the proliferate on earth ressource
+      depleting)
+      
+  - data it neutral, observer is everthing 
+    
+    no good no bad, however becomes good or bad when observed
+    music in the stars etc...
+    resitance to change fear or unknown : make the change know the unknow : use a map !
+    
+  - power to receive someone : safe container, concil to speak your voice, healing
+
+  - awareness is key, with it tensileintegrity !
+  - all freq are needed to absorb impact (no weak point in the net)
+  - dense enery and light ones have a place in everything (full spectrum creation)
+     
+     
+  - cristalization making a fluid solid : densification (except water expends!)
+  - birthing : solidification of life == expension !
+
+## Notes:
+
+  - make some time tea w/ honey and sambuscus today
+
+  
+*Priority*:
+
+ - cleanup funds situation 
+   
 
  - move funds to US account via borderless bank
  - call tax office for negociating a recovery plan
@@ -12,6 +50,16 @@ Today is $Date: Thu Apr  9 06:20:32 CEST 2020$
 
 ## Technology insights
 
+## One article a day 
+
+## Yesterday
+
+  - $Prev: $
+
+<hr>
+
+## BackLog ...
+
  Dashboard:
    - IPFS [warning page][wp] w/ explanation for install
    - ledger form
@@ -20,12 +68,9 @@ Today is $Date: Thu Apr  9 06:20:32 CEST 2020$
    - buckets
    - single page : audio, video, memo, article, quicknote, code
 
-## Notes:
-
-   - let François et al. develop in [golang] if better than js !
-
-## One article a day
+## Pending articles
 
    - spread of an update #LoVID20
+
 
 [wp]: http://yoogle.com:8080/ipfs/
