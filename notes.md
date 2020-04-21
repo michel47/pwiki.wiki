@@ -4,6 +4,57 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+### artifacts filing ...
+
+https://www.one-tab.com/page/0EABtdfOQBicWA7ijvMLDQ
+
+source: https://github.com/Krysthal-Intelligence-Network/holoLedger/blob/master/tables/qm.md
+
+
+### use ads as notification space
+
+usually they are "placed" in the way : perfect for notification !
+
+
+### brain transfer 
+
+TheBrain revisited : 3 brains for collaboration and "drag-n-drop" of thoughts
+(yours,mine,master)
+
+
+### fibo or krysthal  ?
+
+The grid test !
+(using FFT to extract the grid ... then 12pts vs 10pts)
+i.e. different harmonic content
+
+.
+
+
+
+### Stenography using Jot language (
+
+any binary stream is a program :
+
+Petr Pudlák (https://cstheory.stackexchange.com/users/10336/petr-pudl%c3%a1k), What are the simplest turing-complete systems?, URL (version: 2013-07-03): https://cstheory.stackexchange.com/q/18235
+
+see also [*](https://en.wikipedia.org/wiki/Iota_and_Jot)
+
+as a side note [svg] is turing complete
+
+> SVG: PostScript is TC by design, but what about the more modern vector graphics image format, SVG, which is written as XML, a (usually) not-TC document language? SVG also allows a slow encoding of Rule 110 (SVG files can be made arbitrarily large) and so is as TC as anything else.
+> If that’s not enough, the SVG standard is large and occasionally horrifying: the (failed) SVG 1.2 standard tried to add to SVG images the ability to open raw network sockets.)
+
+[svg]: https://github.com/tom-p-reichel/svg-is-turing-complete
+.
+
+## PoE w/ leaves
+
+publish directory trees without leaves content...
+a/o replace leaves with wrapper for ACL / REDIRECT / warning / mutable
+mutable + spot = immutable
+
+(space-time machine)
 
 ## demoRing (parallel holoVerse)
 
