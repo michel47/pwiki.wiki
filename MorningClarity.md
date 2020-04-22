@@ -37,6 +37,9 @@ Yesterday was $YesterDate$
      - space for it : one topic and field connected dialog 
      - make it live + tiktok to replicate
 
+  - a journey is usefull if only you have a representation of where you are
+      i.e. if you have a map.
+
 ## Notes:
 
   - make some time tea w/ honey and sambuscus today
