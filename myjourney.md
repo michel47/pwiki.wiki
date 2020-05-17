@@ -11,6 +11,39 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+### Mon May 11 14:36:56 CEST 2020
+
+itchy eyes
+light headache
+soar thoat 
+urticare
+short breath on steady effort (flat bike ride)
+.
+
+### Sat Apr 25 04:44:38 CEST 2020
+ - goopy ichy eyes in the morning
+ - stuffy throat
+ - headache
+
+### Fri
+
+ - difficulties breathin at night
+ - sore throat
+ - dry eyes
+
+### Thu
+
+ - getting worse or get a mutation
+ - clay garlening, vits., Vita Fon water in eyes
+
+### Wed
+
+ - totally short of breath, biking outside
+ - worst than the first time
+ - starting the teas again
+
+### Tue
+
 ### Mon Apr 20 12:26:30 CEST 2020
 
  - woke up at 3am

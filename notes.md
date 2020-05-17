@@ -4,12 +4,105 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+### mutable files
+
+ * filestore place : filestore/:YYYY/:MM/:DD/:shard/:cname.:ext
+ * global inode: /media/KINODE/blocks/
+
+
+### mandalas :
+
+ http://thenewcode.com/1149/Orbital-Resonance-in-SVG
+ a/o
+ http://thenewcode.com/1141/Recursive-SVG-Designs-Part-1
+ 
+
+### oob channel to send code, view with xor "glasses" only
+
+http://thenewcode.com/1116/Put-On-The-Sunglasses-Frank-An-Interactive-with-SVG-Masks
+
+can be used are "turing test" as it will "identify"
+the owner... (global self sovereign ID to replace all CAPTCHA)
+
+http://thenewcode.com/1116/Put-On-The-Sunglasses-Frank-An-Interactive-with-SVG-Masks
+
+
+### holocompass 
+
+we direction to guide you 
+as in http://thenewcode.com/524/Lost-An-SVG-Compass-Rose-Generator
+
+.
+
+### bash w/ audio
+
+with swichable local or remote shell 
+for live co-coding...
+option for more than 2
+
+1. connect to a session (webRTC meeting place)
+2. pass the "bâton de command" 
+3. STDIN is send to selected bash, STDOUT is broadcasted w/ voice
+
+...
+
+(kinstart project)
+
+### holoavatar (federated over IPFS)
+
+using peerid,orcid,openid etc.
+see also [*](https://www.one-tab.com/page/HVNHlkE7S52jb3c3V-u_aA)
+
+.
+
+### federated server 
+
+ using dns to find out the server a la "libravatar"
+ 
+ dig +short SRV _avatars._tcp.EMAILDOMAIN
+ 0 0 80 avatars.example.com.
+
+### salty hash
+
+  use the salt before hashing the content,
+  where salt is the hash of filename keyed data
+  
+for instance in :
+{"data":"CAE=","links":[{"Cid":{"/":"QmYAXgX8ARiriupMQsbGXtKdDyGzWry1YV3sycKw1qqmgH"},"Name":"hello.txt","Size":0}]}
+salt = mhash2('hello.txt',"CAE=")
+
+the resulting multihash is "mf(salt=hash(alg1,name,data),7).mf(hash(alg2,content,salt),32-7)
+
+is it really useful ? ... any wrapper w/ a nonce is "salty" 
+
+
+### blockRing based compliance monitor
+
+use a spot tracker with hand-soap dispencer etc..
+with connected "cashier" with blockchain registered carrier
+
 ### artifacts filing ...
 
 https://www.one-tab.com/page/0EABtdfOQBicWA7ijvMLDQ
 
 source: https://github.com/Krysthal-Intelligence-Network/holoLedger/blob/master/tables/qm.md
 
+### 60s TikTok as a carep repository !
+
+pack content in frame at 24fps -> 24*60 = 1440 objects
+
+720p => 3.796GB of raw-data
+
+assuming 4bit per color it is still more than 1.8GB
+
+
+### PoW replaced by proof of "stream"
+
+ source resource cannot be deliver w/o stream ...
+ therefore it give us a proof of elapsed time.
+
+ a fast hashing farm can travel in its own future,
+ however has to slow down to everyone's pace to be part to everyone's reality
 
 ### use ads as notification space
 

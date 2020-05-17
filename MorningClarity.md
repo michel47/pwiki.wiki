@@ -1,6 +1,6 @@
 ---
-# $Date: Tue Apr 21 06:06:35 CEST 2020$
-YesterDate: Thu Apr  9 06:20:32 CEST 2020$
+# $Date: Thu Apr 23 04:52:56 CEST 2020$
+YesterDate: Thu Apr 23 04:52:31 CEST 2020
 
 ---
 # Morning Clarity
@@ -10,35 +10,15 @@ Yesterday was $YesterDate$
 
 # Insight:
 
-  - Theluric Healing
-     using earth frequency to heal 
-     like probiotic vs. ant-biotic (ncov2 is an earth anti-biotic)
-     (bad people are like earth cancer the proliferate on earth ressource
-      depleting)
-      
-  - data it neutral, observer is everthing 
-    
-    no good no bad, however becomes good or bad when observed
-    music in the stars etc...
-    resitance to change fear or unknown : make the change know the unknow : use a map !
-    
-  - power to receive someone : safe container, concil to speak your voice, healing
-
-  - awareness is key, with it tensileintegrity !
-  - all freq are needed to absorb impact (no weak point in the net)
-  - dense enery and light ones have a place in everything (full spectrum creation)
-     
-     
-  - cristalization making a fluid solid : densification (except water expends!)
-  - birthing : solidification of life == expension !
-
-
-  - ritualisation of cocreation :
-     - space for it : one topic and field connected dialog 
-     - make it live + tiktok to replicate
-
-  - a journey is usefull if only you have a representation of where you are
-      i.e. if you have a map.
+  - smart promises,s
+  - P2P functionality
+  - P2P engine
+  - one smart-neuron per node (fractal structure)
+  - particpatory pining with scale 0 - 100%
+  - freq. reward according
+  - building the "human organize"
+  - with ads place as our communication channel (no deceptive message anymore)
+  - kgi
 
 ## Notes:
 

@@ -1,5 +1,25 @@
 # my current pipeline
 
+## Open Items
+
+* IPMS auto install from .gqtools
+* holoContract
+* holoLedger page
+* holoTime (monotonic trustable time reference : P2Pserver)
+* holoLicense 
+
+* get_spot using a nonce in js-spot (same as in PoE/lib/IPMS.pm)
+
+* holoCode page (Fibo+Kryst)
+* holoSphere sub-page 
+    - sign/in
+    - profile
+    - dashboard
+    - gc-bank
+    - kin 
+      
+* ~/my/* sync up w/ mfs
+
 ## Wix
 
  * https://www.wix.com/account/sites
@@ -84,6 +104,13 @@ CERES coin forge:
 
 * alternative to Evernote:
    - https://www.techradar.com/news/software/the-best-free-alternatives-to-evernote-1324191
+* what are collaborative whiteboard tools / mindmapper
+* Ayoa https://youtu.be/k7ZOBuHw7Ts
+
+## mindmaps
+
+* https://atlas.mindmup.com/holomap/dashboard/index.html
+* https://atlas.mindmup.com/holomap/holomindmapper/index.html
 
 ## references
 
@@ -92,4 +119,5 @@ CERES coin forge:
 * https://emojipedia.org/people/
 * https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers
 * google gits : https://github.com/google?page=3
+
 

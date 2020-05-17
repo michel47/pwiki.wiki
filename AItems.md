@@ -1,5 +1,7 @@
 ## Action Items 
 
+(notes : task status)
+ help: :h vimwiki-mappings
 
 ## Questions & Actions
 
