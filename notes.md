@@ -1,8 +1,72 @@
-[#](#) Some Random Notes ... $Date: {{DATE}} $
+# Some Random Notes ... $Date: {{DATE}} $
 
 
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
+
+### identity as a NFT owned by a CU !
+
+
+
+
+
+### recently edited (w/ log in filestore)
+
+/my/recent/edited
+
+
+### gc-bank : believe in your future
+
+write yourself a check w/ GC-BANK 
+
+ creating abundance
+ 
+ 
+...
+
+### kilometer notes convention
+
+ s/.  /.\n/g
+ s/  */ /g
+ s/\n/&lt;br>\n/g
+
+### turning security upside down ?
+
+dont lock your own computer (in a jail),
+do the other way around
+
+put the outside in a box and set you free !
+
+(outbound w/o inbound ?)
+
+
+### "manual cache" a la decentralized / i.e local varnish/nynx
+
+  w/ extensive caching over IPFS and always hit "304" unless "manual miss" 
+  a sort of caching firewall
+  
+  run the internet in a jailbox !
+
+### gist-asciidoctor et al.
+
+data: .yml
+table: .csv
+text: / article / wiki : .md
+books: .asciidoc
+diagram: .dot .uml
+
+etherpad :
+  
+
+
+### new git hash
+
+use compress size in the blob header as it carries an entropy measure
+
+### 226
+
+ make a logger server using A-IM header
+ https://evertpot.com/http/226-im-used
 
 ### mutable files
 
