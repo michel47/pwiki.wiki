@@ -3,6 +3,15 @@
 
 my config file : [config.rb](config.rb)
 
+### Bugs ?
+
+It seems that my browser allways redirect me to create page 
+http://0.0.0.0:4567/create/new-page,
+
+How do I read the wiki from http://0.0.0.0:4567 ?
+
+
+### Misc. 
 I use this as a script for publishing my wiki:
 
 ```sh
