@@ -1,4 +1,4 @@
-# Personal Wiki
+## This is the home of personal wiki !
 
 
 my journey : [myjourney|here]
@@ -11,3 +11,11 @@ my journey : [myjourney|here]
 * [more on links][WikiLinks]
 * 
 * [[second page]]
+
+
+## notes 
+
+I use [gollum] to locally edit the page when I don't use [vimwiki] instead :)
+
+check out my [notes]
+
