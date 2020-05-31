@@ -9,7 +9,7 @@ my journey : [myjourney|here]
 * ``[Link text|WikiPage]`` [[vimwiki index page|index]] reverse_wikilink (gollum/github style)
 * [CamelCase] not supported
 * [more on links][WikiLinks]
-* 
+* ``[[WikiPage]]`` [[index]] holowiki style link
 * [[second page]]
 
 
