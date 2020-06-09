@@ -36,9 +36,9 @@ sub encode_base12 {
 # ---
 sub decode_base12 {
   use Math::BigInt;
-  my ($s) = @_; # δε 
-  #       0123456.012345678.012345678.01.01 0123456.012345678.012345678.01.01
-  $s =~ y/AIOTUXδ.BCDEFGHƐε.JKLMNPQRS.VW.YZ/:::::::.;;;;;;;;;.;;;;;;;;;.;;.;;/;
+  my ($s) = @_; # χ τε δε Χℰ ↊↋
+  #       0123456789.0123456789A.012345678.01.01 0123456789.0123456789A.012345678.01.01
+  $s =~ y/AIOTUχδXτ↊.BCDEFGHƐℰε↋.JKLMNPQRS.VW.YZ/::::::::::.;;;;;;;;;;;.;;;;;;;;;.;;.;;/;
   my $n = Math::BigInt->new(0);
   my $j = Math::BigInt->new(1);
   while($s ne '') {
@@ -53,4 +53,9 @@ sub decode_base12 {
   return $d;
 }
 ```
-
+<!--
+ mayan : base 20
+ https://en.wikipedia.org/wiki/Maya_numerals
+ 
+ 
+-->
