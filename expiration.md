@@ -9,9 +9,9 @@
 iglake.yandex.com.,*,TXT,"unverified"
 mgcombes.gmail.com.,*,TXT,
 
-essenctango.gmail.com.,*,TXT,2020.06.03 (good condition!)
 michel.iph.heliohost.org.,*,TXT,2020.06.24
 m69.iph.heliohost.org.,*,TXT,2020.07.25
+essenctango.gmail.com.,*,TXT,2020.07.02 (good condition!)
 iggyl.sniptext.com.,*,TXT,2020.07.31
 bring.sniptext.com.,*,TXT,2020.08.14
 union.gc-banktm.com.,*,TXT,2020.09.23

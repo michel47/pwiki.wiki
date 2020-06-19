@@ -1,5 +1,6 @@
 # noticed on the web ...
 
+* Open Intent: http://www.openintents.org/
 * Collaborative GeoMapping : earthx https://earthx.com/index.html
 * Perl Matrix Bot: https://github.com/aretaja/matrix_mbot
 * [banknotes](https://photos.google.com/share/AF1QipNPJZ2hrcU5cb77oz6nY8g6jaFkQvRq39rDAONj7MIbSgcfPng4p0vXHW11rZfmTQ?key=MjNlZkM1U09BT2Y5ZlptOWlJVzc4UVlXMk5lX0N3) by [andrei lipkin](https://www.linkedin.com/in/andrei-lipkin-✅-2073a59a)
