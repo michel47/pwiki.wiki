@@ -1,7 +1,17 @@
 # domains expiration dates ...
 
+
+xn--x78h.gq
+
 35.185.44.232 gitlab.io
 45.55.110.124 na-west1.surge.sh
+104.198.14.52 netlify.com
+
+,@,A,104.198.14.52
+,www,CNAME,acmetm.netlify.com
+,@,MX,10 mail.mailinator.com
+,contact,RP,"michel.mychelium.ml. ."
+,_dnslink,TXT,"dnslink=/ipns/QmNzufyrKrzzL3eqNKe6iuDV875SN1Egn2PkKeWxtpNeTk"
 
 ```csv
 #RP,*,type,date
@@ -9,17 +19,112 @@
 iglake.yandex.com.,*,TXT,"unverified"
 mgcombes.gmail.com.,*,TXT,
 
-michel.iph.heliohost.org.,*,TXT,2020.06.24
 m69.iph.heliohost.org.,*,TXT,2020.07.25
-essenctango.gmail.com.,*,TXT,2020.07.02 (good condition!)
 iggyl.sniptext.com.,*,TXT,2020.07.31
+michel.iph.heliohost.org.,*,TXT,2020.08.08
+essenctango.gmail.com.,*,TXT,2020-08-14 (good condition!)
 bring.sniptext.com.,*,TXT,2020.08.14
 union.gc-banktm.com.,*,TXT,2020.09.23
-evolution.gc-bank.org.,*,TXT,2020.09.30
+evolution.gc-bank.org.,*,TXT,2020.09.30 (good condition: 48)
 michelcombes.advancementofcivilizationeffort.org.,*,TXT,2020.11.01
-m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com)
+m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com as it is banned)
 ric.iph.heliohost.org.,*,TXT,2020.12.10
 omps.gc-bank.org.,*,TXT,2021.01.01
 
 # $Source: /my/documents/expiration-dates.txt$
 ```
+
+## pending, lost and broken ...
+# lost from m.combes@gc-bank.org
+atsm.tk,_expires,TXT,"2020-11-15"
+biobot.tk,_expires,TXT,"2020-11-15"
+gc-bank.tk,_expires,TXT,"2020-03-27"
+gcoin.mk,_expires,TXT,"2020-02-14"
+sunride.tk,_expires,TXT,"2020-02-14"
+unspam.tk,_expires,TXT,"2020-02-17"
+
+# lost from michel@iph.heliohost.org
+in-or-out.tk.,_expires,TXT,"24.06.2020"
+inorout.tk.,_expires,TXT,"24.06.2020"
+justicesm.ml,_expires,"2020-06-24"
+logsm.ml,_expires,TXT,"2020-06-24"
+safetysm.ml.,_expires,TXT,"24.06.2020"
+trustedtm.tk.,_expires,TXT,"24.06.2020"
+
+# lost from michelcombes@advancementofcivilizationeffort.org
+adlt.tk.,_expires,TXT,"20.10.2019"
+blockrings.tk.,contact,RP,"bring.sniptext.com. ."
+blockrings.tk.,_expires,TXT,"15.08.2020"
+iphs.ga.,_expires,TXT,"26.09.2019"
+iplt.tk.,_expires,TXT,"22.10.2019"
+#mutable.gq.,_expires,TXT,"21.10.2019"
+qrco.gq,*,TXT,"cancelled"
+sayitlouder.tk.,_expires,TXT,"19.10.2019"
+shared.gq.,_expires,TXT,"05.10.2019; now porn !"
+toxiq.tk.,_expires,TXT,"19.10.2019"
+united-earth.ga,_expires.TXT,"19.08.2019"
+worldy.gq.,_expires,TXT,"19.10.2019"
+worldy.ml.,_expires,TXT,"19.10.2019"
+xn--nw8h.tk.,_expires,TXT,"04.10.2019"
+xn--ug8h.gq.,_expires,TXT,"04.09.2019"
+
+# lost from gradual.moves@gmail.com
+bybtm.gq,_expires,TXT,"03.12.2019"
+bybtm.ml,_expires,TXT,"03.12.2019"
+bybtm.tk,_expires,TXT,"03.12.2019"
+gradual-quanta.gq,_expires,TXT,"03.12.2019"
+gradual-quanta.tk,_expires,TXT,"03.12.2019"
+uncsm.gq,_expires,TXT,"03.12.2019"
+wordstm.gq,_expires,TXT,"03.12.2019"
+
+# lost from essenctango@gmail.com
+essencetango.cf,_expired,TXT,"11.11.2019"
+essencetango.ga,@,TXT,"flagged abused: cancelled"
+essencetango.gq,@,TXT,"flagged abused: cancelled"
+essencetango.tk,_expired,TXT,"06.11.2019"
+xn--147h.ml|🆔.ml,_expired,TXT,"11.11.2019 taken ?"
+xn--147h.gq|🆔.gq,_expired,TXT,"11.11.2019 taken"
+mgctm.gq,@,TXT,"flagged abused: cancelled"
+RXTHM.ML,_expired,TXT,"14.09.2019"
+xn--ir8hop.cf,_expired,TXT,"06.11.2019"
+
+#loginsm.tk,@,TXT,"flagged abused: cancelled"
+bootstrap,@,TXT
+framasite.tk.,@,A,104.198.14.52
+framasite.tk.,@,MX,10 mail.mailinator.com
+framasite.tk.,@,TXT,dnslink=/ipns/QmNzufyrKrzzL3eqNKe6iuDV875SN1Egn2PkKeWxtpNeTk
+framasite.tk.,www,CNAME,cadavre-exquis-b5d9571.netlify.com
+healthium.ml,@,TXT,"got it"
+otltm.tk,@,TXT,"flagged abused: cancelled"
+responder™.mk,@,TXT (failed w/ mc@ace 0x08823 (*.102)"
+tmpl.gq,@,TXT,"available"
+tmpl.tk,@,TXT,"template"
+wealthium.ml,@,TXT,"got it"
+wealthium.tk
+
+# attempts to create domains ,@,A,104.198.14.52 TTL:86400
+abundance.gq,@,TXT,"Error: technical error (*.138)"
+asksm.ml,@,TXT,"ok"
+asksm.tk,@,TXT,"taken"
+brng.ml.,status,TXT,"available"
+buzz.tk, "taken"
+credentials.ml,@,TXT,"We were unable to verify you as a human"
+creds.ml,@,TXT,"taken"
+hellodoc.ml.,status,TXT,"available"
+http://itsm.gq
+mgcombes.ml.,*,TXT,"Error: technical error"
+omics.ml.,status,TXT,"taken"
+outage.ml,@,TXT,"Error: technical error"
+outage.ml,@,TXT,"We were unable to verify you as a human"
+provence.itsm.ml
+
+# broken
+COSMOSTV.ML,contact,RP,"evolution@gc-bank.org. ."
+mutable.gq.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. ."
+MUTABLES.TK.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. ."
+ONE--YDA2C72A.TK.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. ."
+signedtm.tk.,contact,RP,"mgcombes@gmail.com. ."
+TOXIK.ML.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. ."
+WEATHER-ON-DEMAND.GQ.,contact,RP,"mgcombes@gmail.com. ."
+
+

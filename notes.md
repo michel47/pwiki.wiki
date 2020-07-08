@@ -4,6 +4,14 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+
+### ACL and access management
+
+ACL based 
+Role based
+
+target share: sym-keys encrypted w/ public keys (add to metadata of file)
+
 ### a change.org avec valeur legale
 
 5G petition removed on change.org: https://127.0.0.1:8080/ipfs/QmUPYpnbu7x5i63SCrsVeAbvLsHWgiZxNkvU6nKSuAkLqW
