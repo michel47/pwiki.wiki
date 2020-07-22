@@ -7,7 +7,12 @@ I am documenting what I observed with my body, and misc. universe signs.
 ### This is how I feel after the LovID20 upgrade... (reverse order)
 
 
-2020.07.21.10.56.00: adminbacklog avoidance: cope mechanism ... sleepy, seek for food etc !
+2020.07.21.10.56.00:
+  adminbacklog avoidance: cope mechanism ... sleepy, seek for food etc !
+  powerlessness, wanna cry, misery, worth it, pain to move
+  immobilize, paralyzed, scared of outcome
+  
+
 2020.07.21.05.31.00: headache sore throat, (covid like symptoms)
 
 2020.07.19.01.03.51: ringing ears until 3am (stopped w/ bells)
