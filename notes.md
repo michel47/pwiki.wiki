@@ -4,6 +4,13 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+### site w/ "expirable" post-stramps"
+
+like "park-meters" !
+
+### DiT (true distributed GIT)
+
+using P2P for storing mutables... and STUN TURN "cafes" for repository "routing"
 
 ### ACL and access management
 
