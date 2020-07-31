@@ -1,0 +1,3 @@
+[submodule "GitJournal"]
+	path = GitJournal
+	url = git@github.com:michel47/GitJournal.git
