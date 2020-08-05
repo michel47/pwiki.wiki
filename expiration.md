@@ -1,57 +1,67 @@
 # domains expiration dates ...
 
+## xn--x78h.gq
 
-xn--x78h.gq
+### default value for records
 
-35.185.44.232 gitlab.io
-45.55.110.124 na-west1.surge.sh
-104.198.14.52 netlify.com
+#### static IPs:
+* 35.185.44.232 gitlab.io
+* 45 55 110 124](45.55.110.124) na-west1.surge.sh
+* 104.198.14.52 netlify.com
 
+```csv
 ,@,A,104.198.14.52
 ,www,CNAME,acmetm.netlify.com
 ,@,MX,10 mail.mailinator.com
 ,contact,RP,"michel.mychelium.ml. ."
 ,_dnslink,TXT,"dnslink=/ipns/QmNzufyrKrzzL3eqNKe6iuDV875SN1Egn2PkKeWxtpNeTk"
+```
 
 ```csv
 #RP,*,type,date
 .
 iglake.yandex.com.,*,TXT,"unverified"
-mgcombes.gmail.com.,*,TXT,
+mgcombes.gmail.com.,*,TXT,"banned"
 
-m69.iph.heliohost.org.,*,TXT,2020.07.25
-iggyl.sniptext.com.,*,TXT,2020.07.31
-michel.iph.heliohost.org.,*,TXT,2020.08.08
-essenctango.gmail.com.,*,TXT,2020-08-14 (good condition!)
-bring.sniptext.com.,*,TXT,2020.08.14
+iggyl@sniptext.com:@2gether.international.,*,TXT,2020.07.31
+bring.sniptext.com.,*,TXT,2020-09-01
+essenctango.gmail.com.,*,TXT,2020-09-14 (49 good condition!)
 union.gc-banktm.com.,*,TXT,2020.09.23
 evolution.gc-bank.org.,*,TXT,2020.09.30 (good condition: 48)
+michel.iph.heliohost.org.,*,TXT,2020-10-08
 michelcombes.advancementofcivilizationeffort.org.,*,TXT,2020.11.01
 m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com as it is banned)
 ric.iph.heliohost.org.,*,TXT,2020.12.10
 omps.gc-bank.org.,*,TXT,2021.01.01
+iggyl.sniptext.com.,*,TXT,2021-01-09
+m69.iph.heliohost.org.,*,TXT,2021-07-25 (banned)
 
 # $Source: /my/documents/expiration-dates.txt$
 ```
 
 ## pending, lost and broken ...
-# lost from m.combes@gc-bank.org
+### lost from m.combes@gc-bank.org
+```
 atsm.tk,_expires,TXT,"2020-11-15"
 biobot.tk,_expires,TXT,"2020-11-15"
 gc-bank.tk,_expires,TXT,"2020-03-27"
 gcoin.mk,_expires,TXT,"2020-02-14"
 sunride.tk,_expires,TXT,"2020-02-14"
 unspam.tk,_expires,TXT,"2020-02-17"
+```
 
-# lost from michel@iph.heliohost.org
+### lost from michel@iph.heliohost.org
+```
 in-or-out.tk.,_expires,TXT,"24.06.2020"
 inorout.tk.,_expires,TXT,"24.06.2020"
 justicesm.ml,_expires,"2020-06-24"
 logsm.ml,_expires,TXT,"2020-06-24"
 safetysm.ml.,_expires,TXT,"24.06.2020"
 trustedtm.tk.,_expires,TXT,"24.06.2020"
+```
 
-# lost from michelcombes@advancementofcivilizationeffort.org
+### lost from michelcombes@advancementofcivilizationeffort.org
+```
 adlt.tk.,_expires,TXT,"20.10.2019"
 blockrings.tk.,contact,RP,"bring.sniptext.com. ."
 blockrings.tk.,_expires,TXT,"15.08.2020"
@@ -67,8 +77,10 @@ worldy.gq.,_expires,TXT,"19.10.2019"
 worldy.ml.,_expires,TXT,"19.10.2019"
 xn--nw8h.tk.,_expires,TXT,"04.10.2019"
 xn--ug8h.gq.,_expires,TXT,"04.09.2019"
+```
 
-# lost from gradual.moves@gmail.com
+### lost from gradual.moves@gmail.com
+```
 bybtm.gq,_expires,TXT,"03.12.2019"
 bybtm.ml,_expires,TXT,"03.12.2019"
 bybtm.tk,_expires,TXT,"03.12.2019"
@@ -76,8 +88,10 @@ gradual-quanta.gq,_expires,TXT,"03.12.2019"
 gradual-quanta.tk,_expires,TXT,"03.12.2019"
 uncsm.gq,_expires,TXT,"03.12.2019"
 wordstm.gq,_expires,TXT,"03.12.2019"
+```
 
-# lost from essenctango@gmail.com
+### lost from essenctango@gmail.com
+```
 essencetango.cf,_expired,TXT,"11.11.2019"
 essencetango.ga,@,TXT,"flagged abused: cancelled"
 essencetango.gq,@,TXT,"flagged abused: cancelled"
@@ -87,8 +101,26 @@ xn--147h.gq|🆔.gq,_expired,TXT,"11.11.2019 taken"
 mgctm.gq,@,TXT,"flagged abused: cancelled"
 RXTHM.ML,_expired,TXT,"14.09.2019"
 xn--ir8hop.cf,_expired,TXT,"06.11.2019"
+```
 
-#loginsm.tk,@,TXT,"flagged abused: cancelled"
+### lost from mgcombes@gmail.com
+```
+iuris.gq,_expired,TXT,"10.02.2020"
+mutables.tk,_expired,TXT,"10.02.2020"
+workmeeter.ml,_expired,TXT,"10.02.2020"
+weather-on-demand.gq,_expired,TXT,10/02/2020
+pending.cf,_expired,TXT,10/02/2020
+provable.tk,_expired,TXT, 10/02/2020
+projectstm.gq,_expired,TXT, 10/02/2020
+projectstm.tk,_expired,TXT, 10/02/2020
+le-vrai-debat.ml,_expired,TXT,10/02/2020
+smart-litigation.ml,_expired,TXT, 10/02/2020
+signedtm.tk,_expired,TXT, 10/02/2020
+u-nion.info,_expired,TXT, 22/07/2020
+```
+
+###loginsm.tk,@,TXT,"flagged abused: cancelled"
+```
 bootstrap,@,TXT
 framasite.tk.,@,A,104.198.14.52
 framasite.tk.,@,MX,10 mail.mailinator.com
@@ -101,8 +133,10 @@ tmpl.gq,@,TXT,"available"
 tmpl.tk,@,TXT,"template"
 wealthium.ml,@,TXT,"got it"
 wealthium.tk
+```
 
-# attempts to create domains ,@,A,104.198.14.52 TTL:86400
+### attempts to create domains ,@,A,104.198.14.52 TTL:86400
+```
 abundance.gq,@,TXT,"Error: technical error (*.138)"
 asksm.ml,@,TXT,"ok"
 asksm.tk,@,TXT,"taken"
@@ -117,8 +151,10 @@ omics.ml.,status,TXT,"taken"
 outage.ml,@,TXT,"Error: technical error"
 outage.ml,@,TXT,"We were unable to verify you as a human"
 provence.itsm.ml
+```
 
-# broken
+### broken
+```
 COSMOSTV.ML,contact,RP,"evolution@gc-bank.org. ."
 mutable.gq.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. ."
 MUTABLES.TK.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. ."
@@ -126,5 +162,12 @@ ONE--YDA2C72A.TK.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. 
 signedtm.tk.,contact,RP,"mgcombes@gmail.com. ."
 TOXIK.ML.,contact,RP,"michelcombes@advancementofcivilizationeffort.org. ."
 WEATHER-ON-DEMAND.GQ.,contact,RP,"mgcombes@gmail.com. ."
+```
+
+### EXPIRED !
+```
+u-nion.info
+2gether.international
+```
 
 
