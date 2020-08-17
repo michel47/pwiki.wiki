@@ -24,7 +24,7 @@ iglake.yandex.com.,*,TXT,"unverified"
 mgcombes.gmail.com.,*,TXT,"banned"
 
 iggyl@sniptext.com:@2gether.international.,*,TXT,2020.07.31
-bring.sniptext.com.,*,TXT,2020-09-01
+bring.sniptext.com.,*,TXT,2020-09-01 (39: banned 0x08823)
 essenctango.gmail.com.,*,TXT,2020-09-14 (49 good condition!)
 union.gc-banktm.com.,*,TXT,2020.09.23
 evolution.gc-bank.org.,*,TXT,2020.09.30 (good condition: 48)
@@ -34,12 +34,32 @@ m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com as it is banned)
 ric.iph.heliohost.org.,*,TXT,2020.12.10
 omps.gc-bank.org.,*,TXT,2021.01.01
 iggyl.sniptext.com.,*,TXT,2021-01-09
-m69.iph.heliohost.org.,*,TXT,2021-07-25 (banned)
+m69.iph.heliohost.org.,*,TXT,2021-07-25 (banned 0x08823)
 
 # $Source: /my/documents/expiration-dates.txt$
 ```
 
-## pending, lost and broken ...
+### pending, lost, broken and attempts to create domains 
+```
+@,A,104.198.14.52 TTL:86400
+re.solver.*
+cahiers.ml (for client's accountancy)
+abundance.gq,@,TXT,"Error: technical error (*.138)"
+asksm.ml,@,TXT,"ok"
+asksm.tk,@,TXT,"taken"
+brng.ml.,status,TXT,"available"
+buzz.tk, "taken"
+credentials.ml,@,TXT,"We were unable to verify you as a human"
+creds.ml,@,TXT,"taken"
+hellodoc.ml.,status,TXT,"available"
+http://itsm.gq
+mgcombes.ml.,*,TXT,"Error: technical error"
+omics.ml.,status,TXT,"taken"
+outage.ml,@,TXT,"Error: technical error"
+outage.ml,@,TXT,"We were unable to verify you as a human"
+provence.itsm.ml
+```
+
 ### lost from m.combes@gc-bank.org
 ```
 atsm.tk,_expires,TXT,"2020-11-15"
@@ -135,23 +155,6 @@ wealthium.ml,@,TXT,"got it"
 wealthium.tk
 ```
 
-### attempts to create domains ,@,A,104.198.14.52 TTL:86400
-```
-abundance.gq,@,TXT,"Error: technical error (*.138)"
-asksm.ml,@,TXT,"ok"
-asksm.tk,@,TXT,"taken"
-brng.ml.,status,TXT,"available"
-buzz.tk, "taken"
-credentials.ml,@,TXT,"We were unable to verify you as a human"
-creds.ml,@,TXT,"taken"
-hellodoc.ml.,status,TXT,"available"
-http://itsm.gq
-mgcombes.ml.,*,TXT,"Error: technical error"
-omics.ml.,status,TXT,"taken"
-outage.ml,@,TXT,"Error: technical error"
-outage.ml,@,TXT,"We were unable to verify you as a human"
-provence.itsm.ml
-```
 
 ### broken
 ```
