@@ -5,6 +5,8 @@
 * Michel's 1st Session : [here][1] (suppressed grief, sadness)
 * Michel's 2nd Session : [there][2] (give life a second chance)
 * Michel's 3rd Session : [there][3] (process emotion in realtime from a sacred place)
+* Michel's 4th Session : [there][4]
+* Michel's 5th Session : [there][5]
 
 ## pain: not being there for kids 
 ##  guild: about the give up

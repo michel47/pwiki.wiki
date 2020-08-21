@@ -18,7 +18,7 @@ this other one for cypher.
 
 
 ```
-symbols are as hard to remenber as a secure password ... many people might choose consecutive symbols and 2 or 3 color max (probly in order too as human memory is bad are memorizing order) ... this card make is so much easier to brute-force a password a "literally thousands"  is very weak with modern computing. 
+symbols are as hard to remember as a secure password ... many people might choose consecutive symbols and 2 or 3 color max (probly in order too as human memory is bad are memorizing order) ... this card make is so much easier to brute-force a password a "literally thousands"  is very weak with modern computing. 
 Would protect you cryptoWallet with this ?
 --- definitely not !
 ```

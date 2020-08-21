@@ -3,4 +3,4 @@
 {document all ipfs perl API}
 
 
-See also [C#](https://richardschneider.github.io/net-ipfs-core/api/Ipfs.MultiHash.html)
+See also [C#](https://github.com/richardschneider/net-ipfs-core/)

@@ -1,7 +1,17 @@
 ## Action Items 
 
 (notes : task status)
- help: :h vimwiki-mappings
+ [Help](Help): :h vimwiki-mappings
+ 
+ 
+## Upgrade
+
+1. [healing](healing)
+1. [backlog](backlog)
+1. http://localhost:8088/michelc/Documents/upgrade
+2. https://mensuel.framapad.org/p/michel-upgrade
+3. 
+4. https://mensuel.framapad.org/p/holoActions
  
 ## Friday Meeting Prep.
 
