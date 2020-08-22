@@ -18,6 +18,7 @@ something similar to
    - audio (a la mumble)
  - optional video conf jitsi or zoom 
 
+AND using the "zero-bw" concept (on-demand connection)
 
 
 
