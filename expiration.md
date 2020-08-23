@@ -24,11 +24,11 @@ iglake.yandex.com.,*,TXT,"unverified"
 mgcombes.gmail.com.,*,TXT,"banned"
 
 iggyl@sniptext.com:@2gether.international.,*,TXT,2020.07.31
-bring.sniptext.com.,*,TXT,2020-09-01 (39: banned 0x08823)
 essenctango.gmail.com.,*,TXT,2020-09-14 (49 good condition!)
 union.gc-banktm.com.,*,TXT,2020.09.23
 evolution.gc-bank.org.,*,TXT,2020.09.30 (good condition: 48)
 michel.iph.heliohost.org.,*,TXT,2020-10-08
+bring.sniptext.com.,*,TXT,2020-10-19 (39: banned 0x08823)
 michelcombes.advancementofcivilizationeffort.org.,*,TXT,2020.11.01
 m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com as it is banned)
 ric.iph.heliohost.org.,*,TXT,2020.12.10
