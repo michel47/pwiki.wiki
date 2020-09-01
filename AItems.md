@@ -3,6 +3,8 @@
 AI: (notes : task status)
  [Help](Help): :h vimwiki-mappings
 
+check [WIP](WIP) and [WAWOI](WAWOI)
+
 
 ## on the plate:
 

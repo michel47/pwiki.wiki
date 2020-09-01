@@ -1,7 +1,7 @@
 #
 
 tic=$(date +%s)
-ipfs add -w *.md qm.log | tee added.log
+ipfs add -w *.md qm.log | perl -S stamped.pl | tee added.log
 qm=$(tail -1 added.log | cut -d' ' -f 2)
 echo $tic: $qm >> qm.log
 if  curl -I 0.0.0.0:4567; then
