@@ -4,6 +4,16 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+### protected by "resonnance"
+
+ - digital protection 
+ - DNA (KiQ)
+ - emotions (iQ)
+ - universal laws (politic / passport ...)
+ - cosmic laws
+ - heart mind, body, soul (light Q)
+
+
 ### site w/ "expirable" post-stramps"
 
 like "park-meters" !
