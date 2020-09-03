@@ -18,15 +18,16 @@
 ```
 
 ```csv
+# https://my.freenom.com/clientarea.php?action=domains&orderby=nextexpirydate
 #RP,*,type,date
 .
 iglake.yandex.com.,*,TXT,"unverified"
 mgcombes.gmail.com.,*,TXT,"banned"
 
 iggyl@sniptext.com:@2gether.international.,*,TXT,2020.07.31
-essenctango.gmail.com.,*,TXT,2020-09-14 (49 good condition!)
 union.gc-banktm.com.,*,TXT,2020.09.23
 evolution.gc-bank.org.,*,TXT,2020.09.30 (good condition: 48)
+essenctango.gmail.com.,*,TXT,2020-10-02 (49 good condition!)
 michel.iph.heliohost.org.,*,TXT,2020-10-08
 bring.sniptext.com.,*,TXT,2020-10-19 (39: banned 0x08823)
 michelcombes.advancementofcivilizationeffort.org.,*,TXT,2020.11.01
