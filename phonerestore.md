@@ -31,3 +31,5 @@ download whatsapp,telegram,jitsi,textnow,skype,zoom
 (abort on kype and zoom)
 download sunrise id check ... still going on at 16:55pm !
 
+
+! fixed on 2020.09.03.06.45.50
