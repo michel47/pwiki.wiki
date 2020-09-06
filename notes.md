@@ -4,6 +4,21 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+
+### universal law
+ - law polarity
+ (frequencies give the keys)
+
+ - security is always from 2 points for KIO
+ - system is open, each sphere is autonomous and have its own "law policing" intelligence
+ - smart-contract can provide "zero-knowledge-proof" you abide by a contract :
+    opening "verse" for you to join
+
+ - holoKit doc on "readthedocs.org"
+
+ - star tail (your journey / star map)
+
+
 ### protected by "resonnance"
 
  - digital protection 

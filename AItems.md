@@ -3,32 +3,16 @@
 AI: (notes : task status)
  [Help](Help): :h vimwiki-mappings
 
-check [WIP](WIP) and [WAWOI](WAWOI)
-
 
 ## on the plate:
 
 
 ### logo
-- flame w/ golden frame geom : for kind trust + mother fund
-- make merkaba thinner
-- 
+- [x] flame w/ golden frame geom : for kind trust + mother fund
+- [x] make merkaba thinner
+- [x] down triangle (or up)
 
 
-### universal law
- - law polarity
- (frequencies give the keys)
-
- 
-
- - security is 
- - system is open, each sphere is autonomous and have its own "law policing" intelligence
- - smart-contract can provide "zero-knowledge-proof" you abide by a contract :
-    opening "verse" for you to join
-
- - star tail (your journey / star map)
-
- 
 ## Upgrade
 
 1. [healing](healing)
