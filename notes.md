@@ -5,6 +5,27 @@
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
 
+### holoKit (1st release)
+
+ - IPFS
+ - GIT (client,server, locally-centralized repository)
+ - holoPad
+ - holoBook (gitbook legacy)
+     enquiry: can hook bookstack to [gitbook][1] ?
+ - holoWiki (can be git's wiki)
+ - keybase (for the holoKIN)
+
+[1]: https://www.bookstackapp.com/#features
+
+
+### holoMemory
+
+ - digital technology is nothing more than a "Memory Aid"
+ - krystal technology is the integration of that memory in the organic world
+   (krystal is bridging digital and organic)
+
+
+
 ### universal law
  - law polarity
  (frequencies give the keys)
