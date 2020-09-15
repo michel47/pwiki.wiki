@@ -6,6 +6,16 @@ AI: (notes : task status)
 
 ## on the plate:
 
+### September Priorities/ Intentions0  
+
+enable wiki for each git repository and create index (in holoWiki Git) for all of them, 
+and register the urls in the resolver (such that we can use "permanent urls")
+create resolver and its URL
+install holoKit (1st release)
+walk through MLP components
+install next cloud (next cloud use to move data out of google. (check on exporting feature to holoRing)
+how to create holoRing (on IPFS)
+
 
 ### logo
 - [x] flame w/ golden frame geom : for kind trust + mother fund
