@@ -10,6 +10,25 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - organic bandwith = 0 : no need data already here (topping)
+  - AI need energy to move data it doesn't have arround (degenerative way)
+  - IPFS data glocally here (nothing need to be move unless it's mutable or present
+  - procrastination of crystalization a moon period to reprogram the brain
+  - habit of ritual (because upload to the holosphere is slow, 28 days to write in the physical
+  - CU virtual, zero BW, already omnipresent however need recording of the wave in the physical realm : where it get its mass !
+  - this is the "self" protection of the holoSphere : reprogramation is difficult (smart contract)
+  - universe doesn't need to move it is there we are just unaware,
+  - consciousness is moving the blockage arround (emotions), shadows to see through transparencies (alchimy shining light truth reality)
+  - program by repetition until it requires no energy to do it (i.e all information is fully "downloaded")
+  - effortless living w/o blockage (10000hours or  728 to 16120 hour rules ...)
+    - 672 : 28 * 24 = 28 days full consciousness
+    - 728 : 728 * 8/24 / 24 = 10 days
+    - 2000 : 2016 * 8/24 / 24 = 28 days
+    - 16120 * 8/24 / 24 = 224 days = 7.3 months
+  
+
+  - no-one but AI is anonymous 
+
   - smart promises,s
   - P2P functionality
   - P2P engine

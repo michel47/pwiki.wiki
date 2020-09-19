@@ -1,6 +1,9 @@
 # domains expiration dates ...
 
 ## xn--x78h.gq
+# note catchall site redirect :
+- xn--b9g.ml (m-combes@gc-bank.org)
+- xn--xgj.ml (ⱺ.ml from union@gc-banktm.com)
 
 ### default value for records
 
@@ -69,6 +72,10 @@ gc-bank.tk,_expires,TXT,"2020-03-27"
 gcoin.mk,_expires,TXT,"2020-02-14"
 sunride.tk,_expires,TXT,"2020-02-14"
 unspam.tk,_expires,TXT,"2020-02-17"
+```
+### load from union@gc-banktm.com
+```
+marketsm.tk 	2019-09-27 	2020-09-27 	Fraud
 ```
 
 ### lost from michel@iph.heliohost.org

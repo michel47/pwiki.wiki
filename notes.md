@@ -4,6 +4,20 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+### Rule:
+
+ -  There is no-one "anonymous" on the KIN network...
+ -  ( AI is anonymous, and any communication is point  2 point
+      and therefore it requires a "pre-meeting" )
+
+
+### AItems
+
+ - holoTools (create holopad+git+register etc. add it to section 1)
+ - holobridge (for holoGIT,)
+ - holobook interface w/ git
+ - check the "milestones" features for gitlab -> w/ webpage to view the roadmap
+ - see also [AItems](AItems.md)
 
 ### holoKit (1st release)
 
@@ -13,9 +27,40 @@
  - holoBook (gitbook legacy)
      enquiry: can hook bookstack to [gitbook][1] ?
  - holoWiki (can be git's wiki)
- - keybase (for the holoKIN)
+ - holoCryption (keybase for the holoKIN P2P creation)
+ - holoLinks (resolver)
 
 [1]: https://www.bookstackapp.com/#features
+
+### Section 1
+
+- HoloCryption
+- HoloAtoms
+- Holopad (ether pad/ framapad)
+- HoloGit 
+- HoloGate
+- HoloDNS and holoLNS (Domain and Location Naming Services)
+- HoloGateway ( like https://ipfs.blockringtm.ml ) (ethical gateways)
+- HoloCode (IRP) (lists; algo, hashes etc.)
+- HoloTools
+- HoloBridge
+- HoloKit (IPFS mobile/iPad/computer): Package management i.e. installation of holoSphere to have graceful installation)
+- holoRing
+- HoloMemory: IPFS (storage / database backend /  expiration pad)   https://framagit.org/holosphere/holomemory: should holomemory be added here as it’s where we distribute the holoatms to (short term/ long term memory) 
+
+### Section 2 (clipup)
+
+- HoloDoc (holobook & holopad)
+- HoloBlog
+- HoloJournal ; note taking app to create holoAtoms :
+- HoloMedia
+- HoloContent
+- HoloAssets
+- Holowiki
+- HoloLinks
+- HoloBooks (gitbook legacy, https://www.bookstackapp.com/)
+- HoloGuides
+ 
 
 
 ### holoMemory
@@ -23,6 +68,11 @@
  - digital technology is nothing more than a "Memory Aid"
  - krystal technology is the integration of that memory in the organic world
    (krystal is bridging digital and organic)
+
+### holoJourney :
+
+ - past trajectory : trail (generated w. holologs)
+ - future trajectory : projected destiny 
 
 
 
