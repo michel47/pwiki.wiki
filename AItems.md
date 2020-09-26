@@ -6,7 +6,7 @@ AI: (notes : task status)
 
 ## on the plate:
 
-### September Priorities/ Intentions0  
+### September Priorities/ Intentions  
 
 enable wiki for each git repository and create index (in holoWiki Git) for all of them, 
 and register the urls in the resolver (such that we can use "permanent urls")

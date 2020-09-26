@@ -1,6 +1,6 @@
 # Work - in - progress
 
-### PoR:
+### [PoR]:
 
 * holoGit (see [DevNotes])
 * holoKit

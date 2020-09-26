@@ -3,7 +3,7 @@
 # main items
 
  - [[WIP]] & [[Today]]
- - [[AItems|action list]] & [[agenda]], & [[Tasks]]
+ - [[action list|AItems]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[pmjournal]]
  - [[holowiki]]
  - [[knowledge]] db, [[workflowy]], and other "[[akashic]]" systems
@@ -21,7 +21,7 @@
    - [profiles](profiles)
    - [[file://mnt/usb/websites/netlify/presencesm.tk/DNSrecord.csv|DNS zones]]
    - IPFS network
-     - bootstrap [[IPFSboot|addresses]]
+     - bootstrap [[addresses|IPFSboot]]
    - [[youtube-clips|Youtube]]
      - download: [[file://home/iggy/Downloads/YTlist.sul|YTlist]]
    - [watchlist](watchlist)

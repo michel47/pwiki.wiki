@@ -1,6 +1,6 @@
 ## My knowledge base
 
-    * [[Tasks]] -- things to be done *Today*
+    * [[Tasks]] -- things to be done *[today]*
     * [[SomeDay]] -- things to be done _tomorrow_!!!
     * meeting [[minutes]]
     * [[minichain]]
