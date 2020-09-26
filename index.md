@@ -2,6 +2,7 @@
 
 # main items
 
+ - [[WIP]] & [[Today]]
  - [[AItems|action list]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[pmjournal]]
  - [[holowiki]]
