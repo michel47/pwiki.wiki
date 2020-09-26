@@ -11,7 +11,7 @@ Yesterday was $YesterDate$
 
 ## Notes:
 
-  - make some time tea w/ honey and sambuscus today
+  - make some thyme tea w/ honey and sambuscus today
 
   
 *Priority*:
@@ -55,6 +55,9 @@ Yesterday was $YesterDate$
   - kgi
 
 ## Technology insights
+
+  - encryption as "<span src={{qmhash}} class=enc>{{qmhash}}<span>"
+  - keyrings served at document owner's node
 
 ## Business insights
 
