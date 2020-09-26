@@ -8,6 +8,20 @@ YesterDate: Thu Apr 23 04:52:31 CEST 2020
 Today is $Date: {{HDATE}}$ : A prime Day
 Yesterday was $YesterDate$
 
+
+## Notes:
+
+  - make some time tea w/ honey and sambuscus today
+
+  
+*Priority*:
+
+ - cleanup funds situation 
+ - move funds to US account via borderless bank
+ - call tax office for negociating a recovery plan
+ - [[backlog]] do one thing a day
+ - call dad :encode:[+33 492 51 5377](callto:+33492515377) or +33 679 63 3201:clear:
+
 # Insight:
 
   - organic bandwith = 0 : no need data already here (topping)
@@ -37,25 +51,18 @@ Yesterday was $YesterDate$
   - freq. reward according
   - building the "human organize"
   - with ads place as our communication channel (no deceptive message anymore)
+  - replace all images as notify area once they fall below a ranking threshold
   - kgi
 
-## Notes:
-
-  - make some time tea w/ honey and sambuscus today
-
-  
-*Priority*:
-
- - cleanup funds situation 
-   
-
- - move funds to US account via borderless bank
- - call tax office for negociating a recovery plan
- - [[backlog]] do one thing a day
- - call dad :encode:[+33 492 51 5377](callto:+33492515377) or +33 679 63 3201:clear:
-
-
 ## Technology insights
+
+## Business insights
+
+- web of trust (if "untrusted" FoF then propose option to by trust)
+- leading to an economy w/o the cost of trust :
+  you buy it ahead of time at known cost
+- don't pay advertizer w/ your data (use privacy aware systems)
+- advertizers are "rent extractor" using your own data
 
 ## One article a day 
 
@@ -74,6 +81,8 @@ Yesterday was $YesterDate$
    - w/ time logger
    - buckets
    - single page : audio, video, memo, article, quicknote, code
+ - add "nshash" (a la ipns)
+ - add chameleon hash to IPFS
 
 ## Pending articles
 
