@@ -25,21 +25,24 @@ git pull
 gittop=$(git rev-parse --show-toplevel)
 gitid=$(git rev-parse --short HEAD)
 git add index.md notes.md ideas.md mywiki.md
+gituser
 commit_msg
-git commit -a -m "$msg"
+git commit -a -uno -m "$msg"
 
 # --------------------------
 git add today.md WIP.md WAWOI.md PoR.md AItems.md Tasks.md
+gituser
 commit_msg
-git commit -a -m "$msg"
-
-git add ThisWeekAdmin.md CaptainJournal.md
-commit_msg
-git commit -a -m "$msg"
+git commit -a -uno -m "$msg" --author=$USER
 
 git upgrade.md healing.md backlog.md pmjournal.md steps.md
 commit_msg
-git commit -a -m "$msg"
+git commit -a -uno -m "$msg" --author=$USER
+
+gituser
+git add ThisWeekAdmin.md CaptainJournal.md
+commit_msg
+git commit -a -uno -m "$msg"
 # --------------------------
 git push
 
@@ -50,7 +53,7 @@ gittop=$(git rev-parse --show-toplevel)
 gitid=$(git rev-parse --short HEAD)
 git add mynotes.md
 commit_msg
-git commit -a
+git commit -a -uno -m "$msg" --author="Michel C <michelc@gc-bank.org>"
 git push
 
 cd $HOME/repo/gitea/journal
@@ -59,5 +62,5 @@ gittop=$(git rev-parse --show-toplevel)
 gitid=$(git rev-parse --short HEAD)
 git add PAItems.md PLedger.md PNotes.md Bills.md
 commit_msg
-git commit -a -m "$msg"
+git commit -a -uno -m "$msg" --author="Michel C <michelc@gc-bank.org>"
 
