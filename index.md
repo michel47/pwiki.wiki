@@ -5,6 +5,8 @@
  - [[WIP]] & [[Today]]
  - [[action list|AItems]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[pmjournal]]
+ - Personal Wiki on [Gitea](http://localhost:3000/michelc) : <http://localhost:3000/michelc/journal/wiki/_pages>
+
  - [[holowiki]]
  - [[knowledge]] db, [[workflowy]], and other "[[akashic]]" systems
  - [documents](documents)
