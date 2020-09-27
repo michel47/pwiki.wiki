@@ -14,10 +14,10 @@ parent: $gitid
 `git --no-pager status -v -b --ignore-submodules=untracked | grep -e '^index ' | sed -e 's/^index/ /'`
 changes: http://localhost:8080/ipfs/$qm
 EOM
+)
 echo "msg: |-"
 echo "$msg" | sed -e 's/^/  /'
 echo '.'
-)
 }
 # ---------------------------------------------------------------------
 cd $HOME/pwiki
