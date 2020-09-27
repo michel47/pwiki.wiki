@@ -22,7 +22,7 @@ echo '.'
 # ---------------------------------------------------------------------
 cd $HOME/pwiki
 git pull
-gittop=$(git rev-parse --show-toplevel)
+gittop=$(git rev-parse --show-toplevel) && echo top: $gittop
 gitid=$(git rev-parse --short HEAD)
 git add index.md notes.md ideas.md mywiki.md
 gituser
@@ -49,7 +49,7 @@ git push
 # ---------------------------------------------------------------------
 cd $HOME/pwiki/GitJournal
 git pull
-gittop=$(git rev-parse --show-toplevel)
+gittop=$(git rev-parse --show-toplevel) && echo top: $gittop
 gitid=$(git rev-parse --short HEAD)
 git add mynotes.md
 commit_msg
@@ -58,7 +58,7 @@ git push
 
 cd $HOME/repo/gitea/journal
 git pull
-gittop=$(git rev-parse --show-toplevel)
+gittop=$(git rev-parse --show-toplevel) && echo top: $gittop
 gitid=$(git rev-parse --short HEAD)
 git add PAItems.md PLedger.md PNotes.md Bills.md
 commit_msg
