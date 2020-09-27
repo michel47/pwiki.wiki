@@ -2,12 +2,14 @@
 
 # Daily Routine :
 date=$(date +%Y-%m-%d)
-
+ver=$(perl -S version -a $0 | xyml scheduled)
+echo ver: $ver
 commit_msg()
 {
 qm=$(git status -v -uno | ipfs add -Q -pin=false)
+ns=$(perl -S nid.pl "urn:ipfs:$qm")
 msg=$(cat <<EOM
-daily check-in $qm ($date)
+daily check-in $ver ns:$nid ($date)
 top: $gittop
 `git status -s -b -uno --ignore-submodules=untracked`
 parent: $gitid
