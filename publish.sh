@@ -35,7 +35,7 @@ gituser
 commit_msg
 git commit -a -uno -m "$msg" --author=$USER
 
-git upgrade.md healing.md backlog.md pmjournal.md steps.md
+git add upgrade.md healing.md backlog.md pmjournal.md steps.md
 commit_msg
 git commit -a -uno -m "$msg" --author=$USER
 
