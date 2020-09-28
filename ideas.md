@@ -1,5 +1,8 @@
 # ideas ...
 
+- new file system w/ a "frontstore" and a "backstore" for mutable/immutable navigation,
+  discovery/search
+
 - all traffic lights to have "wildlive" sensors for them tp safely cross !
   (see https://openspacetrust.org/wildlife-linkages-program/)
 - ipfs cache a la https://raw.githack.com

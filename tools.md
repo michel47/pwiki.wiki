@@ -1,10 +1,13 @@
 # tools I use
 
-
  - the essentials : https://www.one-tab.com/page/DHnbe1NpTuSJsAGq1dZvHA
    - framatools : https://framasoft.org/
    - vimwiki : https://vimwiki.github.io/
- - 
+ - *nix tools
+   - perl
+   - bash
+   - git
+
  - [github](github)
  - dbug
    - linkpreview API: https://my.linkpreview.net/
@@ -49,14 +52,22 @@
    - [[holoTube]]
    - tiktok, facebook, - twitter, instagram, pinterest, youtube, periscope,
  - project management
-   - wonderlist.txt, todo.txt, trello, workflowy
+   - wonderlist.txt, todo.txt, trello, workflowy, clickup, notion
  - shared storage: dropbox, gdrive, onedrive
    - [[holostore]]
 
  - decision / governance : [[hologov]], loomio, ricord
 
+## media, design, websites
+
+ * pandoc
+ * jekyll
+
+ 
+
 ## noticed [[noticed|...]]
 
+ * slides: S5, reveal.js, slidy, slideous
 
 ### other referenced links (md)
 
