@@ -3,24 +3,38 @@
 AI: (notes : task status)
  [Help](Help): :h vimwiki-mappings
 
+## September Priorities/ Intentions  
+
+ 1. slides presentation
+ 2. ledger for task
+ 3. smart contract for expiration
 
 ## on the plate:
 
-### September Priorities/ Intentions  
+- enable wiki for each git repository
+  and create index (in holoWiki Git) for all of them, 
+  and register the urls in the resolver (such that we can use "permanent urls")
+- create resolver and its URL
+- install holoKit (1st release)
+- walk through MLP components
+- install next cloud (next cloud use to move data out of google. (check on exporting feature to holoRing)
+- how to create holoRing (on IPFS)
 
-enable wiki for each git repository and create index (in holoWiki Git) for all of them, 
-and register the urls in the resolver (such that we can use "permanent urls")
-create resolver and its URL
-install holoKit (1st release)
-walk through MLP components
-install next cloud (next cloud use to move data out of google. (check on exporting feature to holoRing)
-how to create holoRing (on IPFS)
+----
 
+## This week
+
+1. [.] make [codetally](https://www.codetally.com/#/) work or create alternative
+2. [.] fixe IPMS website and repo
 
 ### logo
+- [.] cc-log w/ white circles
+- [.] more gold plated frame icons !
+<!--
 - [x] flame w/ golden frame geom : for kind trust + mother fund
 - [x] make merkaba thinner
 - [x] down triangle (or up)
+-->
 
 
 ## Upgrade
@@ -46,10 +60,6 @@ how to create holoRing (on IPFS)
 [T2]: https://gitlab.com/holosphere4/holoversity/onboarding
 
 
-## this week
-
-1. [.] make [codetally](https://www.codetally.com/#/) work or create alternative
-2. [.] fixe IPMS website and repo
 
 ## Questions & Actions
 
@@ -81,12 +91,6 @@ how to create holoRing (on IPFS)
 ## [[Tasks]]
 
 ## [Bills](Bills)
-
-## priorities
-
- 1. high
- 2. medium
- 3. low
 
 
 <!--

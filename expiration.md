@@ -12,6 +12,10 @@
 * 45 55 110 124](45.55.110.124) na-west1.surge.sh
 * 104.198.14.52 netlify.com
 
+35.185.44.232 gitlab.io
+45.55.110.124 na-west1.surge.sh
+104.198.14.52 netlify.com
+
 ```csv
 ,@,A,104.198.14.52
 ,www,CNAME,acmetm.netlify.com
@@ -86,6 +90,9 @@ justicesm.ml,_expires,"2020-06-24"
 logsm.ml,_expires,TXT,"2020-06-24"
 safetysm.ml.,_expires,TXT,"24.06.2020"
 trustedtm.tk.,_expires,TXT,"24.06.2020"
+distributed.gq.,_expires,TXT,"18.03.2020"
+dhsm.tk.,_expires,TXT,"18.03.2020"
+
 ```
 
 ### lost from michelcombes@advancementofcivilizationeffort.org
@@ -163,6 +170,21 @@ wealthium.ml,@,TXT,"got it"
 wealthium.tk
 ```
 
+### attempts to create domains ,@,A,104.198.14.52 TTL:86400
+abundance.gq,@,TXT,"Error: technical error (*.138)"
+asksm.ml,@,TXT,"ok"
+asksm.tk,@,TXT,"taken"
+brng.ml.,status,TXT,"available"
+buzz.tk, "taken"
+credentials.ml,@,TXT,"We were unable to verify you as a human"
+creds.ml,@,TXT,"taken"
+hellodoc.ml.,status,TXT,"available"
+http://itsm.gq
+mgcombes.ml.,*,TXT,"Error: technical error"
+omics.ml.,status,TXT,"taken"
+outage.ml,@,TXT,"Error: technical error"
+outage.ml,@,TXT,"We were unable to verify you as a human"
+provence.itsm.ml
 
 ### broken
 ```

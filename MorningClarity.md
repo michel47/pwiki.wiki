@@ -24,6 +24,12 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - quantic time : 41 steps per tomatos -> at admin clock freqency... etc
+  - global consciouness state : "scan-path" we one random word per node
+  - encryption : feminine xor masculine : partiki phasing
+  - n-bit dna = "seed" for OTP xor encryption, need to be consciously initialized
+  - oracle : context+word -> next word
+
   - organic bandwith = 0 : no need data already here (topping)
   - AI need energy to move data it doesn't have arround (degenerative way)
   - IPFS data glocally here (nothing need to be move unless it's mutable or present
