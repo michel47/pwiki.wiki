@@ -1,9 +1,11 @@
 # Ledgers 
 
 
- * personal task: [persoledger.md]
- * projects ledger [projledger.md]
- * financial ledger [finledger.md]
+ * personal task: [persoledge](persoledger.md)
+ * projects ledger [projledge](projledger.md)
+ * financial ledger [finledge](finledger.md)
+
+
 
 
  
