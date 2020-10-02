@@ -2,18 +2,19 @@
 
 ### [PoR]:
 
-* holoGit (see [DevNotes])
-* holoKit
-* holoServe
-* holoGate
-* holoCryption
+1. holoPads from [Section 1]
 
-Add Bugs, Issues, Interoperability to framagit
-- (connect framagit/gitlab to clickup)
-- Add as a MLP toolkit holoComponent 
-- review presentations  / create Guides, Model it .
+   - https://annuel2.framapad.org/p/krysthalWhiteBoard
+   - https://annuel2.framapad.org/p/holoCryption
+   - https://annuel2.framapad.org/p/holoCode
+   - https://annuel2.framapad.org/p/holomemory
+
+2. Model Section one
+
+   - Section 1 : [holoKit]
 
 ### objective: 
+
 
 1. holoGit
    - holoTeam/holoNotes/DevNotes.md
