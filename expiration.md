@@ -1,28 +1,20 @@
 # domains expiration dates ...
 
-## xn--x78h.gq
-# note catchall site redirect :
-- xn--b9g.ml (m-combes@gc-bank.org)
-- xn--xgj.ml (ⱺ.ml from union@gc-banktm.com)
 
-### default value for records
+https://my.freenom.com/cart.php?a=view
+https://my.freenom.com/cart.php?a=confdomains
 
-#### static IPs:
-* 35.185.44.232 gitlab.io
-* 45 55 110 124](45.55.110.124) na-west1.surge.sh
-* 104.198.14.52 netlify.com
+- marketsm.ml: https://my.freenom.com/clientarea.php?action=domaindetails&id=1074466354
+- mgctm.ml: https://my.freenom.com/clientarea.php?action=domaindetails&id=1074468082
+- gatetm.tk: https://my.freenom.com/clientarea.php?action=domaindetails&id=1074468084
+- loginsm.tk: https://my.freenom.com/clientarea.php?action=domaindetails&id=1074468086
+- jsonweb.tk: https://my.freenom.com/clientarea.php?action=domaindetails&id=1074468088
+- omix.gq: https://my.freenom.com/clientarea.php?action=domaindetails&id=1074467360
+- nutrium.ml	Active	1 Days Ago 	Past Renewable Period 	
 
-35.185.44.232 gitlab.io
-45.55.110.124 na-west1.surge.sh
-104.198.14.52 netlify.com
-
-```csv
-,@,A,104.198.14.52
-,www,CNAME,acmetm.netlify.com
-,@,MX,10 mail.mailinator.com
-,contact,RP,"michel.mychelium.ml. ."
-,_dnslink,TXT,"dnslink=/ipns/QmNzufyrKrzzL3eqNKe6iuDV875SN1Egn2PkKeWxtpNeTk"
-```
+omicsm.tk	Active	1 Days Ago 	Past Renewable Period 	
+omicsm.ml	Active	1 Days Ago 	Past Renewable Period 	
+weather-on-demand.gq	Active	1 Days Ago 	Past Renewable Period
 
 ```csv
 # https://my.freenom.com/clientarea.php?action=domains&orderby=nextexpirydate
@@ -45,6 +37,30 @@ iggyl.sniptext.com.,*,TXT,2021-01-09
 m69.iph.heliohost.org.,*,TXT,2021-07-25 (banned 0x08823)
 
 # $Source: /my/documents/expiration-dates.txt$
+```
+
+## xn--x78h.gq
+# note catchall site redirect :
+- xn--b9g.ml (m-combes@gc-bank.org)
+- xn--xgj.ml (ⱺ.ml from union@gc-banktm.com)
+
+### default value for records
+
+#### static IPs:
+* 35.185.44.232 gitlab.io
+* 45 55 110 124](45.55.110.124) na-west1.surge.sh
+* 104.198.14.52 netlify.com
+
+35.185.44.232 gitlab.io
+45.55.110.124 na-west1.surge.sh
+104.198.14.52 netlify.com
+
+```csv
+,@,A,104.198.14.52
+,www,CNAME,acmetm.netlify.com
+,@,MX,10 mail.mailinator.com
+,contact,RP,"michel.mychelium.ml. ."
+,_dnslink,TXT,"dnslink=/ipns/QmNzufyrKrzzL3eqNKe6iuDV875SN1Egn2PkKeWxtpNeTk"
 ```
 
 ### pending, lost, broken and attempts to create domains 

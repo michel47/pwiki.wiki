@@ -9,20 +9,28 @@
    - https://annuel2.framapad.org/p/holoCode
    - https://annuel2.framapad.org/p/holomemory
 
+<br>
 2. Model Section one
 
    - Section 1 : [holoKit]
 
 ### objective: 
 
+#### HoloMedia
 
-1. holoGit
-   - holoTeam/holoNotes/DevNotes.md
-
-3. holoMedia / holoContent
+. holoMedia / holoContent
    - holoMedia/_layouts/default.html
    - holoMedia/assets/style.css
+. templates
+   - Notepad (pad.txt)
+   - ~/templates/trial/Notepad/index.html
+. websites 
+   - holoWix/cconcepted.com
+   - mkgal.sh:
+   make gallery for stocks-images  imgurl on IPFS w/ image canonic name
    
+#### HoloMaps
+
 4. kumuio graphs
 
  making a map out of the git repository / fs
@@ -34,11 +42,13 @@
   connections.csv
   
   "mimic" googlesheets to have automatic update of kumu's maps
-5. mychelium/js/showip.js
 
-6. holoGIT
-    - README.md
- 
+<!--
+5. mychelium/js/showip.js
+-->
+
+#### HoloCryption
+
 7. gitchain
 
  - gitlock.pl
@@ -48,12 +58,20 @@
  - (OTP chain)
  - picklock
 
+#### holoLedger 
+
 9. holoLedger/cgi-bin/register.pl
    - centralized registration
    - queued on netlify a/o webhook.site
    - decentralized (PSGI/KGI)
 
-10. holoWix/cconcepted.com
+15. decentralized append only log 
+   - PR/IRQ on an heroku-node running an "holoServe"
+   - ipms
+
+
+
+#### Smart contract
 
 11. smart contract execution
    - holoServe
@@ -61,6 +79,7 @@
    - basher.sh
 12. holoContract/KSGI
    - nosecret.ksgi
+
 13. holoID/bin/holocontract.pl (need to make it a ksgi script)
    execute "registered" app
    1. detect core
@@ -70,14 +89,10 @@
    5. fetch app folder from ipfs
    6. run start.pl or runme.sh or open REAME.md
 
-   
-
-14. holocode : protobuf;
+14. holocode : protobuf; (first instaance)
 
 
-15. decentralized append only log 
-   - PR/IRQ on an heroku-node running an "holoServe"
-   - ipms
+#### HoloGit 
 
 16. heroku-git
    - README
@@ -86,11 +101,10 @@
    - use automerge
    - try "giti merge -rebase" 
      
-18. mkgal.sh:
-   make and socks-image o imgurl on IPFS w/ image canonic name
+19. attempt to install githuman (~/repo/githuman.com/install.sh)
 
-19. attempt to install githuman
-    - ~/repo/githuman.com/install.sh
+
+### holoIndexes
 
 20. qmhashidx (sets and maps)
     - github.com/bin/qmhashidx
@@ -116,6 +130,6 @@
 
 25. holoTools/holoBin/js/holobin.js
 
-### learning ...
+### holoUniversity  ...
 
  - [holoNotes LearnStack md](//holoNotes/LearnStack.md)

@@ -3,11 +3,13 @@
 AI: (notes : task status)
  [Help](Help): :h vimwiki-mappings
 
-## September Priorities/ Intentions  
+## October Priorities/ Intentions  
 
  1. slides presentation
  2. ledger for task
  3. smart contract for expiration
+ 5. https://github.com/blockRing/brings
+ 4. https://github.com/gradual-quanta/minichain
 
 ## on the plate:
 
@@ -19,6 +21,9 @@ AI: (notes : task status)
 - walk through MLP components
 - install next cloud (next cloud use to move data out of google. (check on exporting feature to holoRing)
 - how to create holoRing (on IPFS)
+- [SysAdmin] Maintenance
+
+-
 
 ----
 

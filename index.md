@@ -1,28 +1,30 @@
-# This is my personal wiki
+# These are my personal wikies
 
-# main items
+## main items
 
  - [[WIP]] & [[Today]]
  - [[action list|AItems]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[pmjournal]]
- - Personal Wiki on [Gitea](http://localhost:3000/michelc) : <http://localhost:3000/michelc/journal/wiki/_pages>
 
  - [documents](documents)
- - [[social bookmarks]]
  - [references](references), [tools](tools)
- 
  - [projects](projects) & [friends](friends)
  
- - misc.
+##  local wikies
+
+       - [memo](../Documents/memo)
+       - [[file://mnt/usb/websites/netlify/presencesm.tk/DNSrecord.csv|DNS zones]]
+       - Personal Wiki on [Gitea](http://localhost:3000/michelc) : <http://localhost:3000/michelc/journal/wiki/_pages>
+
+## miscelleaneous
    - [[websites]]
+   - [[git repositories]]
    - [profiles](profiles)
-   - [[file://mnt/usb/websites/netlify/presencesm.tk/DNSrecord.csv|DNS zones]]
+   - [[Ledgers]]
    - IPFS network
      - bootstrap [[addresses|IPFSboot]]
-   - [[youtube-clips|Youtube]]
-     - download: [[file://home/iggy/Downloads/YTlist.sul|YTlist]]
    - [watchlist](watchlist)
-   - [memo](../Documents/memo)
+   - [[social bookmarks]]
 
 ## who I am
 
