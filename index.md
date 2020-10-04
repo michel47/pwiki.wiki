@@ -7,16 +7,11 @@
  - [[notes]], [[ideas]], [[pmjournal]]
  - Personal Wiki on [Gitea](http://localhost:3000/michelc) : <http://localhost:3000/michelc/journal/wiki/_pages>
 
- - [[holowiki]]
- - [[knowledge]] db, [[workflowy]], and other "[[akashic]]" systems
  - [documents](documents)
- - [[bookmarks]]
- - [references](references), [tools](tools) & [[test]]
+ - [[social bookmarks]]
+ - [references](references), [tools](tools)
  
  - [projects](projects) & [friends](friends)
- - [jobs](jobs)
- - [[hacking]]
- - [memo](../Documents/memo)
  
  - misc.
    - [[websites]]
@@ -27,6 +22,7 @@
    - [[youtube-clips|Youtube]]
      - download: [[file://home/iggy/Downloads/YTlist.sul|YTlist]]
    - [watchlist](watchlist)
+   - [memo](../Documents/memo)
 
 ## who I am
 
