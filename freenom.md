@@ -1,4 +1,0 @@
-# freenom settings
-
-
- * [[expiration]] dates : 
