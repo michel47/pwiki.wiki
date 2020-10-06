@@ -1,17 +1,13 @@
-# READMEs around the world
+# README for Michel's wikies
+
+Wikies are organized as followed :
+
+1. vimwiki (this [wiki][1])
+2. fg-wiki ([framagit][2])
+3. journal ([gitsea][3])
 
 
-There are [more][1] [READMEs][2] on my computer than in github [wikis][3]
-
-
-```sh
-locate -b README.txt README.md | tee READMEs.lof | wc -l
-```
-
-
-
-[1]: https://duckduckgo.com/?q=34313+READMEs+!g
-[2]: READMEs.lof
-[3]: https://github.com/search?q=README&type=Wikis
-
+[1]: https://github.com/michel47/pwiki.wiki.git
+[2]: https://framagit.org/michelsphere/mywiki/gh-wiki
+[3]: https://gitea.localhost:3000/michelc/journal
 
