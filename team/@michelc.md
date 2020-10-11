@@ -18,12 +18,13 @@ A little more about who I am ...
  * facebook: [@mgcombs](https://fb.com/mgcombs)
  * periscope: [@mgcombs](https://periscope.tv/mgcombs)
  * youtube: @mgc04
- * my perso wiki on [holoRing](../testing/holoSphere/holowiki/index.md)
+ * my perso wiki on [holoRing]
 
 
-To know me is to travel my universe 
+To know me is to travel to my universe 
 
  - check out [[michelVerse]]
  - [sites](sites) 
 
-
+----
+about [holoWiki](https://gitlab.com/kin4/holowiki/-/blob/master/holoWiki.pdf)

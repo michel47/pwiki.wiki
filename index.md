@@ -7,8 +7,8 @@
  - [[notes]], [[ideas]], [[pmjournal]]
 
  - [documents](documents)
- - [references](references), [tools](tools)
- - [projects](projects) & [friends](friends)
+ - [references](references)
+ - [projects](projects) &amp; [tools](tools)
  
 ##  local wikies
 
@@ -26,9 +26,10 @@
    - [watchlist](watchlist)
    - [[social bookmarks]]
 
-## who I am
+## profiles
 
  - [[@michelc]]
+ - [friends](friends)
 
  ![img](http://dweb.link/ipfs/QmNo1N5J1zR7QmgQ9PDuYMsgvsG4C3eRzopFq86Ah7y28e)
 
