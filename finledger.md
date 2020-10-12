@@ -1,6 +1,6 @@
-# my personal ledger
+# my personal finance ledger
 
-Bellow is what I owe
+Bellow is what is credited
 
-+ 2020-08-07: colleen: +153.-CHF; air-ticket
++ 2020-10-12: balance: 1M.-CHF;
 
