@@ -5,14 +5,45 @@ the development journey of the holosphere OS
 
 It all started on 2014 ...
 
-and in reverse chronlogical manner it looks like this
+and in reverse chronological manner it looks like this
+
+##Date: Fri Oct 16 10:32:42 PM CEST 2020
+
+### intent of the day
+
+. designed immuatable-mutable
+. build tree counter for median computation
+
+### intent of the day
+
+. support Amber w/ the install of gitbook
+. continue to write install scripts for holoKit
+. write [diagnose.sh](urn:michelc:diagnose.sh) to diagnose xcode problem
+. got [acid_test](urn:michelc:acid_test.sh)
+
+##Date: Wed Oct 14 09:42:46 PM CEST 2020
+
+### intent of the day:
+
+. migrated encrypted repository (holoNotes) to cryfs 10.02
+. get askpass.sh to support keybase clear passwd *
+  ``pass=$(grep /keybase/private/$USER/etc/passwd -e '^cryfs:' | head -1 | cut -d':' -f2)``
+
+. have moustache.pl to support site.data.*
+. get version nubering scheme on a git page : https://holoarchi.gitlab.io/holoclock/version/version.html
+
+. document DevPipeline (holoDev)
+  - get a ledger for the "stack.yml" 
+  - /my/stack/workstack.yml
+
 
 ##Date: Tue Oct 13 08:03:28 PM CEST 2020
 
 
-
 ### intent of the day:
 
+. review [michelc:AItems], [michelc:PoR], [michelc:breadboard], [michelc:DevNotes]
+. continuing migration to Ubuntu 20.04 ... is [michelc:systemInstall.md]
 . Install gitbook and gitbook-cli and gitbook-editor
 . rehash the holoIndexes to deduplicate my IPFS repositories
  (usb disk went to 100% in the morning)
