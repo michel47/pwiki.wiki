@@ -1,3 +1,6 @@
+---
+---
+<meta charset="utf8"/>
 # domains expiration dates ...
 
 
@@ -12,12 +15,21 @@ https://my.freenom.com/cart.php?a=confdomains
 - omix.gq: https://my.freenom.com/clientarea.php?action=domaindetails&id=1074467360
 - nutrium.ml	Active	1 Days Ago 	Past Renewable Period 	
 
+### missed !
+```
 omicsm.tk	Active	1 Days Ago 	Past Renewable Period 	
 omicsm.ml	Active	1 Days Ago 	Past Renewable Period 	
 weather-on-demand.gq	Active	1 Days Ago 	Past Renewable Period
 
 current-see.ml
 glog.gq
+```
+
+## Expiration &amp; RPs
+{% for record in site.data.next reversed %}
+{% if forloop.index <= 5 %} - {{forloop.rindex}} {% for field in record %}{{field[1]}}{% endfor %}{% endif %}
+{% endfor %}
+
 
 ```csv
 # https://my.freenom.com/clientarea.php?action=domains&orderby=nextexpirydate
@@ -26,18 +38,24 @@ glog.gq
 iglake.yandex.com.,*,TXT,"unverified"
 mgcombes.gmail.com.,*,TXT,"banned"
 
-iggyl@sniptext.com:@2gether.international.,*,TXT,2020.07.31
-essenctango.gmail.com.,*,TXT,2020-10-02 (49 good condition!)
-michel.iph.heliohost.org.,*,TXT,2020-10-08
-union.gc-banktm.com.,*,TXT,2020.10.26 (marketsm.tk = fraud)
-evolution.gc-bank.org.,*,TXT,2020-10-31 (good condition: 48)
-michelcombes.advancementofcivilizationeffort.org.,*,TXT,2020.11.01
+evolution.gc-bank.org.,*,TXT,2021-02-07 (good condition: 47)
+essenctango.gmail.com.,*,TXT,2020-11-11 (41 marketsm.ml = fraud)
 bring.sniptext.com.,*,TXT,2020-11-19 (39: banned 0x08823)
 m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com site as it is banned)
 ric.iph.heliohost.org.,*,TXT,2020.12.10
+michelcombes.advancementofcivilizationeffort.org.,*,TXT,2020.12.18 (25: banned 0x08823)
 omps.gc-bank.org.,*,TXT,2021.01.01
 iggyl.sniptext.com.,*,TXT,2021-01-09
+union.gc-banktm.com.,*,TXT,2021-01-26 (marketsm.tk = fraud)
+michel.iph.heliohost.org.,*,TXT,2021-02-12
 m69.iph.heliohost.org.,*,TXT,2021-07-25 (banned 0x08823)
+holon20200202.gmail.com.,*,TXT,2021-03-11
+
+
+dropped:
+iggyl@sniptext.com:@2gether.international.,*,TXT,2020.07.31
+evolution@gc-bank.org:@cnnp.ml,*,TXT,2021-04-02
+evolution@gc-bank.org:@ridicule.gq,*,TXT,2021-04-02
 
 # $Source: /my/documents/expiration-dates.txt$
 ```
@@ -173,7 +191,7 @@ signedtm.tk,_expired,TXT, 10/02/2020
 u-nion.info,_expired,TXT, 22/07/2020
 ```
 
-###loginsm.tk,@,TXT,"flagged abused: cancelled"
+### loginsm.tk,@,TXT,"flagged abused: cancelled"
 ```
 bootstrap,@,TXT
 framasite.tk.,@,A,104.198.14.52
@@ -190,6 +208,7 @@ wealthium.tk
 ```
 
 ### attempts to create domains ,@,A,104.198.14.52 TTL:86400
+```
 abundance.gq,@,TXT,"Error: technical error (*.138)"
 asksm.ml,@,TXT,"ok"
 asksm.tk,@,TXT,"taken"
@@ -204,6 +223,7 @@ omics.ml.,status,TXT,"taken"
 outage.ml,@,TXT,"Error: technical error"
 outage.ml,@,TXT,"We were unable to verify you as a human"
 provence.itsm.ml
+```
 
 ### broken
 ```
