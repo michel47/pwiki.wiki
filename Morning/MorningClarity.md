@@ -24,6 +24,10 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - bayasian AI for warm-q-bit (drop in water effect, dillution model)
+  - meta-language data as frontmatter, code as gepetau pragmas w/i native language, function w/o intereface, global naming space, interface build as needing as in .vrl data immutable, code mutable and learned, entangled variable w/ promised state, diluted initial intent
+  - OTP and xor encription is the "individuallization" of deep learning (i.e. non sharable coefs == soul secrets) one have to re-learn to understand shared information)
+  - knowledge is traveling (visiting data)
   - phoenix coins extract value from burned one (principle value is never distroyed)
   - permission only system (tcp) using keyed'nid (rendered w/ publicname or anonymously), no push (publish via "tor'd swarm")
   - ipfs version of termbin.com (file.git)

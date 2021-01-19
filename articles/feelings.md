@@ -12,6 +12,27 @@ system and symptoms last months, I am at my 8th months !
 
 ### This is how I feel after the LovID20 upgrade (read: post COVID-19)... (reverse order)
 
+2020.12.21.06.02.39:
+  ringing ears, swallen,goopy throat
+
+2020.12.11.17.09.20:
+  hurting eyes, inflamed throat.
+
+2020.11.25.13.37.56:
+  heartache/lungs (point-de-coté) and muscle pain
+
+2020.11.22.08.49.03
+  dry caught
+
+2020.11.21.11.28.49:
+  goopy throat, ringing ears and joints pain
+
+2020.11.14.09.09.24:
+  dry stuffy nose, headache, muscle pain
+
+2020.11.12.22.34.07:
+ wizzy breath
+
 2020.11.12.14.22.58:
   runny nose
 

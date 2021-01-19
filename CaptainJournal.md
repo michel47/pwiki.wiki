@@ -1,11 +1,23 @@
 # holoTechnology development (Captain Journal)
 
 This article document the timeline and major milestone along
-the development journey of the holosphere OS
+the development journey of the holosphere OS development
 
 It all started on 2014 ...
 
 and in reverse chronological manner it looks like this
+
+##Date: Tue Oct 20 06:06:28 AM CEST 2020
+
+. migrate slides to reveal.js
+
+##Date: Mon Oct 18 11:12:36 AM CEST 2020
+
+. continue on counter tree
+
+##Date: Sun Oct 17 08:43:02 AM CEST 2020
+
+. gitbook editor & slides
 
 ##Date: Fri Oct 16 10:32:42 PM CEST 2020
 

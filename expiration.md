@@ -3,7 +3,6 @@
 <meta charset="utf8"/>
 # domains expiration dates ...
 
-
 https://my.freenom.com/cart.php?a=view
 https://my.freenom.com/cart.php?a=confdomains
 
@@ -17,12 +16,16 @@ https://my.freenom.com/cart.php?a=confdomains
 
 ### missed !
 ```
+cerestm.tk -> cerestm.ml instead
 omicsm.tk	Active	1 Days Ago 	Past Renewable Period 	
 omicsm.ml	Active	1 Days Ago 	Past Renewable Period 	
 weather-on-demand.gq	Active	1 Days Ago 	Past Renewable Period
 
 current-see.ml
 glog.gq
+ncov.ga
+ncov2.ml
+vid19.cf
 ```
 
 ## Expiration &amp; RPs
@@ -38,18 +41,19 @@ glog.gq
 iglake.yandex.com.,*,TXT,"unverified"
 mgcombes.gmail.com.,*,TXT,"banned"
 
-evolution.gc-bank.org.,*,TXT,2021-02-07 (good condition: 47)
 essenctango.gmail.com.,*,TXT,2020-11-11 (41 marketsm.ml = fraud)
 bring.sniptext.com.,*,TXT,2020-11-19 (39: banned 0x08823)
-m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com site as it is banned)
-ric.iph.heliohost.org.,*,TXT,2020.12.10
+ric.iph.heliohost.org.,*,TXT,2020.12.10 (.255: banned 0x08823)
 michelcombes.advancementofcivilizationeffort.org.,*,TXT,2020.12.18 (25: banned 0x08823)
-omps.gc-bank.org.,*,TXT,2021.01.01
+omps.gc-bank.org.,*,TXT,2021.01.01 (technical error)
 iggyl.sniptext.com.,*,TXT,2021-01-09
 union.gc-banktm.com.,*,TXT,2021-01-26 (marketsm.tk = fraud)
+evolution.gc-bank.org.,*,TXT,2021-02-07 (good condition: 47)
 michel.iph.heliohost.org.,*,TXT,2021-02-12
 m69.iph.heliohost.org.,*,TXT,2021-07-25 (banned 0x08823)
 holon20200202.gmail.com.,*,TXT,2021-03-11
+m.combes.gc-bank.org.,*,TXT,2020.11.19 (only gc-banktm.com site as it is banned, request for data removal)
+dr.mik@nutrauhealth.com,*,TXT,2021-10-26
 
 
 dropped:
@@ -87,7 +91,9 @@ evolution@gc-bank.org:@ridicule.gq,*,TXT,2021-04-02
 ### pending, lost, broken and attempts to create domains 
 ```
 @,A,104.198.14.52 TTL:86400
-re.solver.*
+frokle.*
+overlay.*
+docdocgo.* (for discovery)
 cahiers.ml (for client's accountancy)
 abundance.gq,@,TXT,"Error: technical error (*.138)"
 asksm.ml,@,TXT,"ok"
