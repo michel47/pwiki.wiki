@@ -24,6 +24,7 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - quantically reversable gates/function w/ probabilistic q-bit in reverse path, with probability propagation computation
   - bayasian AI for warm-q-bit (drop in water effect, dillution model)
   - meta-language data as frontmatter, code as gepetau pragmas w/i native language, function w/o intereface, global naming space, interface build as needing as in .vrl data immutable, code mutable and learned, entangled variable w/ promised state, diluted initial intent
   - OTP and xor encription is the "individuallization" of deep learning (i.e. non sharable coefs == soul secrets) one have to re-learn to understand shared information)

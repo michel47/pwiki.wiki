@@ -86,6 +86,7 @@ evolution@gc-bank.org:@ridicule.gq,*,TXT,2021-04-02
 ,@,MX,10 mail.mailinator.com
 ,contact,RP,"michel.mychelium.ml. ."
 ,_dnslink,TXT,"dnslink=/ipns/QmNzufyrKrzzL3eqNKe6iuDV875SN1Egn2PkKeWxtpNeTk"
+,_json,TXT,'{"qm":"QmXV2wm2uWhCYPsNTUau6whiwCg4hg9CkaVjs9WnVwdLLX"}'
 ```
 
 ### pending, lost, broken and attempts to create domains 

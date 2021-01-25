@@ -24,6 +24,7 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - ethical trust (obtained by comparing registry differences and conflicts)
   - ipfs version of termbin.com (file.git)
   - json overlay and underlay the same way we unionized *.idx (i.e. a la docker)
   - twitter as a notary

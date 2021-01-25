@@ -518,3 +518,4 @@
 - [scwo.gq](http://scwo.gq/) 2019-02-01 2022-02-01
 - [the-middle-man.tk](http://the-middle-man.tk/) 2019-02-01 2022-02-01
 - [utrusttm.tk](http://utrusttm.tk/) 2019-02-01 2022-02-01
+- [voter.gq](http://voter.gq/) 2019-01-06 2022-02-06
