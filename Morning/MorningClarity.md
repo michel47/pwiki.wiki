@@ -24,6 +24,12 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - AIshell + AIvim w/ completion & memo
+  - public coder w/ extreme coder
+  - public notary as "RawShare"
+  - use nature intelligence
+  - virtual manufacturing
+  - not on google rabit-hole
   - quantically reversable gates/function w/ probabilistic q-bit in reverse path, with probability propagation computation
   - bayasian AI for warm-q-bit (drop in water effect, dillution model)
   - meta-language data as frontmatter, code as gepetau pragmas w/i native language, function w/o intereface, global naming space, interface build as needing as in .vrl data immutable, code mutable and learned, entangled variable w/ promised state, diluted initial intent
