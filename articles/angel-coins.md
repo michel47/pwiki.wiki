@@ -1,4 +1,4 @@
-# Agent Coins make business sustainable
+# Angel Coins make business sustainable
 
 
 Stable in a sense it is not speculative and only priced on syntropy it brings,
