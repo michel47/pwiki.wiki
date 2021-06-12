@@ -22,6 +22,23 @@ hardare language good at parallism, methodology exists to solve difficult proble
 Optimizing human, rather than software or hardware :)
 
 
+- Now is the time for AI synthesis and mapping or "silicon"
+  or Tr or GA, or discrete or Alpine or Ubuntu or ...
+
+
+## hard blockrings
+
+- "blockRing'ed MerlkeDAG 
+- block hashed w/ IV for canonical hashing
+- encrypted in transit and at rest w/ shared secret
+- automatic DHT in O(log(n)) for quick pub/subing mutables
+- spoted every permanent block. (metadata not part of hash but always signed)
+- intrinsic WoT
+- median concensus
+- mini proof of work as vanity and non-repudiable proof of corruption
+- embed legal policing w/ (loose it all & community forgiveness)
+- embed source intent
+
 
 
 
