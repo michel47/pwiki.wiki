@@ -1,6 +1,5 @@
 # Some Random Notes ... $Date: {{DATE}} $
 
-
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
@@ -16,65 +15,62 @@
 
 ### AItems
 
- - holoTools (create holopad+git+register etc. add it to section 1)
- - holobridge (for holoGIT,)
- - holobook interface w/ git
  - check the "milestones" features for gitlab -> w/ webpage to view the roadmap
  - see also [AItems](AItems.md)
 
-### holoKit (1st release)
+### fairKit (1st release)
 
  - IPFS
  - GIT (client,server, locally-centralized repository)
- - holoPad
- - holoBook (gitbook legacy)
+ - fairPad
+ - fairBook (gitbook legacy)
      enquiry: can hook bookstack to [gitbook][1] ?
- - holoWiki (can be git's wiki)
- - holoCryption (keybase for the holoKIN P2P creation)
- - holoLinks (resolver)
+ - fairWiki (can be git's wiki)
+ - fairCryption (keybase for the fairKIN P2P creation)
+ - fairLinks (resolver)
 
 [1]: https://www.bookstackapp.com/#features
 
 ### Section 1
 
-- HoloCryption
-- HoloAtoms
-- Holopad (ether pad/ framapad)
-- HoloGit 
-- HoloGate
-- HoloDNS and holoLNS (Domain and Location Naming Services)
-- HoloGateway ( like https://ipfs.blockringtm.ml ) (ethical gateways)
-- HoloCode (IRP) (lists; algo, hashes etc.)
-- HoloTools
-- HoloBridge
-- HoloKit (IPFS mobile/iPad/computer): Package management i.e. installation of holoSphere to have graceful installation)
-- holoRing
-- HoloMemory: IPFS (storage / database backend /  expiration pad)   https://framagit.org/holosphere/holomemory: should holomemory be added here as it’s where we distribute the holoatms to (short term/ long term memory) 
+- FairCryption
+- FairAtoms
+- Fairpad (ether pad/ framapad)
+- FairGit 
+- FairGate
+- FairDNS and fairLNS (Domain and Location Naming Services)
+- FairGateway ( like https://ipfs.blockringtm.ml ) (ethical gateways)
+- FairCode (IRP) (lists; algo, hashes etc.)
+- FairTools
+- FairBridge
+- FairKit (IPFS mobile/iPad/computer): Package management i.e. installation of fairSphere to have graceful installation)
+- fairRing
+- FairMemory: IPFS (storage / database backend /  expiration pad)   https://framagit.org/fairsphere/fairmemory: should fairmemory be added here as it’s where we distribute the fairatms to (short term/ long term memory) 
 
 ### Section 2 (clipup)
 
-- HoloDoc (holobook & holopad)
-- HoloBlog
-- HoloJournal ; note taking app to create holoAtoms :
-- HoloMedia
-- HoloContent
-- HoloAssets
-- Holowiki
-- HoloLinks
-- HoloBooks (gitbook legacy, https://www.bookstackapp.com/)
-- HoloGuides
+- FairDoc (fairbook & fairpad)
+- FairBlog
+- FairJournal ; note taking app to create fairAtoms :
+- FairMedia
+- FairContent
+- FairAssets
+- Fairwiki
+- FairLinks
+- FairBooks (gitbook legacy, https://www.bookstackapp.com/)
+- FairGuides
  
 
 
-### holoMemory
+### fairMemory
 
  - digital technology is nothing more than a "Memory Aid"
  - krystal technology is the integration of that memory in the organic world
    (krystal is bridging digital and organic)
 
-### holoJourney :
+### fairJourney :
 
- - past trajectory : trail (generated w. holologs)
+ - past trajectory : trail (generated w. fairlogs)
  - future trajectory : projected destiny 
 
 
@@ -88,7 +84,7 @@
  - smart-contract can provide "zero-knowledge-proof" you abide by a contract :
     opening "verse" for you to join
 
- - holoKit doc on "readthedocs.org"
+ - fairKit doc on "readthedocs.org"
 
  - star tail (your journey / star map)
 
@@ -215,7 +211,7 @@ the owner... (global self sovereign ID to replace all CAPTCHA)
 http://thenewcode.com/1116/Put-On-The-Sunglasses-Frank-An-Interactive-with-SVG-Masks
 
 
-### holocompass 
+### faircompass 
 
 we direction to guide you 
 as in http://thenewcode.com/524/Lost-An-SVG-Compass-Rose-Generator
@@ -236,7 +232,7 @@ option for more than 2
 
 (kinstart project)
 
-### holoavatar (federated over IPFS)
+### fairavatar (federated over IPFS)
 
 using peerid,orcid,openid etc.
 see also [*](https://www.one-tab.com/page/HVNHlkE7S52jb3c3V-u_aA)
@@ -273,7 +269,7 @@ with connected "cashier" with blockchain registered carrier
 
 https://www.one-tab.com/page/0EABtdfOQBicWA7ijvMLDQ
 
-source: https://github.com/Krysthal-Intelligence-Network/holoLedger/blob/master/tables/qm.md
+source: https://github.com/Krysthal-Intelligence-Network/fairLedger/blob/master/tables/qm.md
 
 ### 60s TikTok as a carep repository !
 
@@ -337,13 +333,13 @@ mutable + spot = immutable
 
 (space-time machine)
 
-## demoRing (parallel holoVerse)
+## demoRing (parallel fairVerse)
 
 ConsciousBeings (aka CB) who don't run IPFS are directed to a centralized version
 of IPFS i.e. "heliohost" version of the gateway storing
 QCU & artifacts in cold storage while user running ther
 mfs w/i the browser, this way the can have the full experience
-in isolation of the "real" holoVerse 
+in isolation of the "real" fairVerse 
 
 
 ## captcha etc.
@@ -375,7 +371,7 @@ both have it wrong ... proving you are human make no sense
 ## robustify link w/ automatic blockRing decoration !
 
 changing all url into a blockchain...
-(all keyword into a holoRing ... -> sementic web by construction :)
+(all keyword into a fairRing ... -> sementic web by construction :)
 
 source: url
 content: log
@@ -495,7 +491,7 @@ verify it ! ([verified forward chain]])
 
 ### current-see mutual credit
 
-see also [*](https://medium.com/holochain/the-holocene-explosion-2-3-game-changing-possibilities-in-a-world-of-unenclosable-carriers-7c1a97f32e9c)
+see also [*](https://medium.com/fairchain/the-faircene-explosion-2-3-game-changing-possibilities-in-a-world-of-unenclosable-carriers-7c1a97f32e9c)
 
 interrest-free lending !
 changing the time cost of money, which means that a dollar now is worth more than a dollar later.
@@ -536,7 +532,7 @@ Your profit rating affects your credit limits, similar to existing credit rating
  
 .
   
-## holoWiki search
+## fairWiki search
 
  using lunrjs on IPFS !
  see: https://lunrjs.com/docs/index.html
@@ -655,7 +651,7 @@ when you don't know ask everyone !
 
 # while you were sleeping @amber
 we (Dmtry and I) meet w/ Gyuri ... 
- here are my notes [[../testing/blockchain/holoring/wiki/federatedKnow|federated knowledge plateform]]
+ here are my notes [[../testing/blockchain/fairring/wiki/federatedKnow|federated knowledge plateform]]
 
 The audio file for the conf is :
  [[../BroadCast/20200131-110123_fedknow-meeting-1.mp4]]
@@ -670,7 +666,7 @@ The audio file for the conf is :
  the wikiLink/navigation/pagecreation etc. is taking care seamlessly by the tool ...
  (I can share my knowledge with very little friction now !! it is fantastic)
  ...I even envision porting it online at will supersede tiddly wiki:
- hmmm let's call it #[[holoWiki]]  (read more here : https://github.com/gradual-quanta/holowiki)
+ hmmm let's call it #[[fairWiki]]  (read more here : https://github.com/gradual-quanta/fairwiki)
  
 and example can be: https://github.com/michel47/hlr/tree/master/wiki
 (the wikilinks doesn't work yet as I have yet to write the peace of js to resolve them)
