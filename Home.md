@@ -2,7 +2,7 @@
 
 ## notes 
 
-I use []gollum]] to locally edit the page when I don't use [[vimwiki]] instead :)
+I use [[gollum]] to locally edit the page when I don't use [[vimwiki]] instead :)
 
 check out my [[notes]]
 
