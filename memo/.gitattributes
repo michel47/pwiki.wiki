@@ -1,0 +1,4 @@
+sysadmin.md filter=git-crypt diff=git-crypt
+gpg-memo.md filter=git-crypt diff=git-crypt
+pn-memo.md filter=git-crypt diff=git-crypt
+.gitattributes !filter !diff
