@@ -1,0 +1,56 @@
+# Amazing Technologies ...
+
+
+ipms: DAG+CRDT
+mychelium: KYC+DAG+CRDT
+
+
+ipld: 
+swarm:
+dat:
+atlas:
+ssb: scuttlebutt
+
+
+hyperledger
+arweave: permanent web
+chain.link: https://chain.link/
+
+identity based encryption (IBE)
+
+almost homomorphic PRFs [1]
+
+
+[1]: https://eprint.iacr.org/2015/220.pdf
+
+## ocean protocol:
+
+ data token (w/ double spending protocol)
+
+  token == access to data (tracked and accounted as money!)
+  spend 1 token => you have custody of the data
+  ( i.e. it is one-time-currency )
+
+  - fongible token so you can manage ACL by distributed token 
+
+see also [blockchains]
+
+## Winternitz-OTS one-time-signature (Quantum resistant)
+
+  - https://asecuritysite.com/encryption/wint
+
+## DAG valitity,
+
+ size timestamp, spot and owner are important metadata
+ that required to be at every nodes with the assurance of a "blockchain" integrity 
+
+ in append only log : filesize or offset are important
+ in time log : time stamp are important ...
+
+ the "ordering" parameter need to be cryptographically locked
+ and locally verifiable 
+
+ protobuf nod have size in their data field
+ raw-leaves must have keye'd hashed w/ the size (à la. GIT)
+
+
