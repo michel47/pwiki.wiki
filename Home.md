@@ -2,11 +2,11 @@
 
 ## notes 
 
-I use [gollum] to locally edit the page when I don't use [[vimwiki]] instead :)
+I use []gollum]] to locally edit the page when I don't use [[vimwiki]] instead :)
 
-check out my [notes]
+check out my [[notes]]
 
 
-my COVID' journey : [here|myjourney]
+my COVID' journey : [[here|myjourney]]
 
 
