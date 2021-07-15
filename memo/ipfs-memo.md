@@ -1,6 +1,9 @@
 # IPFS commands
 # vim: nospell
 
+# swarm connect to OVH server
+ipfs swarm connect /ip4/212.129.2.151/tcp/24001/ws/p2p/Qmd2iHMauVknbzZ7HFer7yNfStR4gLY1DSiih8kjquPzWV
+
 # remote pinning (minty)
 PINNING_SERVICE_KEY="$(get_jwt.sh nft-storage_api_keys)"
 PINNING_SERVICE_NAME="nft"
@@ -21,9 +24,12 @@ ipfs object patch add-link QmUNLLsPACCz1vLxQVkXqqLX5R1X345qqfHbsf67hvA3Nn index.
 
 ls -1 ~/.../ipfs/*/*/keystore | grep -v -e ':' -e '^$' | tee keys.ls | key_name.pl
 
-# findout peerids
+# finding out peerids
 locate -e -r /config$ | is -fr | grep -v undo | ack '"PeerID":' --files-from=- | tee ~/.cache/mutables/peerids.list
 locate -e -r /config$ | is -fr | grep -v undo | ack '"PrivKey":' --files-from=- | tee /keybase/private/michelc/ipfs/privkey_inventory.sec
+
+peerkey=QmZV2jsMziXwrsZx5fJ6LFXDLCSyP7oUdfjXdHSLbLXxKJ
+locate -e -r /config$ | is -fr | grep -v undo | ack "$peerkey" --shell --files-from=-
 
 peerid=12D3KooWDbEtrHzozcEbpaPE3gySj8QBib1EpkG4mMrdLLqer81A;
 locate -e -r /config$ | is -fr | grep -v undo | ack "$peerid" --shell --files-from=-
