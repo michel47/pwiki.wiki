@@ -2,9 +2,10 @@
 
 ## main items
 
- - [WIP](fg-wiki/WIP) & [[Today]]
- - [[action list|fg-wiki/AItems]] & [[agenda]], & [[Tasks]]
+ - [WIP](fwiki/WIP) & [[Today]]
+ - [[action list|fwiki/AItems]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[pmjournal]]
+ - [[metrics]]
 
  - [documents](documents)
  - [references](references)

@@ -3,6 +3,11 @@
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+
+### keybase signed notes:
+
+- [notes](notes/)
+
 ### Rule:
 
  -  There is no-one "anonymous" on the KIN network...

@@ -1,15 +1,20 @@
 
 
+```
 # mother-of-all-code
 git clone https://ipfs.blockringtm.ml/ipns/hologit.ml/itrifone/8c8042a378f1db0ba13e0c8216590155.git . # instead of a git-init
 git init; ipfs get -o .git /ipns/hologit.ml/itrifone/8c8042a378f1db0ba13e0c8216590155.git
 git init; ipfs get -o .git /ipfs/QmVAYxfqekueSioMhpSk7gg5dDFFik9gCXvWL3SHf5sXh3/itrifone/8c8042a378f1db0ba13e0c8216590155.git
 git remote get-url origin
 git push -f origin master
+```
 
+```
 # opentimestamping 
 ots --btc-regtest  stamp $HOME/var/logs/qmclock.log
+```
 
+```
 # push to hologit:
 pwd=$(pwd)
 gitdir=$(git rev-parse --absolute-git-dir)
@@ -32,12 +37,41 @@ qmgit=$(ipfs object patch rm-link $qmgit config)
 qmgit=$(ipfs object patch rm-link $qmgit index)
 qmgit=$(ipfs object patch rm-link $qmgit logs)
 echo $qmgit
+```
 
+```
+# empty blob
+echo -e -n "blob 0\0" | openssl sha1 -r
+git hash-object -t tree /dev/null
+printf '' | git hash-object --stdin -t tree
+```
 
+```sh
+# creatre a commit manually
+commitf=${1:-commit.txt}
+len=$(stat -c %s $commitf)
+echo "commit $len\\0"
+gitid=$(echo -n $e "commit $len\0" | cat - $commitf | openssl sha1 -r | cut -d' ' -f1)
+echo "gitid:  $gitid"
+shard=$(echo $gitid | cut -c-2)
+objf=$(echo $gitid | cut -c3-)
 
+gitdir=$(git rev-parse --absolute-git-dir)
+echo objet: $gitdir/objects/$shard/$objf
+if [ ! -d $gitdir/objects/$shard ]; then
+  mkdir -p $gitdir/objects/$shard
+fi
+
+echo -n "commit $len\0" | cat - $commitf | pigz -9 -z > $gitdir/objects/$shard/$objf
+echo $gitid > $gitdir/refs/heads/master
+```
+
+```
 # show commit from an author
 git  rev-list --pretty --all -i --author=$USER
+```
 
+```
 git var GIT_AUTHOR_IDENT
 git var GIT_COMMITTER_IDENT
 
@@ -193,3 +227,5 @@ git cat-file -p a3451f0e2b162b4e63b9ec8ad89eb0817d3c73cd | convert png:- ppm:- |
 
 # this doesn't work : (CRLF ??)
 curl -s http://127.0.0.1:8390/ipfs/QmZMmFMkXKy66tWWy9sveqWQ1Y8xGcpb2obWduJyCx1yEz/holoGit/nlogghe/nightingale.git/objects/a3/451f0e2b162b4e63b9ec8ad89eb0817d3c73cd | pigz -dz | cut -c15- | convert png:- ppm:- | tail +4 | ffplay - 
+
+```

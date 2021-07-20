@@ -23,4 +23,6 @@
 
 - split key address generation
 
+- CQRS : Command query responsibility segregation (command to write and query to read)
+- ES : Event Sourcing
 

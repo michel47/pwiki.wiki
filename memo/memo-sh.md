@@ -1,5 +1,6 @@
 # memo file : $HOME/.memo/memo.*
 
+perl -S stamp.pl 0 -29318100
 
 # test if shell is interactive or not ?
 # see also: https://ipfs.io/ipfs/QmdGcPr65iMKNJXtJreELqj9jHSQAY2E3nkXa5Ked6eLck/
@@ -27,8 +28,17 @@ surge whoami
 
 # deflate zlib data:
 zfile=/tmp/object.z 
-curl -o $zfile http://127.0.0.1:8390/ipns/QmcfHufAK9ErQ9ZKJF7YX68KntYYBJngkGDoVKcZEJyRve/holoGit/rgutenberger/hgit.git/objects/1f/6868372aa064a1a0f1a090017d2803440d1317
+curl -o $zfile http://127.0.0.1:8390/ipns/hologit.ml/rgutenberger/hgit.git/objects/1f/6868372aa064a1a0f1a090017d2803440d1317
+#pigz -d -z -k -c $zfile | xxd
 printf "\x1f\x8b\x08\x00\x00\x00\x00\x00" |cat - $zfile | zcat | xxd
+
+# carep extract :
+git hash-object -t tree /dev/null
+tokenid=18791618300568609234455454998567998769890912531854579616928178010235435220993
+api_url="https://api.opensea.io/api/v1/assets?offset=0&limit=1&token_ids=$tokenid"
+png=$(curl -s $api_url | jq -r .assets[0].external_link)
+curl -s $png | convert png:- ppm:- | tail +4 | pigz -z -d -c | openssl sha1 -r
+
 
 # pick on image
 ls -1 *.jpg | randomize.pl | head -1 | xargs eog
