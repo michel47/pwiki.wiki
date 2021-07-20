@@ -4,7 +4,7 @@
 
  - [WIP](fwiki/WIP) & [[Today]]
  - [[action list|fwiki/AItems]] & [[agenda]], & [[Tasks]]
- - [[notes]], [[ideas]], [[pmjournal]]
+ - [[notes]], [[ideas]], [[notes/pmjournal]]
  - [[metrics]]
 
  - [documents](documents)

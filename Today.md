@@ -4,19 +4,37 @@ Plan for Today
 Date: {{HDATE}}\
 Subject: here is the [plan]
 
-done 
-2. ~~pay bills (elec + doctor)~~
+Done : 
+2. ~~pay bill (swiss pass)~~
 
-1. do a couple of UI Job Applic.
-1. compile gc-bank.org &amp; answer FreeTrade Lady ([Alexandra D. Faure][ADF])
-3. send bnf info
+[ADF]: http://wa.me/41798159016
+Michel's List:
+
+1. get train ticket for week in besac
+2. write for storage bill
+
+4. check task [heap]
+5. write one letter
+6. pay a bill
+7. clean kitchen
+#. finish living room
 4. write letter to huissier
 6. write Intrum
 7. follow up WayRay
 8. move fund w/i WF
 9. capture UBS balance sheet
+4.
+5.
+6.
 
-[ADF]: http://wa.me/41798159016
+previously started :
+
+#.
+#.
+#.
+#.
+#.
+
 
 <!-- bucket list
 1. drop procrastination, take back life power !
@@ -31,32 +49,7 @@ done
 -->
 .
 
-Michel's List:
-
-1. write one letter
-2. pay electricity bill & doctor one
-3. clean kitchen
-#. finish living room
-
-Iggy's List:
-
-1. check task [heap]
-2. one OneTab
-3.
-4.
-5.
-6.
-
-previously started :
-
-#.
-#.
-
-#.
-#.
-#.
 
 
-
-[heap]: http://iph.heliohost.org/WIP/heap.html
-[plan]: http://iph.heliohost.org/WIP/Plan-for-Today.html
+[heap]: notes/heap.html
+[plan]: notes/Plan-for-Today.html
