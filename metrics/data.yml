@@ -1,4 +1,5 @@
 --- # my metrics data ...
+date: ~
 tracked:
 - mail-opened: [1626808764, 1]
 - bills-paid: [1626808764, 1]
@@ -6,6 +7,11 @@ tracked:
 - nb-customers: [1626808764, 0]
 - nb-dances: [1626808764, 0]
 - nb-peed: [1626808764, 0]
+
+
+- paddle: [1626808764, 1]
+- bicycle: [1626808764, 1]
+- groceries: [1626808764, 0]
 
 time:
 - ikiguy: 8
@@ -19,7 +25,11 @@ values:
 - money4.0: 0
 
 events:
-- time to bed:
-- meal times: 7,12,22
-- time up:
+- time up: 5:30
+- meal times: 7,12,23
+- time to bed: 23:50
+
+meals:
+- proteins (eggs,fish, etc.)
+- fruits
 

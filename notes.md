@@ -6,7 +6,7 @@
 
 ### keybase signed notes:
 
-- [notes](notes/)
+- [notes](notes/index.md)
 
 ### Rule:
 

@@ -1,6 +1,11 @@
 # IPFS commands
 # vim: nospell
 
+# _dnslink's IPNS key for websites (/ipns/$webkey)
+ipfs key list -l --ipns-base b58mh | grep KAG2
+webkey=$(ipfs key list -l --ipns-base=b58mh | grep -w websites | cut -d' ' -f1)
+# note a copy is name in mfs:/public/www
+
 # swarm connect to OVH server
 ipfs swarm connect /ip4/212.129.2.151/tcp/24001/ws/p2p/Qmd2iHMauVknbzZ7HFer7yNfStR4gLY1DSiih8kjquPzWV
 

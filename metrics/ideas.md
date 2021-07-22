@@ -1,5 +1,13 @@
 # ideas ...
 
+- slogan:
+   - blockchain for public good
+   - assurance not insurance
+   - life-protect: time to act
+   - help on the blockchain -> dream maker (site: <https://dreammaker.tk>)
+   - money upgrade : fiat -> PoW -> PoS -> Proof of Consciousness
+   - 
+
 - An Auth0 for CAs to have self-signed SSL CERT working within the browser for localhost or any host you own
 - everything is a tree (merkle-dag) for a new "git" merge
 - git as an ipfs server (i.e. exposing objects/ as a repository w/ all file accessed via git-lfs)

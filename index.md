@@ -2,8 +2,8 @@
 
 ## main items
 
- - [WIP](fwiki/WIP) & [[Today]]
- - [[action list|fwiki/AItems]] & [[agenda]], & [[Tasks]]
+ - [[Today]] & [WIP](notes/WIP) 
+ - [[action list|notes/AItems]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[notes/pmjournal]]
  - [[metrics]]
 
@@ -13,7 +13,7 @@
  
 ##  local wikies
 
- - [memo](../Documents/memo)
+ - [memo](memo/index)
  - [[file://mnt/usb/websites/netlify/presencesm.tk/DNSrecord.csv|DNS zones]]
  - Personal Wiki on [Gitea](http://localhost:3000/michelc) : <http://localhost:3000/michelc/journal/wiki/_pages>
 
