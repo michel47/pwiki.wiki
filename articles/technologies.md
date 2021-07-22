@@ -1,24 +1,28 @@
-# Amazing Technologies ...
+# BlockChain Technologies 
 
+## BlockRings
 
-ipms: DAG+CRDT
-mychelium: KYC+DAG+CRDT
+- ipms: [DAG+CRDT][BR]
+- mychelium: [KYC+DAG+CRDT][MYC]
 
+[BR]: https://blockring™.ml
+[MYC]: https://mychelium.ml
 
-ipld: 
-swarm:
-dat:
-atlas:
-ssb: scuttlebutt
+# Other Amazing Technologies ...
 
+- ipld: 
+- swarm: no DHT (deterministic hashing with Xor distance)
+- dat:
+- atlas:
+- ssb: scuttlebutt
 
-hyperledger
-arweave: permanent web
-chain.link: https://chain.link/
+- hyperledger
+- arweave: permanent web
+- chain.link: https://chain.link/
 
-identity based encryption (IBE)
+- identity based encryption (IBE)
 
-almost homomorphic PRFs [1]
+- almost homomorphic PRFs [1]
 
 
 [1]: https://eprint.iacr.org/2015/220.pdf
