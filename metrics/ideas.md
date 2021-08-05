@@ -1,5 +1,11 @@
 # ideas ...
 
+2021.08.05.06.41.19:
+
+- local currency that allow "allocation" of ressources (payement en "nature")
+   - la/le nature (carrots, cpu time, water, healthcare etc.)
+   
+
 - slogan:
    - blockchain for public good
    - assurance not insurance

@@ -32,12 +32,14 @@ curl -o $zfile http://127.0.0.1:8390/ipns/hologit.ml/rgutenberger/hgit.git/objec
 #pigz -d -z -k -c $zfile | xxd
 printf "\x1f\x8b\x08\x00\x00\x00\x00\x00" |cat - $zfile | zcat | xxd
 
-# carep extract :
+# (opensea) carep extract :
 git hash-object -t tree /dev/null
 tokenid=18791618300568609234455454998567998769890912531854579616928178010235435220993
 api_url="https://api.opensea.io/api/v1/assets?offset=0&limit=1&token_ids=$tokenid"
 png=$(curl -s $api_url | jq -r .assets[0].external_link)
 curl -s $png | convert png:- ppm:- | tail +4 | pigz -z -d -c | openssl sha1 -r
+
+xdg-open "https://api.opensea.io/api/v1/assets?offset=0&limit=1&token_ids=18791618300568609234455454998567998769890912531854579616928178026728109637633"
 
 
 # pick on image
@@ -56,6 +58,8 @@ cut -d' ' -f4 ~/.cache/locate/styb.log | tac | head -150 | viewi
 # a2ps | ps2pdf
 file=README.txt
 cat $file | a2ps -r -A fill -o - | ps2pdf - ${file%.*}.pdf
+ack . paper*.txt  | a2ps -1 -r -o - - | ps2pdf - papers.pdf
+
 
 # colored less
 cat screenlog.0 | less -r
