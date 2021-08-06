@@ -210,7 +210,8 @@ ipfs log level -- sum info
 
 
 # CAREP on keybase (https://keybase.pub/michelc/repo/carep/filestore/README.html)
-dat2png.pl -o out.png file.dat
+env IPFS_PATH=/run/user/1000/keybase/kbfs/public/$USER/repo/carep ipfs daemon
+[dat2png pl](dat2png.pl) -o out.png file.dat
 of=out.png
 env IPFS_PATH=/run/user/1000/keybase/kbfs/public/$USER/repo/carep ipfs add -Q --pin=false -w --raw-leaves --trickle --chunker size-1048576 --hash sha1 --cid-base base58btc $of
 
