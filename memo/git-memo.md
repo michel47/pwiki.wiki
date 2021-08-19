@@ -47,7 +47,7 @@ printf '' | git hash-object --stdin -t tree
 ```
 
 ```sh
-# creatre a commit manually
+# create a commit manually
 commitf=${1:-commit.txt}
 len=$(stat -c %s $commitf)
 echo "commit $len\\0"
@@ -66,6 +66,28 @@ echo -n "commit $len\0" | cat - $commitf | pigz -9 -z > $gitdir/objects/$shard/$
 echo $gitid > $gitdir/refs/heads/master
 ```
 
+
+```sh
+# git-delete: remove/delete a commited file rewrite history ... (right to erasure)
+# see also : https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+git hash-object get_pass.sh
+sha1=2c8282a1d083c1c8def510bad4dd1dafaff4ac7c
+git cat-file -p $sha1 | perl -S gitid.pl -16
+
+
+git stash
+git filter-branch --force --index-filter \
+  "git rm --cached --ignore-unmatch get_pass.pl" \
+  --prune-empty --tag-name-filter cat -- --all
+  
+  git gc --prune=now --aggressive
+  git push --force --verbose --dry-run
+  git push --force
+  
+
+```
+
+
 ```
 # show commit from an author
 git  rev-list --pretty --all -i --author=$USER
@@ -77,6 +99,10 @@ git var GIT_COMMITTER_IDENT
 
 git clone --recursive $(git rev-parse --git-dir) _cloned
 
+```
+
+
+```
 docker cp gitea_web_1:/data/gitea/conf/app.ini
 vi /keybase/private/michelc/gitea-conf/app.ini
 docker cp /keybase/private/michelc/gitea-conf/app.ini gitea_web_1:/data/gitea/conf/app.ini

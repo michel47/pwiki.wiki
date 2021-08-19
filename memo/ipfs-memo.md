@@ -1,6 +1,9 @@
 # IPFS commands
 # vim: nospell
 
+# garbage collection:
+ipfs repo gc | tee -a $HOME/etc/mutables/gc.log
+
 # _dnslink's IPNS key for websites (/ipns/$webkey)
 ipfs key list -l --ipns-base b58mh | grep KAG2
 webkey=$(ipfs key list -l --ipns-base=b58mh | grep -w websites | cut -d' ' -f1)
