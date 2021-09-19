@@ -1,6 +1,17 @@
 # memo file : $HOME/.memo/memo.*
 
+# timelog:
+start $project
+stop $project
+history | perl -S since.pl $(stat -c %Y history.log)
+
+HISTSINCE=$(stat -c %Y $HOME/.bash_history)
+perl -S stamp.pl $HISTSINCE
+
+
 perl -S stamp.pl 0 -29318100
+
+gzip -cd -k $HOME/.../ipfs/CIQ.loh.gz | perl -S uniq.pl | gzip -c > CIQ.loh.gz~
 
 # test if shell is interactive or not ?
 # see also: https://ipfs.io/ipfs/QmdGcPr65iMKNJXtJreELqj9jHSQAY2E3nkXa5Ked6eLck/
@@ -72,6 +83,9 @@ ip=$(curl -4 icanhazip.com)
 (cd images; locate -e /BG bg | grep '\.jpg$' | grep -v -e tantric -e XPN -e SFW > bg_img1.lof; xrand.sh bg_img1.lof)
 (cd images; xrand.sh bg_img.lof)
 (cd images; xrand.sh img_jpg.lof)
+
+# find recent:
+find ~ -mtime -1 -name "*.md" | sbyt
 
 # remove zero files
 find . -size 0 -delete
@@ -261,6 +275,9 @@ ctags-exuberant -h ".js" -R . ../snippets/js ../jsring/js ../mychelium/js
 
 /home/michelc/ipfs/ipfs-update versions | head -3
 
+# cleanup after iriunwebcam
+iriunwebcam; sudo rmmod v4l2loopback; sudo modprobe v4l2loopback exclusive_caps=1
+
 v4l2-ctl -d /dev/video0 -l
 v4l2-ctl -d /dev/video1 -l
 sudo modprobe v4l2loopback
@@ -372,6 +389,17 @@ vin=MVI_1234.MOV
 ffmpeg -y -v 0 -hide_banner -i "$vin" \
 -acodec libmp3lame -ac 1 -vcodec libx265 \
    -vf scale="trunc(oh*a/2)*2:360" "${vin%.*}.mp4"
+
+vin=in.mp4
+vid=${vin##*/}
+height=240
+ffmpeg -y -v 0 -i "$vin" \
+   -fs 20971520 \
+   -acodec libmp3lame -ac 1 \
+   -vcodec libx265 \
+   -vf scale="trunc(oh*a/2)*2:${height}" \
+   -hide_banner "${vid%.*}_${height}p.mp4"
+
 
 # execute code w/ YAML:
 python -c 'import yaml; yaml.load("!!python/object/new:os.system [echo EXPLOIT!]")'

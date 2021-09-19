@@ -3,6 +3,12 @@
 
 # garbage collection:
 ipfs repo gc | tee -a $HOME/etc/mutables/gc.log
+ipfs repo gc --stream-errors  | tee -a $HOME/etc/mutables/gc-errors.log
+
+# (re)compress CIQ list
+gzip -cd -k $HOME/.../ipfs/CIQ.loh.gz | cat CIQ.loh - | perl -S uniq.pl | gzip -c > CIQ.loh.gz~
+
+
 
 # _dnslink's IPNS key for websites (/ipns/$webkey)
 ipfs key list -l --ipns-base b58mh | grep KAG2
@@ -31,6 +37,8 @@ qm=$(ipfs add $1 -Q)
 ipfs object patch add-link QmUNLLsPACCz1vLxQVkXqqLX5R1X345qqfHbsf67hvA3Nn index.html $qm
 
 ls -1 ~/.../ipfs/*/*/keystore | grep -v -e ':' -e '^$' | tee keys.ls | key_name.pl
+
+locate keystore -A key_ | perl -S key_name.pl | perl -S uniq.pl
 
 # finding out peerids
 locate -e -r /config$ | is -fr | grep -v undo | ack '"PeerID":' --files-from=- | tee -a ~/.cache/mutables/peerids.list

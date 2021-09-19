@@ -9,7 +9,7 @@
 
 ### P2P is decentralized !
 
-- requires NAT traversal -> centra
+- requires NAT traversal -> re-centralized
 
 
 ### PublicKey Encryption is centralize (true)

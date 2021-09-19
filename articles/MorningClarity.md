@@ -24,6 +24,13 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - no to BTC style proof of work : this is entropic behavior and "pay your punition first" as we don't trust you... this is not put at risk some value, it destroy value and assume it is transfered to bitcoin
+  - a monnaie "temp libre" such that you can't get more than 1 month per month !
+  - synthetic AI is nothing else than differed BruteForce
+  - computational AI is a waste of energy unless it is quanticAI
+  - topTalent / talentAI : to pick and optimize profiles/skell with demands.
+  - hire at the exact Market Rate Distributed Talent Exchanges
+
   - ethical trust (obtained by comparing registry differences and conflicts)
   - ipfs version of termbin.com (file.git)
   - json overlay and underlay the same way we unionized *.idx (i.e. a la docker)

@@ -4,7 +4,7 @@
 # mother-of-all-code
 git clone https://ipfs.blockringtm.ml/ipns/hologit.ml/itrifone/8c8042a378f1db0ba13e0c8216590155.git . # instead of a git-init
 git init; ipfs get -o .git /ipns/hologit.ml/itrifone/8c8042a378f1db0ba13e0c8216590155.git
-git init; ipfs get -o .git /ipfs/QmVAYxfqekueSioMhpSk7gg5dDFFik9gCXvWL3SHf5sXh3/itrifone/8c8042a378f1db0ba13e0c8216590155.git
+ipfs get -o .git /ipfs/QmVAYxfqekueSioMhpSk7gg5dDFFik9gCXvWL3SHf5sXh3/itrifone/8c8042a378f1db0ba13e0c8216590155.git; git init
 git remote get-url origin
 git push -f origin master
 ```

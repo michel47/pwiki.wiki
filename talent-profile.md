@@ -39,3 +39,4 @@
 [2]: https://opensea.io/collection/dr-it-graphics
 [3]: https://opensea.io/collection/doctor-it-goodies
 [4]: https://opensea.io/collection/holo-verse
+[5]: https://talent.toptal.com/portal/jobs

@@ -28,4 +28,10 @@
 * empty file : https://duckduckgo.com/?q=!g+z6CfPsNrajGLLoNHWshz5fm6JwY2HBYLAyTARUUwwhWe
 * next HEAD : https://qwant.com/?q=%26g+z6CfPtNAKJVH5MJMTW8BrNxFANkRaqLqhSsjrBaR9FtP
   
-  
+# other nice technologies !  
+
+- swarm: (no DHT) https://www.ethswarm.org/
+- DAT: https://datprotocol.github.io/how-dat-works/ (mutable PK-AS)
+- IPLD: https://libp2p.io/ (immutable CAS)
+- peergos: https://peergos.org/technology (cryptree)
+- perkeep: https://perkeep.org

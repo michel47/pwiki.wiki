@@ -8,17 +8,22 @@
 [BR]: https://blockring™.ml
 [MYC]: https://mychelium.ml
 
-# Other Amazing Technologies ...
+# Other Amazing [(Neat) Technologies](NeatTech) ...
 
 - ipld: 
 - swarm: no DHT (deterministic hashing with Xor distance)
-- dat:
+- perkeep
+- dat: (pubkey-addressable store & hypercore/hyperdrive0
 - atlas:
+- peergos: ([cryptree](https://raw.githubusercontent.com/ianopolous/Peergos/master/papers/wuala-cryptree.pdf))
 - ssb: scuttlebutt
 
+- hypercore: signed, append-only logs.
 - hyperledger
 - arweave: permanent web
 - chain.link: https://chain.link/
+- nano: block-lattice
+- IoTA / tangle
 
 - identity based encryption (IBE)
 
@@ -43,7 +48,7 @@ see also [blockchains]
 
   - https://asecuritysite.com/encryption/wint
 
-## DAG valitity,
+## DAG validity,
 
  size timestamp, spot and owner are important metadata
  that required to be at every nodes with the assurance of a "blockchain" integrity 
