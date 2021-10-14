@@ -84,6 +84,11 @@ ip=$(curl -4 icanhazip.com)
 (cd images; xrand.sh bg_img.lof)
 (cd images; xrand.sh img_jpg.lof)
 
+# find recent big file
+find ~ /tmp /var/ /run/ -type f -mtime -1 2>/dev/null | tee yesterday.log | sbys
+find ~ /tmp /var/ /run/ -type f -atime +700 2>/dev/null | tee old.log
+
+
 # find recent:
 find ~ -mtime -1 -name "*.md" | sbyt
 

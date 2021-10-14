@@ -26,6 +26,8 @@
 - IoTA / tangle
 
 - identity based encryption (IBE)
+- WASM for smart contract
+- see: <https://www.youtube.com/watch?v=cbB3QEwWMlA>
 
 - almost homomorphic PRFs [1]
 
