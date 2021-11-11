@@ -31,6 +31,8 @@ PINNING_SERVICE_ENDPOINT="https://api.pinata.cloud/psa"
 ipfs pin remote service add $PINNING_SERVICE_NAME $PINNING_SERVICE_ENDPOINT $PINNING_SERVICE_KEY
 ipfs pin remote service ls --stat
 
+echo "uri:keybase:michelc" | ipfs add --cid-base base58btc --raw-leaves --hash sha3-224
+
 
 # naming a file w/in wrapper
 qm=$(ipfs add $1 -Q)

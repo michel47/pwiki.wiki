@@ -1,4 +1,4 @@
-## Business Strategy
+## Business Strategy: play the big GAME !
 
 1.
 

@@ -1,5 +1,8 @@
 # memo file : $HOME/.memo/memo.*
 
+# show display property: 
+xprop -root
+
 # timelog:
 start $project
 stop $project
