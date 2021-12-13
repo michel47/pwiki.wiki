@@ -10,6 +10,31 @@ git push -f origin master
 ```
 
 ```
+## git crypt ...
+ls -l .git/git-crypt/keys
+git-crypt init
+dirname=${PWD##*/}
+git-crypt export-key /keybase/private/$USER/sym_keys/git-crypt-${dirname}.key
+ls -l $(git rev-parse --git-dir)/git-crypt/keys/default
+cat > $(git rev-parse --show-toplevel)/.gitattributes <<EOT
+*.elm* filter=git-crypt diff=git-crypt
+*.sec* filter=git-crypt diff=git-crypt
+*.key* filter=git-crypt diff=git-crypt
+secrets/** filter=git-crypt diff=git-crypt
+.gitattributes !filter !diff
+EOT
+git add .gitattributes
+git commit -m "Configure git-crypt to encrypt confidential files"
+git crypt status 
+
+git crypt unlock
+git crypt lock
+git-crypt export-key -- - | gpg --symmetric --armor --output local.key.asc
+git add local.key.asc
+
+```
+
+```
 # opentimestamping 
 ots --btc-regtest  stamp $HOME/var/logs/qmclock.log
 ```
@@ -103,7 +128,8 @@ git clone --recursive $(git rev-parse --git-dir) _cloned
 
 
 ```
-docker cp gitea_web_1:/data/gitea/conf/app.ini
+# change gitea settings (dockerised)
+docker cp gitea_web_1:/data/gitea/conf/app.ini /keybase/private/michelc/gitea-conf/app.ini
 vi /keybase/private/michelc/gitea-conf/app.ini
 docker cp /keybase/private/michelc/gitea-conf/app.ini gitea_web_1:/data/gitea/conf/app.ini
 
@@ -255,3 +281,7 @@ git cat-file -p a3451f0e2b162b4e63b9ec8ad89eb0817d3c73cd | convert png:- ppm:- |
 curl -s http://127.0.0.1:8390/ipfs/QmZMmFMkXKy66tWWy9sveqWQ1Y8xGcpb2obWduJyCx1yEz/holoGit/nlogghe/nightingale.git/objects/a3/451f0e2b162b4e63b9ec8ad89eb0817d3c73cd | pigz -dz | cut -c15- | convert png:- ppm:- | tail +4 | ffplay - 
 
 ```
+
+<!-- vim: syntax=sh
+     colo bluechia
+-->

@@ -1,7 +1,27 @@
 # memo file : $HOME/.memo/memo.*
 
+# grab pixel color under mouse
+sudo apt-get install grabc
+xdotool getmouselocation | sed -e 's/x://' -e 's/y://' -e 's/ screen:.*$//'
+xwd -root -silent | convert xwd:- -depth 8 -crop "1x1+$X+$Y" txt:- | grep -om1 '#\w\+'
+import -window SomeWindow -crop 1x1+X+Y /tmp/grab.jpg
+
+
+# captive network detection (hotels)
+curl -i https://clients3.google.com/generate_204
+
 # show display property: 
 xprop -root
+
+# show window geometry
+#  see also:
+# - https://unix.stackexchange.com/questions/14159/how-do-i-find-the-window-dimensions-and-position-accurately-including-decoration
+# - wmiface: https://www.linux-apps.com/p/1127388
+xwininfo
+xwininfo -id $(xdotool getactivewindow)
+xdotool getactivewindow getwindowgeometry
+xdotool selectwindow getwindowgeometry
+xprop -id $(xdotool selectwindow) | grep EXTENT
 
 # timelog:
 start $project
@@ -56,7 +76,7 @@ curl -s $png | convert png:- ppm:- | tail +4 | pigz -z -d -c | openssl sha1 -r
 xdg-open "https://api.opensea.io/api/v1/assets?offset=0&limit=1&token_ids=18791618300568609234455454998567998769890912531854579616928178026728109637633"
 
 
-# pick on image
+# pick one image
 ls -1 *.jpg | randomize.pl | head -1 | xargs eog
 
 
@@ -113,7 +133,7 @@ eog "$(find . -name '*.jpg' | randomize.pl | head -1)"
 # find yesterday files :
 find ~/repo/*/ -mtime -2 -name '*.md' 2>/dev/null | grep -v undo
 
-# get a webpage w/ its dependancies
+# get a webpage w/ its dependancies using wget
 url=http://localhost:8088/gitlab.com/websites/offline.127/index.html
 wget --page-requisites --timestamping --no-clobber --convert-links  --no-directories --no-host-directories --span-hosts --directory-prefix _web --adjust-extension $url
 wget --page-requisites --timestamping --no-clobber --convert-links  --no-directories --no-host-directories --span-hosts --directory-prefix _web --adjust-extension -F -i _web/index.html

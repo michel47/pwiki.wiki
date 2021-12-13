@@ -1,6 +1,9 @@
 # IPFS commands
 # vim: nospell
 
+# filing ...
+env IPFS_PATH=$HOME/.../ipfs/usb/FILED ipfs add -w $file
+
 # garbage collection:
 ipfs repo gc | tee -a $HOME/etc/mutables/gc.log
 ipfs repo gc --stream-errors  | tee -a $HOME/etc/mutables/gc-errors.log
@@ -227,6 +230,8 @@ env IPFS_PATH=/run/user/1000/keybase/kbfs/public/$USER/repo/carep ipfs daemon
 [dat2png pl](dat2png.pl) -o out.png file.dat
 of=out.png
 env IPFS_PATH=/run/user/1000/keybase/kbfs/public/$USER/repo/carep ipfs add -Q --pin=false -w --raw-leaves --trickle --chunker size-1048576 --hash sha1 --cid-base base58btc $of
+# extract data from carep.png :
+cat $of | convert png:- ppm:- | tail +4 | xxd
 
 # testing server \
 ipfs cat /ipfs/v05AG04BJCLP7CPBI41KN683NDTP6MQBECS\
