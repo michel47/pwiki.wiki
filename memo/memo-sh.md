@@ -319,6 +319,10 @@ ffplay -v 0 -loop 0 $HOME/.../ipfs/usb/AUDIO/filestore/OM-MANTRA*.mp3 &
 sudo mpd add /
 sudo mpd --kill
 
+# converting m4a to mp3
+in=/media/$USER/4TB/audio/YouTube/in.m4a
+ffmpeg -i $in -vn out.mp3
+
 
 perl -S Markdown.pl ~/pwiki/README.md | lynx -stdin
 
