@@ -24,6 +24,7 @@
 - chain.link: https://chain.link/
 - nano: block-lattice
 - IoTA / tangle
+- algorand: <https://arxiv.org/pdf/1607.01341.pdf>
 
 - identity based encryption (IBE)
 - WASM for smart contract

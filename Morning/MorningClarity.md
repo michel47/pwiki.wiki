@@ -24,6 +24,7 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - Reuse BTC for its "hash commitment" functionality only w/o PoW but rather a median-consensus (BFT)
   - AIshell + AIvim w/ completion & memo
   - public coder w/ extreme coder
   - public notary as "RawShare"

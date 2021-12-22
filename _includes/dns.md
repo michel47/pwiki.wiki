@@ -889,5 +889,7 @@
 - [xn\--tm-1762a.ml](http://xn--tm-1762a.ml/) 2018-11-13 2022-11-13
 - [xn\--tm-1762a.tk](http://xn--tm-1762a.tk/) 2018-11-13 2022-11-13
 - [xn\--tm-qx72a.ml](http://xn--tm-qx72a.ml/) 2018-11-13 2022-11-13
+- [ricord.ml](http://ricord.ml/) 2018-12-18 2022-12-18
+- [jaune.gq](http://jaune.gq/) 2018-12-22 2022-12-22
 - [wisevest.gq](http://wisevest.gq/) 2018-12-23 2022-12-23
 - [yellowtm.gq](http://yellowtm.gq/) 2018-12-23 2022-12-23

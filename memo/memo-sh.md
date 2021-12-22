@@ -1,5 +1,9 @@
 # memo file : $HOME/.memo/memo.*
 
+
+# rounding time for timesheets:
+perl -S tround.pl 4:32 $(date +%d)
+
 # grab pixel color under mouse
 sudo apt-get install grabc
 xdotool getmouselocation | sed -e 's/x://' -e 's/y://' -e 's/ screen:.*$//'
