@@ -24,6 +24,8 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - access key requiring multi private/shared secrets xor-hash-dh(origin,source,recipient)
+  - BloomKeys as a way to reduce overal keys in a bigdata lake
   - Reuse BTC for its "hash commitment" functionality only w/o PoW but rather a median-consensus (BFT)
   - AIshell + AIvim w/ completion & memo
   - public coder w/ extreme coder

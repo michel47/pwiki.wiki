@@ -1,5 +1,8 @@
 # memo file : $HOME/.memo/memo.*
 
+## arbtt (automatic rule-based time tracker)
+arbtt-stats -f '$sampleage <= 24:00' 
+arbtt-stats  --filter='$date>='`date +"%Y-%m-%d"`
 
 # rounding time for timesheets:
 perl -S tround.pl 4:32 $(date +%d)

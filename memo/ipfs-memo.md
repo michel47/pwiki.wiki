@@ -220,6 +220,8 @@ ipfs log level -- bitswap_network fatal
 ipfs log level -- core debug
 
 
+ipfs log level -- all fatal
+ipfs log level -- cmds/http debug
 
 #ipfs log level -- sum critical
 ipfs log level -- sum info

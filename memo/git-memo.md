@@ -17,7 +17,7 @@ dirname=${PWD##*/}
 git-crypt export-key /keybase/private/$USER/sym_keys/git-crypt-${dirname}.key
 ls -l $(git rev-parse --git-dir)/git-crypt/keys/default
 cat > $(git rev-parse --show-toplevel)/.gitattributes <<EOT
-*.elm* filter=git-crypt diff=git-crypt
+*jwt* filter=git-crypt diff=git-crypt
 *.sec* filter=git-crypt diff=git-crypt
 *.key* filter=git-crypt diff=git-crypt
 secrets/** filter=git-crypt diff=git-crypt
@@ -31,6 +31,10 @@ git crypt unlock
 git crypt lock
 git-crypt export-key -- - | gpg --symmetric --armor --output local.key.asc
 git add local.key.asc
+echo RELOADAGENT | gpg-connect-agent # flush gpg password
+gpg --decrypt local.key.asc | xxd
+gpg --decrypt local.key.asc | git-crypt unlock -
+
 
 ```
 
