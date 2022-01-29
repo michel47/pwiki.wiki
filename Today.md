@@ -4,15 +4,13 @@ Plan for Today
 Date: {{HDATE}}\
 Subject: here is the [plan]
 
-Done : 
-2. ~~pay bill (swiss pass)~~
 
 [ADF]: http://wa.me/41798159016
 Michel's List:
 
-1. get train ticket for week in besac
-2. write for storage bill
-
+1. make an ipfsQueue API
+2. 
+3. write for storage bill
 4. check task [heap]
 5. write one letter
 6. pay a bill
@@ -34,6 +32,10 @@ previously started :
 #.
 #.
 #.
+
+Done : 
+2. ~~pay bill (swiss pass)~~
+1. ~~get train ticket for week in besac~~
 
 
 <!-- bucket list
