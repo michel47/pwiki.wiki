@@ -23,7 +23,6 @@ contracts can be excuted on different plateform such as
 - run contract on repl.i, gitpod or any other REPL server
 - run contract as a github action
 
-
 ### exemple:
 
 The smart-contract: [QmQMSbccamCxtDGknx3cqXHDkFBeJG2PG92phjnTk8nL5W][2]
@@ -49,5 +48,10 @@ The result of the execution of the [smart-contract][2] is :
 [2]: http://gateway.ipfs.io/ipfs/QmQMSbccamCxtDGknx3cqXHDkFBeJG2PG92phjnTk8nL5W
 [3]: http://localhost:8080/ipfs/QmagH2H5WrwBRshcxf9mvcCwvh7iACjWn7SsaWrcdX1qP3/std341
 
+### future of smart contract
+
+Now traditionally smart contract run "on-chain",
+however with MPC smart-contract can totally run off-chain
+and resulting transaction is signed with a MPC-signature
 
 
