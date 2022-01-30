@@ -24,6 +24,7 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - a stable coin is a coin that capture "deflation" i.e. in which sell price is exactly the same as it's original buying price.
   - access key requiring multi private/shared secrets xor-hash-dh(origin,source,recipient)
   - BloomKeys as a way to reduce overal keys in a bigdata lake
   - Reuse BTC for its "hash commitment" functionality only w/o PoW but rather a median-consensus (BFT)
