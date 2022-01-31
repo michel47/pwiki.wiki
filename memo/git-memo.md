@@ -1,5 +1,13 @@
 
 
+
+```sh
+# using lfs
+git lfs install
+git lfs migrate info --include-ref=master
+git lfs migrate info --everything --pointers=ignore --top=10
+git lfs migrate import --everything --include="*.tgz" --above=1Mb
+
 ```
 # mother-of-all-code
 git clone https://ipfs.blockringtm.ml/ipns/hologit.ml/itrifone/8c8042a378f1db0ba13e0c8216590155.git . # instead of a git-init

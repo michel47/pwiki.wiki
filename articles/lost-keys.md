@@ -28,4 +28,26 @@ The 3 items required for you to recover the wallet are all on the virtual side a
 [2]: https://ipfs.2read.net/ipfs/QmaUkLjD7oZFE1tAxS3Q67oEUAzBSHhKcQbdu1c5PdNj2M/
 
 
+## Rationale:
 
+ A lost wallet key, is like a tranfer of value to a burn addresss, the value is still there captured.
+ A burn coin: is a coin sent to a predictable public address (i.e. a never used wallet)
+ Detection of loss: the address if brute forcable if owner gives us a hint on a passphrase for the private key
+ consider spot (time-n-location) of transactions at the time of the burn, trace back the origin of funds to identified the purpose of the "burn" or the no purpuse of the "loss".
+ 
+ Note: burn are used to transfer value or redistribute coin, can we craft a proof of transfer ?
+ ```
+   if (YES) { burnt to a wallet which address is the hash of a fingerprint of the recipient address
+       if we "re-extract" the lost coin then we dilute the recipient value
+   } elsif (NO) {
+       value can be re-captured, the burn was not intentional
+       (side question how to capture intention ...)
+   }
+ ```
+ History AI analysis to confirm
+ 
+ in order to be "friendly" extraction at only 11% rate (~ tax on fortunes)
+ 
+ minting coin : transaction pegged on hash of (burning tx and price at spot)
+ this makes it non speculative !
+ 
