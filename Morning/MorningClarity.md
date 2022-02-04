@@ -24,6 +24,7 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - dusting burn-coin : bet on the proof of lost, loan its value and charge an +11% tax to mitigate the risk of false proof
   - a stable coin is a coin that capture "deflation" i.e. in which sell price is exactly the same as it's original buying price.
   - access key requiring multi private/shared secrets xor-hash-dh(origin,source,recipient)
   - BloomKeys as a way to reduce overal keys in a bigdata lake

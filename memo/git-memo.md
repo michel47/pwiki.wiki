@@ -1,5 +1,16 @@
 
 
+```sh
+# files modified in previous commit
+git log -1 --oneline --name-status
+git log  --oneline --stat
+git show --stat --oneline HEAD^..HEAD
+git show --pretty="" --name-status
+gitid=01229143a2d4e62d133a95f4b55f70149b9a0d1f
+git ls-tree -r $gitid
+git diff-tree  -r $gitid
+git diff-tree  --name-status -r @{1} master
+```
 
 ```sh
 # using lfs

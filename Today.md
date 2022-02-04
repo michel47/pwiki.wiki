@@ -6,6 +6,7 @@ Subject: here is the [plan]
 
 
 [ADF]: http://wa.me/41798159016
+
 Michel's List:
 
 1. make an ipfsQueue API

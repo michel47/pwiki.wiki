@@ -926,3 +926,5 @@
 - [swisskey.gq](http://swisskey.gq/) 2022-01-23 2023-01-23
 - [swisskey.ml](http://swisskey.ml/) 2022-01-23 2023-01-23
 - [swisskey.tk](http://swisskey.tk/) 2022-01-23 2023-01-23
+- [ghealth.ml](http://ghealth.ml/) 2022-01-31 2023-01-31
+- [phealth.ml](http://phealth.ml/) 2022-01-31 2023-01-31
