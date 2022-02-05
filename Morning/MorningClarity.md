@@ -15,6 +15,7 @@ Yesterday was $YesterDate$
 
 *Priority*:
 
+ - sync'ed network using cryptographic DLL (VDF)
  - cleanup funds situation 
  - move funds to US account via borderless bank
  - call tax office for negociating a recovery plan
