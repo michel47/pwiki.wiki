@@ -9,13 +9,13 @@ Subject: here is the [plan]
 
 Michel's List:
 
-1. make an ipfsQueue API
-2. 
-3. write for storage bill
-4. check task [heap]
-5. write one letter
-6. pay a bill
-7. clean kitchen
+2. make an ipfsQueue API
+3. 
+4. write for storage bill
+5. check task [heap]
+6. write one letter
+7. pay a bill
+8. clean kitchen
 #. finish living room
 4. write letter to huissier
 6. write Intrum
@@ -23,8 +23,14 @@ Michel's List:
 8. move fund w/i WF
 9. capture UBS balance sheet
 4.
-5.
-6.
+
+Challenges
+
+1. LiN LaPoste broken
+2. pay 66
+3. pay TP (old Paris tax TF verify Nice and Mrs)
+4. Feb 28th ask for attendance via visio ?
+5. write to judge and LD (+? lawyer)
 
 previously started :
 
