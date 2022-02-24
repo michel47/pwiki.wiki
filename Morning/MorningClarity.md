@@ -25,6 +25,11 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - sound to increase bioavability of nutriments
+  - physical,mental,emotional,biological,imunity,hormonal health tracker a la "uptimebot" improve what you track
+  - Global Brain/Heart : giant-event-driven tree-sheets with NLP/Markov/Bayesian filters
+  - ML "Not" traget predictor
+  - Blockchain in its simplest form + wallet,balance,views etc. as "cached" Smart contract running on any engine
   - dusting burn-coin : bet on the proof of lost, loan its value and charge an +11% tax to mitigate the risk of false proof
   - a stable coin is a coin that capture "deflation" i.e. in which sell price is exactly the same as it's original buying price.
   - access key requiring multi private/shared secrets xor-hash-dh(origin,source,recipient)

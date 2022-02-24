@@ -1,5 +1,9 @@
 # memo file : $HOME/.memo/memo.*
 
+## tailwind css
+npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
+
+
 ## arbtt (automatic rule-based time tracker)
 arbtt-stats -f '$sampleage <= 24:00' 
 arbtt-stats  --filter='$date>='`date +"%Y-%m-%d"`
