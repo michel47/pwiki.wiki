@@ -1,5 +1,18 @@
 
 
+# git initialization
+git init
+gitdir=$(git rev-parse --show-toplevel)
+cd $(git rev-parse --show-toplevel)
+ipfs get -o .git /ipfs/QmVAYxfqekueSioMhpSk7gg5dDFFik9gCXvWL3SHf5sXh3/itrifone/8c8042a378f1db0ba13e0c8216590155.git;
+gitid=$(git rev-parse HEAD)
+echo gitid: $(git rev-parse HEAD)
+git crypt init
+git ots init
+git remote add origin git@gitea.localhost:others/myrepo.git
+git info set
+git user
+
 ```sh
 # files modified in previous commit
 git log -1 --oneline --name-status
@@ -171,7 +184,7 @@ git log --reverse -1 --all --full-history -- $file
 git log --reverse --pretty=oneline --format="%d" --all --full-history -- $file
 git -C ${file%/*} log --reverse --format="%cd" --all --full-history ${file##*/}
 
-# rename a remote master branch
+# git rename a remote master branch
 xdg-open https://www.w3docs.com/snippets/git/how-to-rename-git-local-and-remote-branches.html
 git branch -m master source
 git push origin -u source

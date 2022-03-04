@@ -15,6 +15,10 @@ Yesterday was $YesterDate$
 
 *Priority*:
 
+ - Stoppable blockchain ("forbidden wallet")
+ - DEX were price is set with "median" orderbook no nanotrade, no "extractive" manipulation
+ - price set by AMM can be manipulated via "GameStop" effect
+ - meta/holo-verse are attactive as "freedom playground" (escaping real world rules, governance heaven)
  - sync'ed network using cryptographic DLL (VDF)
  - cleanup funds situation 
  - move funds to US account via borderless bank
@@ -25,6 +29,9 @@ Yesterday was $YesterDate$
 
 # Insight:
 
+  - unique service or "non-competition" market (hedge market)
+  - SQLogin style with "secret keeper" to return API key for "client-run" app
+  - median-distributed-consensus: using a chain crawler to "validate random branch" and the last 12 blocks (optimist algo vs. global)
   - sound to increase bioavability of nutriments
   - physical,mental,emotional,biological,imunity,hormonal health tracker a la "uptimebot" improve what you track
   - Global Brain/Heart : giant-event-driven tree-sheets with NLP/Markov/Bayesian filters

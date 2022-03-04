@@ -1,5 +1,6 @@
 # memo file : $HOME/.memo/memo.*
 
+
 ## tailwind css
 npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
 
@@ -315,7 +316,8 @@ ctags-exuberant -h ".js" -R . ../snippets/js ../jsring/js ../mychelium/js
 /home/michelc/ipfs/ipfs-update versions | head -3
 
 # cleanup after iriunwebcam
-iriunwebcam; sudo rmmod v4l2loopback; sudo modprobe v4l2loopback exclusive_caps=1
+iriunwebcam &&
+sudo rmmod v4l2loopback; sudo modprobe v4l2loopback exclusive_caps=1
 
 v4l2-ctl -d /dev/video0 -l
 v4l2-ctl -d /dev/video1 -l
