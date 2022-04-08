@@ -4,6 +4,16 @@
 ## tailwind css
 npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
 
+## anbox
+sudo systemctl --user stop anbox-session-manager.service
+sudo systemctl stop anbox-container-manager.service
+sudo systemctl start anbox-container-manager.service
+systemctl status anbox-container-manager.service
+systemctl --user start anbox-session-manager.service
+systemctl --user status anbox-session-manager.service
+anbox launch --package=org.anbox.appmgr --component=org.anbox.appmgr.AppViewActivity
+
+
 
 ## arbtt (automatic rule-based time tracker)
 arbtt-stats -f '$sampleage <= 24:00' 

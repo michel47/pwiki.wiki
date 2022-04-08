@@ -184,6 +184,14 @@ git log --reverse -1 --all --full-history -- $file
 git log --reverse --pretty=oneline --format="%d" --all --full-history -- $file
 git -C ${file%/*} log --reverse --format="%cd" --all --full-history ${file##*/}
 
+# rename master branch to main (gitlab)
+git branch -m master main
+xdg-open https://gitlab.com/phenomx/finances/forecast/-/settings/repository
+
+git push -f origin -u main
+git push origin --delete master
+
+
 # git rename a remote master branch
 xdg-open https://www.w3docs.com/snippets/git/how-to-rename-git-local-and-remote-branches.html
 git branch -m master source
