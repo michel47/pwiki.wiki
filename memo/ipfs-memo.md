@@ -1,4 +1,5 @@
 # IPFS commands
+```sh
 # vim: nospell
 
 # filing ...
@@ -449,3 +450,6 @@ locate -r /publish.sh$ | grep -v undo | ack "ipfs add" --shell --files-from=-
 
 # archiving all web images ... \
 find -L /usr/local/share/doc/civetweb/ -name *.jpg -exec ipfs add --raw-leaves  --trickle --chunker size-1048576 --hash sha1 {} \;
+
+
+```
