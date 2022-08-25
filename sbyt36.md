@@ -1,7 +1,7 @@
 ## marked down by time
 
-+ 2022-08-25 13.52.17 47607B [[.:sbyt|sbyt]]
-+ 2022-08-25 12.27.36 935B [[.:index|index]]
++ 2022-08-25 13.52.42 25290B [[sbyt]]
++ 2022-08-25 12.27.36 935B [[index]]
 + 2022-08-17 17.42.51 1676B [[articles:biometrics|biometrics]]
 + 2022-08-17 17.38.49 0B [[articles:2022-06-01|2022-06-01]]
 + 2022-08-17 12.24.39 67266B [[_includes:dns|dns]]
@@ -30,7 +30,7 @@
 + 2022-05-21 23.02.16 355B [[articles:Programmed Obsolescence|Programmed Obsolescence]]
 + 2022-05-21 19.25.45 1411B [[obsidian:SOLwallets|SOLwallets]]
 + 2022-05-19 14.31.27 203B [[XR:telegram|telegram]]
-+ 2022-05-19 12.07.45 168B [[.:Indexing all Markdown files|Indexing all Markdown files]]
++ 2022-05-19 12.07.45 168B [[Indexing all Markdown files]]
 + 2022-05-19 11.55.51 133B [[obsidian:reference naming system|reference naming system]]
 + 2022-04-26 20.51.48 785B [[articles:universal-property|universal-property]]
 + 2022-04-12 19.37.43 6416B [[articles:crypto-crime|crypto-crime]]
