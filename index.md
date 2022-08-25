@@ -6,7 +6,7 @@
  - [[action list|AItems]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[notes/pmjournal]]
  - [[metrics]]
-<br>
+   <br>
  - [documents](documents)
  - [references](references)
  - [projects](projects) &amp; [tools](tools)
