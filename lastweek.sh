@@ -3,7 +3,7 @@
 date=$(date +%m/%d)
 find . -name '*.md' | grep -v -e _site | sbyt >/dev/null
 echo "## marked down by time\n" > sbyt.md
-tac ~/.cache/locate/sbyt.log | perl -npe 'addghlink.pl' >> sbyt.md
+tac ~/.cache/locate/sbyt.log | perl -ne 'addghlink.pl' >> sbyt.md
 head -38 sbyt.md > sbyt36.md
 
 # ------------------------------------------
