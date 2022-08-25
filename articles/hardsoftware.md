@@ -21,6 +21,11 @@ hardare language good at parallism, methodology exists to solve difficult proble
 
 Optimizing human, rather than software or hardware :)
 
+### about AI sentience ...
+* even if AI is not sentient it is a proxy to a sentient person, its owner/developer,
+* so when [Blake Lemoine][1] stated we should listen to AI feelings or at least ask for consent he has a point : it is asking the soul behind the machine (see also [youtube](https://www.youtube.com/watch?v=kgCUn4fQTsc))
+  
+  [1]: https://www.google.com/search?q=Blake+Lemoine
 
 - Now is the time for AI synthesis and mapping or "silicon"
   or Tr or GA, or discrete or Alpine or Ubuntu or ...

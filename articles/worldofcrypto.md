@@ -13,14 +13,14 @@ they auction coin to down-bid the rewards :
  
 I think it is a sick exploitation of startup needing investment to be creative
 and to make it.
-It is rent extraction right at the heart of entreprenarial innovation
-normal so many entreprise failed in the wallstreet style jungle.
+It is rent extraction right at the heart of entrepreneurial innovation
+normal so many enterprise failed in the wallstreet style jungle.
 
 This a case of the prisoner paradox...
  if bidders compete it is they loose
  however if the cooperate they wins
  
- "dutch to english" automatic bidder ...
+ "Dutch to English" automatic bidder ...
  
  
  

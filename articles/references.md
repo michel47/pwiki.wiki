@@ -2,7 +2,7 @@
 
 - [[index|VimwikiIndex]]
 - [long term memory](long-term-memory)
-- [[notes]]
+- [[tokens/gift/notes]]
 - [[minutes]]
 - [[../accounts]]
 - [[ToK]]

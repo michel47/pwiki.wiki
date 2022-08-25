@@ -7,8 +7,8 @@
 
 [BR]: https://blockring™.ml
 [MYC]: https://mychelium.ml
-
-# Other Amazing [(Neat) Technologies](NeatTech) ...
+---
+# Other amazing [(Neat) Technologies](NeatTech) ...
 
 - ipld: 
 - swarm: no DHT (deterministic hashing with Xor distance)
@@ -16,7 +16,7 @@
 - dat: (pubkey-addressable store & hypercore/hyperdrive0
 - atlas:
 - peergos: ([cryptree](https://raw.githubusercontent.com/ianopolous/Peergos/master/papers/wuala-cryptree.pdf))
-- ssb: scuttlebutt
+- ssb: [[scuttlebutt]] ([ssb](https://scuttlebutt.nz/))
 
 - hypercore: signed, append-only logs.
 - hyperledger
@@ -25,7 +25,7 @@
 - nano: block-lattice
 - IoTA / tangle
 - algorand: <https://arxiv.org/pdf/1607.01341.pdf>
-
+* maidSafe: https://maidsafe.net/ ([SAFE](https://safenetwork.tech/) network)
 - identity based encryption (IBE)
 - WASM for smart contract
 - see: <https://www.youtube.com/watch?v=cbB3QEwWMlA>
@@ -34,7 +34,7 @@
 
 
 [1]: https://eprint.iacr.org/2015/220.pdf
-
+---
 ## ocean protocol:
 
  data token (w/ double spending protocol)
@@ -46,11 +46,12 @@
   - fongible token so you can manage ACL by distributed token 
 
 see also [blockchains]
-
+---
 ## Winternitz-OTS one-time-signature (Quantum resistant)
 
   - https://asecuritysite.com/encryption/wint
 
+---
 ## DAG validity,
 
  size timestamp, spot and owner are important metadata

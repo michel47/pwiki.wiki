@@ -16,7 +16,7 @@ and
 I believed until we acquire an herd *umanity* the virus will be hosted
 in our body to complete the upgrade.
 
-So the is no come back from LOVID20,
+So the is no come back from #LOVID20,
 we have to be courageous as we are the new humanity pioneers
 
 What does it means

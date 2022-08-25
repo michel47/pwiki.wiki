@@ -62,7 +62,13 @@
 
  * pandoc
  * jekyll
+ * [[mobirise]]
+ 
+## knowledge base
 
+* [GitJournal](https://duckduckgo.com/?q=GitJournal)
+* [Joplin](https://duckduckgo.com/?q=joplin+app)
+* [Obsidian](https://duckduckgo.com/?q=obsidian+knowledge)
  
 
 ## noticed [[noticed|...]]
@@ -71,6 +77,7 @@
 
 ### tools to review and test
  * lektor <https://www.getlektor.com/docs/what/>
+ * gooddata: https://www.gooddata.com/pricing/
 
 ### referenced links (md)
 

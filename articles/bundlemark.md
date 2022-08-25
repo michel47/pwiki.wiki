@@ -13,7 +13,7 @@ format is simple : plain text
 # comment
 {{Title}}
 {{URL}}
-<i style="color: lightgrey"><--- emply line</i>
+<i style="color: lightgrey"><--- empty line</i>
 #...
 ```
 
