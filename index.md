@@ -3,10 +3,10 @@
 ## main items
 
  - [[Today]] & [WIP](notes/WIP) 
- - [[action list|notes/AItems]] & [[agenda]], & [[Tasks]]
+ - [[action list|AItems]] & [[agenda]], & [[Tasks]]
  - [[notes]], [[ideas]], [[notes/pmjournal]]
  - [[metrics]]
-
+<br>
  - [documents](documents)
  - [references](references)
  - [projects](projects) &amp; [tools](tools)
