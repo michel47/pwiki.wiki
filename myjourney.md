@@ -11,6 +11,115 @@ no worry to have, I will pull the alarm if needing.
 <br>
 so in reverse chronology :
 
+<<<<<<< HEAD
+=======
+### Mon May 11 14:36:56 CEST 2020
+
+itchy eyes
+light headache
+soar thoat 
+urticare
+short breath on steady effort (flat bike ride)
+.
+
+### Sat Apr 25 04:44:38 CEST 2020
+ - goopy ichy eyes in the morning
+ - stuffy throat
+ - headache
+
+### Fri
+
+ - difficulties breathin at night
+ - sore throat
+ - dry eyes
+
+### Thu
+
+ - getting worse or get a mutation
+ - clay garlening, vits., Vita Fon water in eyes
+
+### Wed
+
+ - totally short of breath, biking outside
+ - worst than the first time
+ - starting the teas again
+
+### Tue
+
+### Mon Apr 20 12:26:30 CEST 2020
+
+ - woke up at 3am
+ - dry eyes
+
+### Sun Apr 19 15:32:01 CEST 2020
+
+ - muscle pain and headache
+ - no cough
+ - hurting eyes
+
+### Sat Apr 18 04:44:24 CEST 2020
+
+ - eyes woke me up at 3am-ish
+ - 4th week !
+ - went to the store for the 1st time since symptoms
+
+
+### Fri Apr 17 07:31:16 CEST 2020
+
+ - dry eyes are wake-up time
+ - small headache this morning
+ - itchy eyes all along the day (wash w/ boxwood tea)
+ - muscle pain (arms, legs)
+
+### Thu Apr 16 17:38:04 CEST 2020
+
+ - went out to the farm (1st outing!)
+
+### Wed Apr 15
+
+ - short night !
+
+### Mon Apr 13 05:25:31 CEST 2020
+
+ - not totally perfect breath before sleep
+ - "[un chat dans la gorge][cdg]" the morning
+ - eyes still itchy at woke up time
+
+[cdg]: https://duckduckgo.com/?q=!gt+un+chat+dans+la+gorge
+
+### Sun Apr 12 04:29:39 CEST 2020
+
+ - some shortness in the previous evening
+ - weight on lungs in the morning
+ - sensitive amigdal
+ - as if I have a second round of symptoms (mutation? re-infection))
+   however it is milder
+
+### 
+ - taff night for Colleen too
+ - dry eyes in the morning
+ - wash is up w/ saline
+ - vitamins C, omega3 zinc, 
+
+### Fri Apr 10 06:01:02 CEST 2020
+
+ - stuffy troat at wake up
+ - back muscle pain
+ - and light "point de cote" (heart side)
+ - agitated night, difficulty breathing at start
+
+### Thu Apr  9 06:52:51 CEST 2020
+
+ - dry eyes at wake up time
+ - little chest pain in the morning (left side)
+ - afternoon eyes were ok
+ - breathing over pine niddle hot water
+
+### Thu Apr  8 07:04:02 CEST 2020
+
+ - ichy eyes most of day
+
+>>>>>>> 3e66df03530cebcf372348c13463e042e4410945
 ### Tue Apr  7 04:11:13 CEST 2020
 
  - eyes hurt ..., dry etc.

@@ -2,6 +2,13 @@
 
 ... in reverse chronology 
 
+<<<<<<< HEAD
+=======
+[[2021.07.21]]: soar throat
+
+[[2021.07.20]]: light headache
+
+>>>>>>> 3e66df03530cebcf372348c13463e042e4410945
 [[diary:2020-02-06|2020-02-06]]: light vertigo this morning + nausea still
   - clay
 

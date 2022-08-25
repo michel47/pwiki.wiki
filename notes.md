@@ -1,10 +1,422 @@
 # Some Random Notes ... $Date: {{DATE}} $
+<<<<<<< HEAD
 
+=======
+>>>>>>> 3e66df03530cebcf372348c13463e042e4410945
 
 => draft a message in [scratchpad](file://home/michelc/scratchpad.txt)
 <br>=> artifacts on file ([my98e](https://sys.artifacts.ai/my98e/)) !
 
+<<<<<<< HEAD
 ## 
+=======
+
+### keybase signed notes:
+
+- [notes](notes/index.md)
+
+### Rule:
+
+ -  There is no-one "anonymous" on the KIN network...
+ -  ( AI is anonymous, and any communication is point 2 point
+      and therefore it requires a "pre-meeting" )
+ -  however public communication (one to many) is anonymous
+
+ "Coincidence is God's way of remaining anonymous" ~ Albert Einstein
+
+
+### AItems
+
+ - check the "milestones" features for gitlab -> w/ webpage to view the roadmap
+ - see also [AItems](AItems.md)
+
+### fairKit (1st release)
+
+ - IPFS
+ - GIT (client,server, locally-centralized repository)
+ - fairPad
+ - fairBook (gitbook legacy)
+     enquiry: can hook bookstack to [gitbook][1] ?
+ - fairWiki (can be git's wiki)
+ - fairCryption (keybase for the fairKIN P2P creation)
+ - fairLinks (resolver)
+
+[1]: https://www.bookstackapp.com/#features
+
+### Section 1
+
+- FairCryption
+- FairAtoms
+- Fairpad (ether pad/ framapad)
+- FairGit 
+- FairGate
+- FairDNS and fairLNS (Domain and Location Naming Services)
+- FairGateway ( like https://ipfs.blockringtm.ml ) (ethical gateways)
+- FairCode (IRP) (lists; algo, hashes etc.)
+- FairTools
+- FairBridge
+- FairKit (IPFS mobile/iPad/computer): Package management i.e. installation of fairSphere to have graceful installation)
+- fairRing
+- FairMemory: IPFS (storage / database backend /  expiration pad)   https://framagit.org/fairsphere/fairmemory: should fairmemory be added here as it’s where we distribute the fairatms to (short term/ long term memory) 
+
+### Section 2 (clipup)
+
+- FairDoc (fairbook & fairpad)
+- FairBlog
+- FairJournal ; note taking app to create fairAtoms :
+- FairMedia
+- FairContent
+- FairAssets
+- Fairwiki
+- FairLinks
+- FairBooks (gitbook legacy, https://www.bookstackapp.com/)
+- FairGuides
+ 
+
+
+### fairMemory
+
+ - digital technology is nothing more than a "Memory Aid"
+ - krystal technology is the integration of that memory in the organic world
+   (krystal is bridging digital and organic)
+
+### fairJourney :
+
+ - past trajectory : trail (generated w. fairlogs)
+ - future trajectory : projected destiny 
+
+
+
+### universal law
+ - law polarity
+ (frequencies give the keys)
+
+ - security is always from 2 points for KIO
+ - system is open, each sphere is autonomous and have its own "law policing" intelligence
+ - smart-contract can provide "zero-knowledge-proof" you abide by a contract :
+    opening "verse" for you to join
+
+ - fairKit doc on "readthedocs.org"
+
+ - star tail (your journey / star map)
+
+
+### protected by "resonnance"
+
+ - digital protection 
+ - DNA (KiQ)
+ - emotions (iQ)
+ - universal laws (politic / passport ...)
+ - cosmic laws
+ - heart mind, body, soul (light Q)
+
+
+### site w/ "expirable" post-stramps"
+
+like "park-meters" !
+
+### DiT (true distributed GIT)
+
+using P2P for storing mutables... and STUN TURN "cafes" for repository "routing"
+
+### ACL and access management
+
+ACL based 
+Role based
+
+target share: sym-keys encrypted w/ public keys (add to metadata of file)
+
+### a change.org avec valeur legale
+
+5G petition removed on change.org: https://127.0.0.1:8080/ipfs/QmUPYpnbu7x5i63SCrsVeAbvLsHWgiZxNkvU6nKSuAkLqW
+more about "automatic censorship and liability"
+
+
+### identity as a NFT owned by a CU !
+
+a simple file with an unique ID, will do
+(automatic registration ...)
+
+ hash.1, hash.2 etc.. to deal with name space collision
+
+ -- Identity is just some data attached to a key 
+    All we need is some kind of data web 🕸
+
+### recently edited (w/ log in filestore)
+
+/my/recent/edited
+
+
+### gc-bank : believe in your future
+
+write yourself a check w/ GC-BANK 
+
+ creating abundance
+ 
+ 
+...
+
+### kilometer notes convention
+
+ s/.  /.\n/g
+ s/  */ /g
+ s/\n/&lt;br>\n/g
+
+### turning security upside down ?
+
+dont lock your own computer (in a jail),
+do the other way around
+
+put the outside in a box and set you free !
+
+(outbound w/o inbound ?)
+
+
+### "manual cache" a la decentralized / i.e local varnish/nynx
+
+  w/ extensive caching over IPFS and always hit "304" unless "manual miss" 
+  a sort of caching firewall
+  
+  run the internet in a jailbox !
+
+### gist-asciidoctor et al.
+
+data: .yml
+table: .csv
+text: / article / wiki : .md
+books: .asciidoc
+diagram: .dot .uml
+
+etherpad :
+  
+
+
+### new git hash
+
+use compress size in the blob header as it carries an entropy measure
+
+### 226
+
+ make a logger server using A-IM header
+ https://evertpot.com/http/226-im-used
+
+### mutable files
+
+ * filestore place : filestore/:YYYY/:MM/:DD/:shard/:cname.:ext
+ * global inode: /media/KINODE/blocks/
+
+
+### mandalas :
+
+ http://thenewcode.com/1149/Orbital-Resonance-in-SVG
+ a/o
+ http://thenewcode.com/1141/Recursive-SVG-Designs-Part-1
+ 
+
+### oob channel to send code, view with xor "glasses" only
+
+http://thenewcode.com/1116/Put-On-The-Sunglasses-Frank-An-Interactive-with-SVG-Masks
+
+can be used are "turing test" as it will "identify"
+the owner... (global self sovereign ID to replace all CAPTCHA)
+
+http://thenewcode.com/1116/Put-On-The-Sunglasses-Frank-An-Interactive-with-SVG-Masks
+
+
+### faircompass 
+
+we direction to guide you 
+as in http://thenewcode.com/524/Lost-An-SVG-Compass-Rose-Generator
+
+.
+
+### bash w/ audio
+
+with swichable local or remote shell 
+for live co-coding...
+option for more than 2
+
+1. connect to a session (webRTC meeting place)
+2. pass the "bâton de command" 
+3. STDIN is send to selected bash, STDOUT is broadcasted w/ voice
+
+...
+
+(kinstart project)
+
+### fairavatar (federated over IPFS)
+
+using peerid,orcid,openid etc.
+see also [*](https://www.one-tab.com/page/HVNHlkE7S52jb3c3V-u_aA)
+
+.
+
+### federated server 
+
+ using dns to find out the server a la "libravatar"
+ 
+ dig +short SRV _avatars._tcp.EMAILDOMAIN
+ 0 0 80 avatars.example.com.
+
+### salty hash
+
+  use the salt before hashing the content,
+  where salt is the hash of filename keyed data
+  
+for instance in :
+{"data":"CAE=","links":[{"Cid":{"/":"QmYAXgX8ARiriupMQsbGXtKdDyGzWry1YV3sycKw1qqmgH"},"Name":"hello.txt","Size":0}]}
+salt = mhash2('hello.txt',"CAE=")
+
+the resulting multihash is "mf(salt=hash(alg1,name,data),7).mf(hash(alg2,content,salt),32-7)
+
+is it really useful ? ... any wrapper w/ a nonce is "salty" 
+
+
+### blockRing based compliance monitor
+
+use a spot tracker with hand-soap dispencer etc..
+with connected "cashier" with blockchain registered carrier
+
+### artifacts filing ...
+
+https://www.one-tab.com/page/0EABtdfOQBicWA7ijvMLDQ
+
+source: https://github.com/Krysthal-Intelligence-Network/fairLedger/blob/master/tables/qm.md
+
+### 60s TikTok as a carep repository !
+
+pack content in frame at 24fps -> 24*60 = 1440 objects
+
+720p => 3.796GB of raw-data
+
+assuming 4bit per color it is still more than 1.8GB
+
+
+### PoW replaced by proof of "stream"
+
+ source resource cannot be deliver w/o stream ...
+ therefore it give us a proof of elapsed time.
+
+ a fast hashing farm can travel in its own future,
+ however has to slow down to everyone's pace to be part to everyone's reality
+
+### use ads as notification space
+
+usually they are "placed" in the way : perfect for notification !
+
+
+### brain transfer 
+
+TheBrain revisited : 3 brains for collaboration and "drag-n-drop" of thoughts
+(yours,mine,master)
+
+
+### fibo or krysthal  ?
+
+The grid test !
+(using FFT to extract the grid ... then 12pts vs 10pts)
+i.e. different harmonic content
+
+.
+
+
+
+### Stenography using Jot language (
+
+any binary stream is a program :
+
+Petr Pudlák (https://cstheory.stackexchange.com/users/10336/petr-pudl%c3%a1k), What are the simplest turing-complete systems?, URL (version: 2013-07-03): https://cstheory.stackexchange.com/q/18235
+
+see also [*](https://en.wikipedia.org/wiki/Iota_and_Jot)
+
+as a side note [svg] is turing complete
+
+> SVG: PostScript is TC by design, but what about the more modern vector graphics image format, SVG, which is written as XML, a (usually) not-TC document language? SVG also allows a slow encoding of Rule 110 (SVG files can be made arbitrarily large) and so is as TC as anything else.
+> If that’s not enough, the SVG standard is large and occasionally horrifying: the (failed) SVG 1.2 standard tried to add to SVG images the ability to open raw network sockets.)
+
+[svg]: https://github.com/tom-p-reichel/svg-is-turing-complete
+.
+
+## PoE w/ leaves
+
+publish directory trees without leaves content...
+a/o replace leaves with wrapper for ACL / REDIRECT / warning / mutable
+mutable + spot = immutable
+
+(space-time machine)
+
+## demoRing (parallel fairVerse)
+
+ConsciousBeings (aka CB) who don't run IPFS are directed to a centralized version
+of IPFS i.e. "heliohost" version of the gateway storing
+QCU & artifacts in cold storage while user running ther
+mfs w/i the browser, this way the can have the full experience
+in isolation of the "real" fairVerse 
+
+
+## captcha etc.
+
+turing test : human vs machine 
+
+human able to talk (natural language)
+
+Proof of balance (hCaptcha)
+Proof of person (flip challenge: Winograd Schema Challenge (WSC))
+
+- idea on the capability of human of common sense
+- anti Sybil (small grow of network) : /!\ not scalable a la "G1"
+- turst build over history 
+- The social network are fast mixing,
+  meaning that a random walk in the honest part of the network quickly approaches
+  the uniform distribution.
+
+
+even thought the technology is amaszing
+both have it wrong ... proving you are human make no sense
+ in an are of "AI amplified human" 
+ 
+ . moreoever a conscious can borrow an non human form
+   (our soul is NOT our physical person)
+ . on can deploy a TuckMachine (using hCaptcha) to solve flip chalenge of idena
+ . AI-resistant : human generated / common sense == limited in numbers == hackable
+
+## robustify link w/ automatic blockRing decoration !
+
+changing all url into a blockchain...
+(all keyword into a fairRing ... -> sementic web by construction :)
+
+source: url
+content: log
+snapshot trail & (spot)
+
+(link to archives : archive.is or perma.cc)
+
+see also: http://robustlinks.mementoweb.org/about/
+
+
+## source tracking ...
+
+RCS keywords generalized
+remove '$qm: $' only is file match the source :)
+hence all the derived file points to it source-chain !
+
+## linker / shortcut / stats
+
+a la https://fblinker.com/ + https://perma.cc
+
+ see also : https://www.lifewire.com/shortening-long-links-3486603
+ 
+ GET+URL->shortkey
+
+.
+
+## apps + website gen 
+
++ glideapp + status 4 merge together
+
+
+## security by fragility !
+>>>>>>> 3e66df03530cebcf372348c13463e042e4410945
 
 take only one link to undo it all
 Borromean rings, [Efimov state](https://en.wikipedia.org/wiki/Efimov_state)
@@ -92,7 +504,11 @@ verify it ! ([verified forward chain]])
 
 ### current-see mutual credit
 
+<<<<<<< HEAD
 see also [*](https://medium.com/holochain/the-holocene-explosion-2-3-game-changing-possibilities-in-a-world-of-unenclosable-carriers-7c1a97f32e9c)
+=======
+see also [*](https://medium.com/fairchain/the-faircene-explosion-2-3-game-changing-possibilities-in-a-world-of-unenclosable-carriers-7c1a97f32e9c)
+>>>>>>> 3e66df03530cebcf372348c13463e042e4410945
 
 interrest-free lending !
 changing the time cost of money, which means that a dollar now is worth more than a dollar later.
@@ -133,7 +549,11 @@ Your profit rating affects your credit limits, similar to existing credit rating
  
 .
   
+<<<<<<< HEAD
 ## holoWiki search
+=======
+## fairWiki search
+>>>>>>> 3e66df03530cebcf372348c13463e042e4410945
 
  using lunrjs on IPFS !
  see: https://lunrjs.com/docs/index.html
@@ -252,7 +672,7 @@ when you don't know ask everyone !
 
 # while you were sleeping @amber
 we (Dmtry and I) meet w/ Gyuri ... 
- here are my notes [[../testing/blockchain/holoring/wiki/federatedKnow|federated knowledge plateform]]
+ here are my notes [[../testing/blockchain/fairring/wiki/federatedKnow|federated knowledge plateform]]
 
 The audio file for the conf is :
  [[../BroadCast/20200131-110123_fedknow-meeting-1.mp4]]
@@ -267,7 +687,7 @@ The audio file for the conf is :
  the wikiLink/navigation/pagecreation etc. is taking care seamlessly by the tool ...
  (I can share my knowledge with very little friction now !! it is fantastic)
  ...I even envision porting it online at will supersede tiddly wiki:
- hmmm let's call it #[[holoWiki]]  (read more here : https://github.com/gradual-quanta/holowiki)
+ hmmm let's call it #[[fairWiki]]  (read more here : https://github.com/gradual-quanta/fairwiki)
  
 and example can be: https://github.com/michel47/hlr/tree/master/wiki
 (the wikilinks doesn't work yet as I have yet to write the peace of js to resolve them)

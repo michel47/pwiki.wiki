@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Wiki
 
 
@@ -11,3 +12,17 @@ my journey : [myjourney|here]
 * [more on links][WikiLinks]
 * 
 * [[second page]]
+=======
+## This is the home of personal wiki (pwiki) !
+
+## notes 
+
+I use [[gollum]] to locally edit the page when I don't use [[vimwiki]] instead :)
+
+check out my [[notes]]
+
+
+my COVID' journey : [[here|myjourney]]
+
+
+>>>>>>> 3e66df03530cebcf372348c13463e042e4410945
