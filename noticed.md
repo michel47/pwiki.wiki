@@ -8,3 +8,4 @@
 * default [[sort-order|sort order]] is defined by LC_COLLATE or LC_ALL
 * Zeroknowledge pad : https://cryptpad.fr
 * malicious perlbot: https://ipfs.io/ipfs/f015512204188692fd507fe4c362ad5aa99b5db01673e88ec8bfe605986ceb1480c2e6c97
+* flip a coin : https://www.google.com/search?hl=en&q=flip+a+coin
